@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:26:55.853Z",
+  "generated": "2026-11-29T19:55:24.994Z",
   "user": "projectatomai",
   "items": [
     {
@@ -84,6 +84,18 @@
       "count": 1,
       "sha": "98233ed",
       "url": "https://github.com/projectatomai/bucksley-site/commit/98233ed32a7c00b8aababd23da3fcd9a6ac63b09"
+    },
+    {
+      "id": "28658902739",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-27T14:50:41Z",
+      "kind": "ship",
+      "title": "[bucksley-site] release Mac 0.1.12 (13)",
+      "count": 1,
+      "sha": "f12ea22",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/f12ea226a15513988537f3d437be47c308d0dd22"
     },
     {
       "id": "28614437328",
@@ -338,17 +350,6 @@
       "title": "Textley 1.1.1",
       "tag": "v1.1.1",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.1"
-    },
-    {
-      "id": "20070357851",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-13T23:03:09Z",
-      "kind": "release",
-      "title": "Textley 1.1.0",
-      "tag": "v1.1.0",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.0"
     }
   ]
 }
