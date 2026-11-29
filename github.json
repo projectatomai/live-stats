@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T23:40:02.607Z",
+  "generated": "2026-11-29T23:55:16.010Z",
   "user": "projectatomai",
   "items": [
     {
@@ -36,6 +36,18 @@
       "count": 1,
       "sha": "6124e41",
       "url": "https://github.com/projectatomai/opentalon/commit/6124e412f8ba0eb0e7c272450300ae156a67e959"
+    },
+    {
+      "id": "28677224272",
+      "repo": "ogre-slam",
+      "repoUrl": "https://github.com/projectatomai/ogre-slam",
+      "site": null,
+      "at": "2026-11-29T01:03:47Z",
+      "kind": "ship",
+      "title": "Use current public GitHub links",
+      "count": 1,
+      "sha": "768eaa7",
+      "url": "https://github.com/projectatomai/ogre-slam/commit/768eaa78473300ff9dc7e27effbf9cb8547691fe"
     },
     {
       "id": "28625334885",
@@ -341,17 +353,6 @@
       "title": "Textley 1.1.4",
       "tag": "v1.1.4",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.4"
-    },
-    {
-      "id": "21173553181",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-24T19:40:06Z",
-      "kind": "release",
-      "title": "Textley 1.1.3",
-      "tag": "v1.1.3",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.3"
     }
   ]
 }
