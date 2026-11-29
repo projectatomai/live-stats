@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:13:44.449Z",
+  "generated": "2026-11-29T21:25:30.174Z",
   "user": "projectatomai",
   "items": [
     {
@@ -120,6 +120,18 @@
       "count": 1,
       "sha": "98233ed",
       "url": "https://github.com/projectatomai/bucksley-site/commit/98233ed32a7c00b8aababd23da3fcd9a6ac63b09"
+    },
+    {
+      "id": "28665582081",
+      "repo": "jotley",
+      "repoUrl": "https://github.com/projectatomai/jotley",
+      "site": "jotley.ai",
+      "at": "2026-11-27T14:53:11Z",
+      "kind": "ship",
+      "title": "[jotley] credit A Project ATOM project and move support to projectatom.ai",
+      "count": 1,
+      "sha": "3d6450c",
+      "url": "https://github.com/projectatomai/jotley/commit/3d6450cdbb5397d34ffcef2b6d76adc410d98d6a"
     },
     {
       "id": "28658902739",
@@ -275,18 +287,6 @@
       "count": 1,
       "sha": "730856c",
       "url": "https://github.com/projectatomai/bucksley-site/commit/730856c99922b98ca76b6a7c1b00024b30d2d674"
-    },
-    {
-      "id": "28575542468",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-26T21:43:19Z",
-      "kind": "ship",
-      "title": "Add Bucksley to the More from Protomota footer",
-      "count": 1,
-      "sha": "d809b52",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/d809b52c5fb094d75e7ef6275e2acdee570630e6"
     },
     {
       "id": "21392725891",
