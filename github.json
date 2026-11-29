@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:55:24.994Z",
+  "generated": "2026-11-29T20:14:33.230Z",
   "user": "projectatomai",
   "items": [
     {
@@ -229,30 +229,6 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/d809b52c5fb094d75e7ef6275e2acdee570630e6"
     },
     {
-      "id": "28561234433",
-      "repo": "opentalon",
-      "repoUrl": "https://github.com/projectatomai/opentalon",
-      "site": "opentalon.ai",
-      "at": "2026-11-26T19:46:23Z",
-      "kind": "ship",
-      "title": "[opentalon] open source under the MIT license; README refresh",
-      "count": 1,
-      "sha": "33841c3",
-      "url": "https://github.com/projectatomai/opentalon/commit/33841c317a633a141ba3ca8431773b18e434ce3d"
-    },
-    {
-      "id": "28561025213",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-26T19:44:42Z",
-      "kind": "ship",
-      "title": "Textley 1.1.9 source, open source under MIT",
-      "count": 1,
-      "sha": "0abfcbe",
-      "url": "https://github.com/projectatomai/textley/commit/0abfcbe56ac3061ed92bf0669d530aafc3711eb9"
-    },
-    {
       "id": "21392725891",
       "repo": "textley",
       "repoUrl": "https://github.com/projectatomai/textley",
@@ -350,6 +326,17 @@
       "title": "Textley 1.1.1",
       "tag": "v1.1.1",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.1"
+    },
+    {
+      "id": "20070357851",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-13T23:03:09Z",
+      "kind": "release",
+      "title": "Textley 1.1.0",
+      "tag": "v1.1.0",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.0"
     }
   ]
 }
