@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:39:51.297Z",
+  "generated": "2026-11-29T21:55:17.270Z",
   "user": "projectatomai",
   "items": [
     {
@@ -241,18 +241,6 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/a7b3914583a4e3174096e9da3af32ffa68aa4d2c"
     },
     {
-      "id": "28578476230",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-26T21:51:20Z",
-      "kind": "ship",
-      "title": "Project ATOM card: pill 26px above the title, left edge on the title, text centered in the pill",
-      "count": 1,
-      "sha": "a8b951a",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/a8b951a3ad54796b1611c7d2cb932dd7a8bf809c"
-    },
-    {
       "id": "28599863715",
       "repo": "bucksley-site",
       "repoUrl": "https://github.com/projectatomai/bucksley-site",
@@ -351,6 +339,17 @@
       "title": "Textley 1.1.2",
       "tag": "v1.1.2",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.2"
+    },
+    {
+      "id": "20080164596",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-14T01:36:25Z",
+      "kind": "release",
+      "title": "Textley 1.1.1",
+      "tag": "v1.1.1",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.1"
     }
   ]
 }
