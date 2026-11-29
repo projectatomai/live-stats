@@ -3,7 +3,7 @@
 // .github/workflows/github-activity.yml). Node 20+, no dependencies.
 import { readFile, writeFile } from 'node:fs/promises';
 
-const USER = process.env.GH_USER || 'protomota';
+const USER = process.env.GH_USER || process.env.GITHUB_REPOSITORY_OWNER || 'projectatomai';
 const OUT = process.env.OUT || 'github.json';
 const MAX_ITEMS = 30;
 // This repo commits on a schedule, so it never shows up in the feed.
