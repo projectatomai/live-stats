@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T20:14:33.230Z",
+  "generated": "2026-11-29T20:25:02.653Z",
   "user": "projectatomai",
   "items": [
     {
@@ -60,6 +60,18 @@
       "count": 1,
       "sha": "8eeaeaf",
       "url": "https://github.com/projectatomai/bucksley-site/commit/8eeaeafa441f0930afc8dce31361cf22d75a513a"
+    },
+    {
+      "id": "28661391009",
+      "repo": "pulsecanvas",
+      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
+      "site": "pulsecanvas.ai",
+      "at": "2026-11-27T17:42:55Z",
+      "kind": "ship",
+      "title": "[pulsecanvas] Settings rows read Rate on the App Store and Get support; GitHub link points to projectatomai",
+      "count": 1,
+      "sha": "4782b2a",
+      "url": "https://github.com/projectatomai/pulsecanvas/commit/4782b2a9ad87135f14345e5cd0c68da0f6bc5101"
     },
     {
       "id": "28652326085",
@@ -131,6 +143,18 @@
       "count": 1,
       "sha": "1470ced",
       "url": "https://github.com/projectatomai/textley/commit/1470ced210b936f0e7c28cac6118c45dd089a1b9"
+    },
+    {
+      "id": "28661059183",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-27T14:12:31Z",
+      "kind": "ship",
+      "title": "Remove the Lab and Discord: community coming at projectatom.ai, help via the feedback form",
+      "count": 1,
+      "sha": "5e5bb52",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/5e5bb52cbb29c28f616995c0b83013dec4fce682"
     },
     {
       "id": "28638344020",
@@ -326,17 +350,6 @@
       "title": "Textley 1.1.1",
       "tag": "v1.1.1",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.1"
-    },
-    {
-      "id": "20070357851",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-13T23:03:09Z",
-      "kind": "release",
-      "title": "Textley 1.1.0",
-      "tag": "v1.1.0",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.0"
     }
   ]
 }
