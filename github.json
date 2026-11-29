@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:25:30.174Z",
+  "generated": "2026-11-29T21:39:51.297Z",
   "user": "projectatomai",
   "items": [
     {
@@ -48,18 +48,6 @@
       "count": 1,
       "sha": "8697f2b",
       "url": "https://github.com/projectatomai/bucksley/commit/8697f2be46bbc97634499a4b86764ddd244dd3e0"
-    },
-    {
-      "id": "28577100599",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-28T15:31:12Z",
-      "kind": "ship",
-      "title": "[bucksley-site] release Mac 0.1.13 (14)",
-      "count": 1,
-      "sha": "8eeaeaf",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/8eeaeafa441f0930afc8dce31361cf22d75a513a"
     },
     {
       "id": "28664577409",
@@ -253,18 +241,6 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/a7b3914583a4e3174096e9da3af32ffa68aa4d2c"
     },
     {
-      "id": "28577679113",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-26T22:08:29Z",
-      "kind": "ship",
-      "title": "Docs: PulseCanvas is open source under MIT; remove old source-available wording",
-      "count": 1,
-      "sha": "30e851c",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/30e851c648640e20e19dac03f3a6e4204c61fc57"
-    },
-    {
       "id": "28578476230",
       "repo": "bucksley-site",
       "repoUrl": "https://github.com/projectatomai/bucksley-site",
@@ -353,6 +329,28 @@
       "title": "Textley 1.1.4",
       "tag": "v1.1.4",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.4"
+    },
+    {
+      "id": "21173553181",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-24T19:40:06Z",
+      "kind": "release",
+      "title": "Textley 1.1.3",
+      "tag": "v1.1.3",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.3"
+    },
+    {
+      "id": "20196618579",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-15T18:42:16Z",
+      "kind": "release",
+      "title": "Textley 1.1.2",
+      "tag": "v1.1.2",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.2"
     }
   ]
 }
