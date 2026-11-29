@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:55:17.270Z",
+  "generated": "2026-11-29T22:39:55.598Z",
   "user": "projectatomai",
   "items": [
     {
@@ -84,6 +84,18 @@
       "count": 1,
       "sha": "449896f",
       "url": "https://github.com/projectatomai/pulsecanvas/commit/449896f33f7e0bb8846787be33932d0d502da5a5"
+    },
+    {
+      "id": "28671224634",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-27T16:40:28Z",
+      "kind": "ship",
+      "title": "[textley] remove the automatic support card; it lives in Settings only",
+      "count": 1,
+      "sha": "98a03c8",
+      "url": "https://github.com/projectatomai/textley/commit/98a03c8c0bcd0819d575cf5975fa5b092665651f"
     },
     {
       "id": "28664113695",
@@ -339,17 +351,6 @@
       "title": "Textley 1.1.2",
       "tag": "v1.1.2",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.2"
-    },
-    {
-      "id": "20080164596",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-14T01:36:25Z",
-      "kind": "release",
-      "title": "Textley 1.1.1",
-      "tag": "v1.1.1",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.1"
     }
   ]
 }
