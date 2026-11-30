@@ -1,7 +1,19 @@
 {
-  "generated": "2026-11-30T16:40:03.557Z",
+  "generated": "2026-11-30T18:19:54.273Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28751914995",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-11-30T17:30:01Z",
+      "kind": "ship",
+      "title": "Build and verify the first Glimmer Media slice",
+      "count": 1,
+      "sha": "088a5c6",
+      "url": "https://github.com/projectatomai/atom-platform/commit/088a5c640977da30fde33260be20fea8047a2f18"
+    },
     {
       "id": "28740721774",
       "repo": "pulsecanvas",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "7a27672",
       "url": "https://github.com/projectatomai/inkspring/commit/7a276726c9a96a3d7ff270ad69b8a2e971d28f5d"
-    },
-    {
-      "id": "28705831154",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T18:46:24Z",
-      "kind": "ship",
-      "title": "Apps are now public domain (Unlicense), not MIT",
-      "count": 1,
-      "sha": "93b5394",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
     }
   ]
 }
