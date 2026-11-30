@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T21:15:12.408Z",
+  "generated": "2026-11-30T22:28:23.760Z",
   "user": "projectatomai",
   "items": [
     {
@@ -216,18 +216,6 @@
       "url": "https://github.com/projectatomai/skills-resolve-merge-conflicts/commit/d05be90e2da9bf9bbf9fe84c3d22b48c2f9a5bd2"
     },
     {
-      "id": "28677224272",
-      "repo": "ogre-slam",
-      "repoUrl": "https://github.com/projectatomai/ogre-slam",
-      "site": null,
-      "at": "2026-11-29T01:03:47Z",
-      "kind": "ship",
-      "title": "Use current public GitHub links",
-      "count": 1,
-      "sha": "768eaa7",
-      "url": "https://github.com/projectatomai/ogre-slam/commit/768eaa78473300ff9dc7e27effbf9cb8547691fe"
-    },
-    {
       "id": "28682819804",
       "repo": "ogre-lab",
       "repoUrl": "https://github.com/projectatomai/ogre-lab",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "123e6e6",
       "url": "https://github.com/projectatomai/mcp/commit/123e6e680180350210716fd055012d07528f45b8"
+    },
+    {
+      "id": "28690293679",
+      "repo": "jotley",
+      "repoUrl": "https://github.com/projectatomai/jotley",
+      "site": "jotley.ai",
+      "at": "2026-11-27T18:51:34Z",
+      "kind": "ship",
+      "title": "[jotley] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "3071e72",
+      "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
     }
   ]
 }
