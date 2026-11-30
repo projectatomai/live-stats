@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T00:39:18.132Z",
+  "generated": "2026-11-30T01:18:18.481Z",
   "user": "projectatomai",
   "items": [
     {
@@ -38,6 +38,18 @@
       "url": "https://github.com/projectatomai/opentalon/commit/6124e412f8ba0eb0e7c272450300ae156a67e959"
     },
     {
+      "id": "28682830387",
+      "repo": "skills-resolve-merge-conflicts",
+      "repoUrl": "https://github.com/projectatomai/skills-resolve-merge-conflicts",
+      "site": null,
+      "at": "2026-11-29T01:03:54Z",
+      "kind": "ship",
+      "title": "Use current public GitHub links",
+      "count": 1,
+      "sha": "d05be90",
+      "url": "https://github.com/projectatomai/skills-resolve-merge-conflicts/commit/d05be90e2da9bf9bbf9fe84c3d22b48c2f9a5bd2"
+    },
+    {
       "id": "28677224272",
       "repo": "ogre-slam",
       "repoUrl": "https://github.com/projectatomai/ogre-slam",
@@ -50,6 +62,18 @@
       "url": "https://github.com/projectatomai/ogre-slam/commit/768eaa78473300ff9dc7e27effbf9cb8547691fe"
     },
     {
+      "id": "28682819804",
+      "repo": "ogre-lab",
+      "repoUrl": "https://github.com/projectatomai/ogre-lab",
+      "site": null,
+      "at": "2026-11-29T01:03:46Z",
+      "kind": "ship",
+      "title": "Use current public GitHub links",
+      "count": 1,
+      "sha": "d641c9f",
+      "url": "https://github.com/projectatomai/ogre-lab/commit/d641c9f6c9900514bf84d0095b3cfde972995437"
+    },
+    {
       "id": "28625334885",
       "repo": "bucksley",
       "repoUrl": "https://github.com/projectatomai/bucksley",
@@ -60,6 +84,30 @@
       "count": 1,
       "sha": "8697f2b",
       "url": "https://github.com/projectatomai/bucksley/commit/8697f2be46bbc97634499a4b86764ddd244dd3e0"
+    },
+    {
+      "id": "28682589870",
+      "repo": "mcp",
+      "repoUrl": "https://github.com/projectatomai/mcp",
+      "site": "projectatom.ai/apps",
+      "at": "2026-11-29T01:00:42Z",
+      "kind": "ship",
+      "title": "Remove legacy links from Project ATOM public surfaces",
+      "count": 1,
+      "sha": "19dae76",
+      "url": "https://github.com/projectatomai/mcp/commit/19dae76017ac6761c834eb881e35b465e72884fb"
+    },
+    {
+      "id": "28682421173",
+      "repo": "inkspring",
+      "repoUrl": "https://github.com/projectatomai/inkspring",
+      "site": "inkspring.ai",
+      "at": "2026-11-29T00:58:34Z",
+      "kind": "ship",
+      "title": "Update public documentation to Project ATOM branding",
+      "count": 1,
+      "sha": "dc4db31",
+      "url": "https://github.com/projectatomai/inkspring/commit/dc4db31d57f6f1e3e24f1c71b7dfd89de36977ca"
     },
     {
       "id": "28674159435",
@@ -108,6 +156,30 @@
       "count": 1,
       "sha": "4782b2a",
       "url": "https://github.com/projectatomai/pulsecanvas/commit/4782b2a9ad87135f14345e5cd0c68da0f6bc5101"
+    },
+    {
+      "id": "28683470932",
+      "repo": "voxley",
+      "repoUrl": "https://github.com/projectatomai/voxley",
+      "site": "voxley.si",
+      "at": "2026-11-27T17:42:20Z",
+      "kind": "ship",
+      "title": "[voxley] rename the support row to Get support, drop the duplicate feedback row, add an --about proof flag",
+      "count": 1,
+      "sha": "6e4de66",
+      "url": "https://github.com/projectatomai/voxley/commit/6e4de66f2cede6217dfe8b071fc0b43f928c4d3f"
+    },
+    {
+      "id": "28683276727",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-27T17:40:09Z",
+      "kind": "ship",
+      "title": "[textley] rename the support row to Get support, drop the duplicate feedback row, add the Project ATOM copyright",
+      "count": 1,
+      "sha": "4d7539a",
+      "url": "https://github.com/projectatomai/textley/commit/4d7539a7677625dc3d190eb2a60c41ecb5288bac"
     },
     {
       "id": "28672292664",
@@ -287,73 +359,6 @@
       "count": 1,
       "sha": "aa1d403",
       "url": "https://github.com/projectatomai/pulsecanvas/commit/aa1d403d44ec35b96a7eaaa73cae7e8dcb56e4c0"
-    },
-    {
-      "id": "28647041278",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T13:08:07Z",
-      "kind": "ship",
-      "title": "Rebrand to Project ATOM: no Protomota links, credit or personal name",
-      "count": 1,
-      "sha": "b13edf4",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/b13edf4edca9b2b91715f95edb7a1c3fce454ed0"
-    },
-    {
-      "id": "21392725891",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-26T14:39:22Z",
-      "kind": "release",
-      "title": "Textley 1.1.9",
-      "tag": "v1.1.9",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.9"
-    },
-    {
-      "id": "21387062133",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-26T13:41:02Z",
-      "kind": "release",
-      "title": "Textley 1.1.8",
-      "tag": "v1.1.8",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.8"
-    },
-    {
-      "id": "21371070724",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-26T10:47:52Z",
-      "kind": "release",
-      "title": "Textley 1.1.7",
-      "tag": "v1.1.7",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.7"
-    },
-    {
-      "id": "21320510741",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-25T23:11:14Z",
-      "kind": "release",
-      "title": "Textley 1.1.6",
-      "tag": "v1.1.6",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.6"
-    },
-    {
-      "id": "21213939901",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-25T03:33:16Z",
-      "kind": "release",
-      "title": "Textley 1.1.5",
-      "tag": "v1.1.5",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.5"
     }
   ]
 }
