@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T15:16:17.594Z",
+  "generated": "2026-11-30T15:55:40.072Z",
   "user": "projectatomai",
   "items": [
     {
@@ -71,6 +71,18 @@
       "title": "Textley 1.1.12",
       "tag": "v1.1.12",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.12"
+    },
+    {
+      "id": "28743344793",
+      "repo": "skills",
+      "repoUrl": "https://github.com/projectatomai/skills",
+      "site": "projectatom.ai/apps",
+      "at": "2026-11-29T14:48:17Z",
+      "kind": "ship",
+      "title": "Add end-to-end Project ATOM launch and deployment skills",
+      "count": 1,
+      "sha": "d48e0eb",
+      "url": "https://github.com/projectatomai/skills/commit/d48e0eb58692ad1654823cd3a40e596ce7bb6316"
     },
     {
       "id": "28740615341",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "6e4de66",
       "url": "https://github.com/projectatomai/voxley/commit/6e4de66f2cede6217dfe8b071fc0b43f928c4d3f"
-    },
-    {
-      "id": "28683276727",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-27T17:40:09Z",
-      "kind": "ship",
-      "title": "[textley] rename the support row to Get support, drop the duplicate feedback row, add the Project ATOM copyright",
-      "count": 1,
-      "sha": "4d7539a",
-      "url": "https://github.com/projectatomai/textley/commit/4d7539a7677625dc3d190eb2a60c41ecb5288bac"
     }
   ]
 }
