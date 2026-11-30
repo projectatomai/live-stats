@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T05:55:09.493Z",
+  "generated": "2026-11-30T06:34:31.961Z",
   "user": "projectatomai",
   "items": [
     {
@@ -230,6 +230,18 @@
       "url": "https://github.com/projectatomai/inkspring/commit/7a276726c9a96a3d7ff270ad69b8a2e971d28f5d"
     },
     {
+      "id": "28705831154",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-27T18:46:24Z",
+      "kind": "ship",
+      "title": "Apps are now public domain (Unlicense), not MIT",
+      "count": 1,
+      "sha": "93b5394",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
+    },
+    {
       "id": "28661391009",
       "repo": "pulsecanvas",
       "repoUrl": "https://github.com/projectatomai/pulsecanvas",
@@ -276,18 +288,6 @@
       "count": 1,
       "sha": "997b592",
       "url": "https://github.com/projectatomai/bucksley-site/commit/997b592120af679e8bc945cb2feb9aa6389c70c1"
-    },
-    {
-      "id": "28652326085",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-27T16:46:32Z",
-      "kind": "ship",
-      "title": "[pulsecanvas] remove the direct-download reminder path and Don't show again from the support card",
-      "count": 1,
-      "sha": "449896f",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/449896f33f7e0bb8846787be33932d0d502da5a5"
     },
     {
       "id": "28671224634",
