@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T14:17:27.766Z",
+  "generated": "2026-11-30T14:55:09.625Z",
   "user": "projectatomai",
   "items": [
     {
@@ -300,18 +300,6 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
     },
     {
-      "id": "28661391009",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-27T17:42:55Z",
-      "kind": "ship",
-      "title": "[pulsecanvas] Settings rows read Rate on the App Store and Get support; GitHub link points to projectatomai",
-      "count": 1,
-      "sha": "4782b2a",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/4782b2a9ad87135f14345e5cd0c68da0f6bc5101"
-    },
-    {
       "id": "28683470932",
       "repo": "voxley",
       "repoUrl": "https://github.com/projectatomai/voxley",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "98a03c8",
       "url": "https://github.com/projectatomai/textley/commit/98a03c8c0bcd0819d575cf5975fa5b092665651f"
+    },
+    {
+      "id": "28687058323",
+      "repo": "voxley",
+      "repoUrl": "https://github.com/projectatomai/voxley",
+      "site": "voxley.si",
+      "at": "2026-11-27T16:40:25Z",
+      "kind": "ship",
+      "title": "[voxley] remove the automatic support card; it lives in Settings only, rating request kept",
+      "count": 1,
+      "sha": "853d05c",
+      "url": "https://github.com/projectatomai/voxley/commit/853d05c3c0310fc532e23092f4de4e6fce704f21"
     }
   ]
 }
