@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T20:40:56.612Z",
+  "generated": "2026-11-30T21:15:12.408Z",
   "user": "projectatomai",
   "items": [
     {
@@ -264,18 +264,6 @@
       "url": "https://github.com/projectatomai/inkspring/commit/dc4db31d57f6f1e3e24f1c71b7dfd89de36977ca"
     },
     {
-      "id": "28674159435",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-29T00:24:51Z",
-      "kind": "ship",
-      "title": "Refresh Project ATOM cross-promo for a worldwide community",
-      "count": 1,
-      "sha": "6c72eec",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/6c72eec3e7129cf5a153092f6334e16d86a47ff8"
-    },
-    {
       "id": "28754302729",
       "repo": "jotley",
       "repoUrl": "https://github.com/projectatomai/jotley",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "c243da4",
       "url": "https://github.com/projectatomai/opentalon/commit/c243da47e4530c24094b2c2545d8cb602a196ecf"
+    },
+    {
+      "id": "28685171591",
+      "repo": "mcp",
+      "repoUrl": "https://github.com/projectatomai/mcp",
+      "site": "projectatom.ai/apps",
+      "at": "2026-11-27T18:51:36Z",
+      "kind": "ship",
+      "title": "[mcp] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "123e6e6",
+      "url": "https://github.com/projectatomai/mcp/commit/123e6e680180350210716fd055012d07528f45b8"
     }
   ]
 }
