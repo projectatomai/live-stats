@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T15:55:40.072Z",
+  "generated": "2026-11-30T16:16:53.780Z",
   "user": "projectatomai",
   "items": [
     {
@@ -228,6 +228,18 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/6c72eec3e7129cf5a153092f6334e16d86a47ff8"
     },
     {
+      "id": "28744812032",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-28T13:17:35Z",
+      "kind": "ship",
+      "title": "[jobley] fair-pay rule, the $100-an-hour floor and the human-review promise in the apps",
+      "count": 1,
+      "sha": "1510b02",
+      "url": "https://github.com/projectatomai/jobley/commit/1510b021a5cfe6023cfe716041eb7cc739e2599d"
+    },
+    {
       "id": "28679732123",
       "repo": "bucksley-site",
       "repoUrl": "https://github.com/projectatomai/bucksley-site",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "93b5394",
       "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
-    },
-    {
-      "id": "28683470932",
-      "repo": "voxley",
-      "repoUrl": "https://github.com/projectatomai/voxley",
-      "site": "voxley.si",
-      "at": "2026-11-27T17:42:20Z",
-      "kind": "ship",
-      "title": "[voxley] rename the support row to Get support, drop the duplicate feedback row, add an --about proof flag",
-      "count": 1,
-      "sha": "6e4de66",
-      "url": "https://github.com/projectatomai/voxley/commit/6e4de66f2cede6217dfe8b071fc0b43f928c4d3f"
     }
   ]
 }
