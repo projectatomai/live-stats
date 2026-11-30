@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T22:28:23.760Z",
+  "generated": "2026-11-30T23:55:38.019Z",
   "user": "projectatomai",
   "items": [
     {
@@ -288,18 +288,6 @@
       "url": "https://github.com/projectatomai/jobley/commit/1510b021a5cfe6023cfe716041eb7cc739e2599d"
     },
     {
-      "id": "28679732123",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T19:17:51Z",
-      "kind": "ship",
-      "title": "Use the ATOM favicon in the Project ATOM pill (#1)",
-      "count": 1,
-      "sha": "becf6f3",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/becf6f3b6f3b0c6d6319a8c27017a14a10d21be6"
-    },
-    {
       "id": "28702630653",
       "repo": "bucksley-site",
       "repoUrl": "https://github.com/projectatomai/bucksley-site",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "3071e72",
       "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
+    },
+    {
+      "id": "28685164593",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-27T18:51:32Z",
+      "kind": "ship",
+      "title": "[jobley] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "1f33983",
+      "url": "https://github.com/projectatomai/jobley/commit/1f33983b1d2eaae671dc68731854a236d3906b0a"
     }
   ]
 }
