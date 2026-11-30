@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T23:55:16.010Z",
+  "generated": "2026-11-30T00:39:18.132Z",
   "user": "projectatomai",
   "items": [
     {
@@ -72,6 +72,18 @@
       "count": 1,
       "sha": "6c72eec",
       "url": "https://github.com/projectatomai/bucksley-site/commit/6c72eec3e7129cf5a153092f6334e16d86a47ff8"
+    },
+    {
+      "id": "28679732123",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-27T19:17:51Z",
+      "kind": "ship",
+      "title": "Use the ATOM favicon in the Project ATOM pill (#1)",
+      "count": 1,
+      "sha": "becf6f3",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/becf6f3b6f3b0c6d6319a8c27017a14a10d21be6"
     },
     {
       "id": "28664577409",
@@ -158,6 +170,18 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/98233ed32a7c00b8aababd23da3fcd9a6ac63b09"
     },
     {
+      "id": "28679208817",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-27T14:55:52Z",
+      "kind": "ship",
+      "title": "[jobley] fit the support card to its four rows",
+      "count": 1,
+      "sha": "cd3aa03",
+      "url": "https://github.com/projectatomai/jobley/commit/cd3aa037add5d5b71a26c086d9dc236fd0a94023"
+    },
+    {
       "id": "28665582081",
       "repo": "jotley",
       "repoUrl": "https://github.com/projectatomai/jotley",
@@ -180,18 +204,6 @@
       "count": 1,
       "sha": "f12ea22",
       "url": "https://github.com/projectatomai/bucksley-site/commit/f12ea226a15513988537f3d437be47c308d0dd22"
-    },
-    {
-      "id": "28614437328",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-27T14:49:05Z",
-      "kind": "ship",
-      "title": "[jobley] release Mac 0.1.0 (2)",
-      "count": 1,
-      "sha": "49a6508",
-      "url": "https://github.com/projectatomai/jobley/commit/49a6508284ee4303a08a5aa15677f2b48224573c"
     },
     {
       "id": "21500713163",
@@ -342,17 +354,6 @@
       "title": "Textley 1.1.5",
       "tag": "v1.1.5",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.5"
-    },
-    {
-      "id": "21185168356",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-24T21:35:35Z",
-      "kind": "release",
-      "title": "Textley 1.1.4",
-      "tag": "v1.1.4",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.4"
     }
   ]
 }
