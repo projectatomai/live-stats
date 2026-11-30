@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T20:26:31.023Z",
+  "generated": "2026-11-30T20:40:56.612Z",
   "user": "projectatomai",
   "items": [
     {
@@ -83,6 +83,18 @@
       "title": "Textley 1.1.12",
       "tag": "v1.1.12",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.12"
+    },
+    {
+      "id": "28761781030",
+      "repo": "project-atom-web",
+      "repoUrl": "https://github.com/projectatomai/project-atom-web",
+      "site": null,
+      "at": "2026-11-29T18:14:34Z",
+      "kind": "ship",
+      "title": "Publish Project ATOM film templates and original logo artwork",
+      "count": 1,
+      "sha": "b381f04",
+      "url": "https://github.com/projectatomai/project-atom-web/commit/b381f04daee16cf1a58c83e4287255f5ccaf7976"
     },
     {
       "id": "28757209760",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "c243da4",
       "url": "https://github.com/projectatomai/opentalon/commit/c243da47e4530c24094b2c2545d8cb602a196ecf"
-    },
-    {
-      "id": "28685171591",
-      "repo": "mcp",
-      "repoUrl": "https://github.com/projectatomai/mcp",
-      "site": "projectatom.ai/apps",
-      "at": "2026-11-27T18:51:36Z",
-      "kind": "ship",
-      "title": "[mcp] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "123e6e6",
-      "url": "https://github.com/projectatomai/mcp/commit/123e6e680180350210716fd055012d07528f45b8"
     }
   ]
 }
