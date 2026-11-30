@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:45:33.451Z",
+  "generated": "2026-11-30T12:55:29.050Z",
   "user": "projectatomai",
   "items": [
     {
@@ -12,6 +12,30 @@
       "title": "Text Editor 1.1.13",
       "tag": "v1.1.13",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.13"
+    },
+    {
+      "id": "28732052228",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-11-30T12:05:58Z",
+      "kind": "ship",
+      "title": "Document rugged RTX 5090 Linux laptop direction",
+      "count": 1,
+      "sha": "e5a1992",
+      "url": "https://github.com/projectatomai/atom-platform/commit/e5a19923baa5c9e986dca2ffb47fef79575ee6ae"
+    },
+    {
+      "id": "28731786681",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-11-30T12:03:54Z",
+      "kind": "ship",
+      "title": "Document direct at-cost ATOM hardware distribution policy",
+      "count": 1,
+      "sha": "1bfb35c",
+      "url": "https://github.com/projectatomai/atom-platform/commit/1bfb35c0aa850283ca24a12a95b8d5eb6c7e4844"
     },
     {
       "id": "21699459090",
@@ -334,30 +358,6 @@
       "count": 1,
       "sha": "853d05c",
       "url": "https://github.com/projectatomai/voxley/commit/853d05c3c0310fc532e23092f4de4e6fce704f21"
-    },
-    {
-      "id": "28664113695",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-27T16:35:46Z",
-      "kind": "ship",
-      "title": "Remove the automatic support card; feedback, sharing and help live in Settings only, rating request kept",
-      "count": 1,
-      "sha": "d289626",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/d289626c0f5770aeadd50d1ac66f078bc2835eea"
-    },
-    {
-      "id": "28679208817",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-27T14:55:52Z",
-      "kind": "ship",
-      "title": "[jobley] fit the support card to its four rows",
-      "count": 1,
-      "sha": "cd3aa03",
-      "url": "https://github.com/projectatomai/jobley/commit/cd3aa037add5d5b71a26c086d9dc236fd0a94023"
     }
   ]
 }
