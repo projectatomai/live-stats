@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T01:18:18.481Z",
+  "generated": "2026-11-30T01:42:47.166Z",
   "user": "projectatomai",
   "items": [
     {
@@ -74,18 +74,6 @@
       "url": "https://github.com/projectatomai/ogre-lab/commit/d641c9f6c9900514bf84d0095b3cfde972995437"
     },
     {
-      "id": "28625334885",
-      "repo": "bucksley",
-      "repoUrl": "https://github.com/projectatomai/bucksley",
-      "site": "bucksley.ai",
-      "at": "2026-11-29T01:02:46Z",
-      "kind": "ship",
-      "title": "Replace legacy product branding with Project ATOM",
-      "count": 1,
-      "sha": "8697f2b",
-      "url": "https://github.com/projectatomai/bucksley/commit/8697f2be46bbc97634499a4b86764ddd244dd3e0"
-    },
-    {
       "id": "28682589870",
       "repo": "mcp",
       "repoUrl": "https://github.com/projectatomai/mcp",
@@ -144,6 +132,42 @@
       "count": 1,
       "sha": "139b8a5",
       "url": "https://github.com/projectatomai/textley/commit/139b8a5b065d31d52dc653e6ecd321dbb259134d"
+    },
+    {
+      "id": "28685434997",
+      "repo": "voxley",
+      "repoUrl": "https://github.com/projectatomai/voxley",
+      "site": "voxley.si",
+      "at": "2026-11-27T18:54:06Z",
+      "kind": "ship",
+      "title": "[voxley] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "c492e84",
+      "url": "https://github.com/projectatomai/voxley/commit/c492e84fa9f865e3ad9c0610e7a227cc7df19b11"
+    },
+    {
+      "id": "28685171591",
+      "repo": "mcp",
+      "repoUrl": "https://github.com/projectatomai/mcp",
+      "site": "projectatom.ai/apps",
+      "at": "2026-11-27T18:51:36Z",
+      "kind": "ship",
+      "title": "[mcp] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "123e6e6",
+      "url": "https://github.com/projectatomai/mcp/commit/123e6e680180350210716fd055012d07528f45b8"
+    },
+    {
+      "id": "28685164593",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-27T18:51:32Z",
+      "kind": "ship",
+      "title": "[jobley] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "1f33983",
+      "url": "https://github.com/projectatomai/jobley/commit/1f33983b1d2eaae671dc68731854a236d3906b0a"
     },
     {
       "id": "28661391009",
@@ -335,30 +359,6 @@
       "count": 1,
       "sha": "5e5bb52",
       "url": "https://github.com/projectatomai/bucksley-site/commit/5e5bb52cbb29c28f616995c0b83013dec4fce682"
-    },
-    {
-      "id": "28638344020",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-27T13:58:18Z",
-      "kind": "ship",
-      "title": "[pulsecanvas] show A Project ATOM project in Mac Settings; version 1.3.7",
-      "count": 1,
-      "sha": "0b36376",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/0b3637669bccc44794346453affde7449f9d127a"
-    },
-    {
-      "id": "28650391865",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-27T13:36:15Z",
-      "kind": "ship",
-      "title": "In-app copy: a Project ATOM project, Discord and Project ATOM links; no Protomota",
-      "count": 1,
-      "sha": "aa1d403",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/aa1d403d44ec35b96a7eaaa73cae7e8dcb56e4c0"
     }
   ]
 }
