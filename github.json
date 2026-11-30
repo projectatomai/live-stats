@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T18:42:14.522Z",
+  "generated": "2026-11-30T19:25:56.740Z",
   "user": "projectatomai",
   "items": [
     {
@@ -83,6 +83,18 @@
       "title": "Textley 1.1.12",
       "tag": "v1.1.12",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.12"
+    },
+    {
+      "id": "28757209760",
+      "repo": "skills",
+      "repoUrl": "https://github.com/projectatomai/skills",
+      "site": "projectatom.ai/apps",
+      "at": "2026-11-29T16:17:04Z",
+      "kind": "ship",
+      "title": "Document ATOM content scope and add guidance maintenance skill",
+      "count": 1,
+      "sha": "633e90f",
+      "url": "https://github.com/projectatomai/skills/commit/633e90feffc8c3e3157cfffad33f96252ef7495f"
     },
     {
       "id": "28743344793",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "3071e72",
       "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
-    },
-    {
-      "id": "28685164593",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-27T18:51:32Z",
-      "kind": "ship",
-      "title": "[jobley] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "1f33983",
-      "url": "https://github.com/projectatomai/jobley/commit/1f33983b1d2eaae671dc68731854a236d3906b0a"
     }
   ]
 }
