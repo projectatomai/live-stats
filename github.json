@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:55:29.050Z",
+  "generated": "2026-11-30T14:17:27.766Z",
   "user": "projectatomai",
   "items": [
     {
@@ -58,6 +58,18 @@
       "title": "Textley 1.1.11",
       "tag": "v1.1.11",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.11"
+    },
+    {
+      "id": "28737225151",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-29T12:46:09Z",
+      "kind": "ship",
+      "title": "Guide first launch without interrupting the editor",
+      "count": 1,
+      "sha": "9da32ba",
+      "url": "https://github.com/projectatomai/textley/commit/9da32baa9dca00891528e9d67ee04f7ede3a2929"
     },
     {
       "id": "28687439184",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "98a03c8",
       "url": "https://github.com/projectatomai/textley/commit/98a03c8c0bcd0819d575cf5975fa5b092665651f"
-    },
-    {
-      "id": "28687058323",
-      "repo": "voxley",
-      "repoUrl": "https://github.com/projectatomai/voxley",
-      "site": "voxley.si",
-      "at": "2026-11-27T16:40:25Z",
-      "kind": "ship",
-      "title": "[voxley] remove the automatic support card; it lives in Settings only, rating request kept",
-      "count": 1,
-      "sha": "853d05c",
-      "url": "https://github.com/projectatomai/voxley/commit/853d05c3c0310fc532e23092f4de4e6fce704f21"
     }
   ]
 }
