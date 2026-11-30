@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T16:29:11.140Z",
+  "generated": "2026-11-30T16:40:03.557Z",
   "user": "projectatomai",
   "items": [
     {
@@ -83,6 +83,18 @@
       "count": 1,
       "sha": "d48e0eb",
       "url": "https://github.com/projectatomai/skills/commit/d48e0eb58692ad1654823cd3a40e596ce7bb6316"
+    },
+    {
+      "id": "28746443379",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-29T14:27:14Z",
+      "kind": "ship",
+      "title": "Show authentic Bucksley Mac UI with demo bank data",
+      "count": 1,
+      "sha": "c337393",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/c337393124f9e576947cd63c6c60a01f8bfd0685"
     },
     {
       "id": "28740615341",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "93b5394",
       "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
-    },
-    {
-      "id": "28683470932",
-      "repo": "voxley",
-      "repoUrl": "https://github.com/projectatomai/voxley",
-      "site": "voxley.si",
-      "at": "2026-11-27T17:42:20Z",
-      "kind": "ship",
-      "title": "[voxley] rename the support row to Get support, drop the duplicate feedback row, add an --about proof flag",
-      "count": 1,
-      "sha": "6e4de66",
-      "url": "https://github.com/projectatomai/voxley/commit/6e4de66f2cede6217dfe8b071fc0b43f928c4d3f"
     }
   ]
 }
