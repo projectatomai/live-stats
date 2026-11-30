@@ -1,7 +1,18 @@
 {
-  "generated": "2026-11-30T06:34:31.961Z",
+  "generated": "2026-11-30T06:58:05.725Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "21699459090",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-30T06:56:44Z",
+      "kind": "release",
+      "title": "Textley 1.1.12",
+      "tag": "v1.1.12",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.12"
+    },
     {
       "id": "21639735901",
       "repo": "textley",
@@ -348,18 +359,6 @@
       "count": 1,
       "sha": "3d6450c",
       "url": "https://github.com/projectatomai/jotley/commit/3d6450cdbb5397d34ffcef2b6d76adc410d98d6a"
-    },
-    {
-      "id": "28699749513",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T14:52:43Z",
-      "kind": "ship",
-      "title": "Describe Glimmer as our social network, not a life coach",
-      "count": 1,
-      "sha": "ecdfef3",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/ecdfef3abdb021bd30ca64596de3fe32ee6774e2"
     }
   ]
 }
