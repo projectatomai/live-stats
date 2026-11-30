@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T18:19:54.273Z",
+  "generated": "2026-11-30T18:42:14.522Z",
   "user": "projectatomai",
   "items": [
     {
@@ -252,6 +252,18 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/6c72eec3e7129cf5a153092f6334e16d86a47ff8"
     },
     {
+      "id": "28754302729",
+      "repo": "jotley",
+      "repoUrl": "https://github.com/projectatomai/jotley",
+      "site": "jotley.ai",
+      "at": "2026-11-28T15:13:45Z",
+      "kind": "ship",
+      "title": "[jotley] show the atom icon in the Project ATOM pill",
+      "count": 1,
+      "sha": "1ba71e8",
+      "url": "https://github.com/projectatomai/jotley/commit/1ba71e87abec243ac13c449038e9659b50144fd4"
+    },
+    {
       "id": "28744812032",
       "repo": "jobley",
       "repoUrl": "https://github.com/projectatomai/jobley",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "1f33983",
       "url": "https://github.com/projectatomai/jobley/commit/1f33983b1d2eaae671dc68731854a236d3906b0a"
-    },
-    {
-      "id": "28690287461",
-      "repo": "inkspring",
-      "repoUrl": "https://github.com/projectatomai/inkspring",
-      "site": "inkspring.ai",
-      "at": "2026-11-27T18:51:30Z",
-      "kind": "ship",
-      "title": "[inkspring] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "7a27672",
-      "url": "https://github.com/projectatomai/inkspring/commit/7a276726c9a96a3d7ff270ad69b8a2e971d28f5d"
     }
   ]
 }
