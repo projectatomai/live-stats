@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T02:22:22.193Z",
+  "generated": "2026-11-30T02:43:15.789Z",
   "user": "projectatomai",
   "items": [
     {
@@ -24,18 +24,6 @@
       "count": 1,
       "sha": "682667a",
       "url": "https://github.com/projectatomai/bucksley-site/commit/682667a460d70e18bcbeded6936e3c25fb1589a4"
-    },
-    {
-      "id": "28635425539",
-      "repo": "opentalon",
-      "repoUrl": "https://github.com/projectatomai/opentalon",
-      "site": "opentalon.ai",
-      "at": "2026-11-29T03:22:08Z",
-      "kind": "ship",
-      "title": "Document how to contribute through a fork and pull request",
-      "count": 1,
-      "sha": "6124e41",
-      "url": "https://github.com/projectatomai/opentalon/commit/6124e412f8ba0eb0e7c272450300ae156a67e959"
     },
     {
       "id": "28687439184",
@@ -359,6 +347,18 @@
       "title": "Textley 1.1.10",
       "tag": "v1.1.10",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.10"
+    },
+    {
+      "id": "28643542290",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-27T14:44:50Z",
+      "kind": "ship",
+      "title": "Textley 1.1.10: a Project ATOM project",
+      "count": 1,
+      "sha": "1470ced",
+      "url": "https://github.com/projectatomai/textley/commit/1470ced210b936f0e7c28cac6118c45dd089a1b9"
     }
   ]
 }
