@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T05:18:28.273Z",
+  "generated": "2026-11-30T05:30:39.419Z",
   "user": "projectatomai",
   "items": [
     {
@@ -158,6 +158,18 @@
       "url": "https://github.com/projectatomai/voxley/commit/c492e84fa9f865e3ad9c0610e7a227cc7df19b11"
     },
     {
+      "id": "28701551552",
+      "repo": "opentalon",
+      "repoUrl": "https://github.com/projectatomai/opentalon",
+      "site": "opentalon.ai",
+      "at": "2026-11-27T18:51:38Z",
+      "kind": "ship",
+      "title": "[opentalon] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "c243da4",
+      "url": "https://github.com/projectatomai/opentalon/commit/c243da47e4530c24094b2c2545d8cb602a196ecf"
+    },
+    {
       "id": "28685171591",
       "repo": "mcp",
       "repoUrl": "https://github.com/projectatomai/mcp",
@@ -300,18 +312,6 @@
       "count": 1,
       "sha": "d289626",
       "url": "https://github.com/projectatomai/pulsecanvas/commit/d289626c0f5770aeadd50d1ac66f078bc2835eea"
-    },
-    {
-      "id": "28646774565",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T15:55:49Z",
-      "kind": "ship",
-      "title": "[bucksley] add Jobley to More from Project ATOM",
-      "count": 1,
-      "sha": "98233ed",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/98233ed32a7c00b8aababd23da3fcd9a6ac63b09"
     },
     {
       "id": "28679208817",
