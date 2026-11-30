@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T19:25:56.740Z",
+  "generated": "2026-11-30T20:26:31.023Z",
   "user": "projectatomai",
   "items": [
     {
@@ -276,6 +276,18 @@
       "url": "https://github.com/projectatomai/jotley/commit/1ba71e87abec243ac13c449038e9659b50144fd4"
     },
     {
+      "id": "28761030008",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-28T15:12:33Z",
+      "kind": "ship",
+      "title": "[jobley] use the atom icon in the Project ATOM pill",
+      "count": 1,
+      "sha": "cd47f2c",
+      "url": "https://github.com/projectatomai/jobley/commit/cd47f2ca3f3c35978b7302fd15fff2588bb6487b"
+    },
+    {
       "id": "28744812032",
       "repo": "jobley",
       "repoUrl": "https://github.com/projectatomai/jobley",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "123e6e6",
       "url": "https://github.com/projectatomai/mcp/commit/123e6e680180350210716fd055012d07528f45b8"
-    },
-    {
-      "id": "28690293679",
-      "repo": "jotley",
-      "repoUrl": "https://github.com/projectatomai/jotley",
-      "site": "jotley.ai",
-      "at": "2026-11-27T18:51:34Z",
-      "kind": "ship",
-      "title": "[jotley] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "3071e72",
-      "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
     }
   ]
 }
