@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T01:42:47.166Z",
+  "generated": "2026-11-30T01:55:33.664Z",
   "user": "projectatomai",
   "items": [
     {
@@ -36,6 +36,18 @@
       "count": 1,
       "sha": "6124e41",
       "url": "https://github.com/projectatomai/opentalon/commit/6124e412f8ba0eb0e7c272450300ae156a67e959"
+    },
+    {
+      "id": "28685946712",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-29T01:48:47Z",
+      "kind": "ship",
+      "title": "Point Project ATOM contributions to the volunteer roster",
+      "count": 1,
+      "sha": "3f64885",
+      "url": "https://github.com/projectatomai/textley/commit/3f64885d76b35323740e30cf4e8d0ff38ec43b0d"
     },
     {
       "id": "28682830387",
@@ -347,18 +359,6 @@
       "count": 1,
       "sha": "9ad777d",
       "url": "https://github.com/projectatomai/pulsecanvas/commit/9ad777d1d9af6f89afffaaf5a9eb72d14c603850"
-    },
-    {
-      "id": "28661059183",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T14:12:31Z",
-      "kind": "ship",
-      "title": "Remove the Lab and Discord: community coming at projectatom.ai, help via the feedback form",
-      "count": 1,
-      "sha": "5e5bb52",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/5e5bb52cbb29c28f616995c0b83013dec4fce682"
     }
   ]
 }
