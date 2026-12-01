@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:59:37.853Z",
+  "generated": "2026-12-01T02:28:20.853Z",
   "user": "projectatomai",
   "items": [
     {
@@ -192,18 +192,6 @@
       "url": "https://github.com/projectatomai/bucksley/commit/2b49d122bb5b65633fe07d487a31789b5625b4f0"
     },
     {
-      "id": "28685946712",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-29T01:48:47Z",
-      "kind": "ship",
-      "title": "Point Project ATOM contributions to the volunteer roster",
-      "count": 1,
-      "sha": "3f64885",
-      "url": "https://github.com/projectatomai/textley/commit/3f64885d76b35323740e30cf4e8d0ff38ec43b0d"
-    },
-    {
       "id": "28779054063",
       "repo": "textley",
       "repoUrl": "https://github.com/projectatomai/textley",
@@ -357,6 +345,17 @@
       "count": 1,
       "sha": "505e589",
       "url": "https://github.com/projectatomai/jobley/commit/505e5893723c456ad6d696ea4d431f17df863b33"
+    },
+    {
+      "id": "21392725891",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-26T14:39:22Z",
+      "kind": "release",
+      "title": "Textley 1.1.9",
+      "tag": "v1.1.9",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.9"
     }
   ]
 }
