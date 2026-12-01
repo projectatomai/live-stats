@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T13:22:55.366Z",
+  "generated": "2026-12-01T13:45:32.559Z",
   "user": "projectatomai",
   "items": [
     {
@@ -276,18 +276,6 @@
       "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
     },
     {
-      "id": "28796622150",
-      "repo": "mcp",
-      "repoUrl": "https://github.com/projectatomai/mcp",
-      "site": "projectatom.ai/apps",
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "63aad7b",
-      "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
-    },
-    {
       "id": "28796621989",
       "repo": "jobley",
       "repoUrl": "https://github.com/projectatomai/jobley",
@@ -298,6 +286,18 @@
       "count": 1,
       "sha": "b47e3d1",
       "url": "https://github.com/projectatomai/jobley/commit/b47e3d1a246658439abde4ffe5a955304a9eddc4"
+    },
+    {
+      "id": "28796622150",
+      "repo": "mcp",
+      "repoUrl": "https://github.com/projectatomai/mcp",
+      "site": "projectatom.ai/apps",
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "63aad7b",
+      "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
     },
     {
       "id": "28801384995",
