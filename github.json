@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T06:33:57.188Z",
+  "generated": "2026-12-01T07:00:38.079Z",
   "user": "projectatomai",
   "items": [
     {
@@ -180,6 +180,18 @@
       "url": "https://github.com/projectatomai/textley/commit/9da32baa9dca00891528e9d67ee04f7ede3a2929"
     },
     {
+      "id": "28806006182",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-29T02:10:04Z",
+      "kind": "ship",
+      "title": "Restore public app downloads using the existing signed release",
+      "count": 1,
+      "sha": "46d96ff",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/46d96ff96e0a9f412cfac702be3590e362969487"
+    },
+    {
       "id": "28799479307",
       "repo": "bucksley-site",
       "repoUrl": "https://github.com/projectatomai/bucksley-site",
@@ -240,18 +252,6 @@
       "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
     },
     {
-      "id": "28796621989",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "b47e3d1",
-      "url": "https://github.com/projectatomai/jobley/commit/b47e3d1a246658439abde4ffe5a955304a9eddc4"
-    },
-    {
       "id": "28796622150",
       "repo": "mcp",
       "repoUrl": "https://github.com/projectatomai/mcp",
@@ -262,6 +262,18 @@
       "count": 1,
       "sha": "63aad7b",
       "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
+    },
+    {
+      "id": "28796621989",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "b47e3d1",
+      "url": "https://github.com/projectatomai/jobley/commit/b47e3d1a246658439abde4ffe5a955304a9eddc4"
     },
     {
       "id": "28801384995",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "93b5394",
       "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
-    },
-    {
-      "id": "28699749513",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T14:52:43Z",
-      "kind": "ship",
-      "title": "Describe Glimmer as our social network, not a life coach",
-      "count": 1,
-      "sha": "ecdfef3",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/ecdfef3abdb021bd30ca64596de3fe32ee6774e2"
     }
   ]
 }
