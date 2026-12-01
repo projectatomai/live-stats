@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T23:55:38.019Z",
+  "generated": "2026-12-01T00:51:10.666Z",
   "user": "projectatomai",
   "items": [
     {
@@ -240,6 +240,18 @@
       "url": "https://github.com/projectatomai/mcp/commit/19dae76017ac6761c834eb881e35b465e72884fb"
     },
     {
+      "id": "28779054063",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "0e5643f",
+      "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
+    },
+    {
       "id": "28682421173",
       "repo": "inkspring",
       "repoUrl": "https://github.com/projectatomai/inkspring",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "3071e72",
       "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
-    },
-    {
-      "id": "28685164593",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-27T18:51:32Z",
-      "kind": "ship",
-      "title": "[jobley] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "1f33983",
-      "url": "https://github.com/projectatomai/jobley/commit/1f33983b1d2eaae671dc68731854a236d3906b0a"
     }
   ]
 }
