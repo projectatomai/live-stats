@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:39:38.476Z",
+  "generated": "2026-12-01T01:59:37.853Z",
   "user": "projectatomai",
   "items": [
     {
@@ -264,18 +264,6 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/e1bfeb0f39a8c0071a12ea75892ac7de787f1fa2"
     },
     {
-      "id": "28685434997",
-      "repo": "voxley",
-      "repoUrl": "https://github.com/projectatomai/voxley",
-      "site": "voxley.si",
-      "at": "2026-11-27T18:54:06Z",
-      "kind": "ship",
-      "title": "[voxley] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "c492e84",
-      "url": "https://github.com/projectatomai/voxley/commit/c492e84fa9f865e3ad9c0610e7a227cc7df19b11"
-    },
-    {
       "id": "28701551552",
       "repo": "opentalon",
       "repoUrl": "https://github.com/projectatomai/opentalon",
@@ -288,18 +276,6 @@
       "url": "https://github.com/projectatomai/opentalon/commit/c243da47e4530c24094b2c2545d8cb602a196ecf"
     },
     {
-      "id": "28685171591",
-      "repo": "mcp",
-      "repoUrl": "https://github.com/projectatomai/mcp",
-      "site": "projectatom.ai/apps",
-      "at": "2026-11-27T18:51:36Z",
-      "kind": "ship",
-      "title": "[mcp] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "123e6e6",
-      "url": "https://github.com/projectatomai/mcp/commit/123e6e680180350210716fd055012d07528f45b8"
-    },
-    {
       "id": "28690293679",
       "repo": "jotley",
       "repoUrl": "https://github.com/projectatomai/jotley",
@@ -310,18 +286,6 @@
       "count": 1,
       "sha": "3071e72",
       "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
-    },
-    {
-      "id": "28685164593",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-27T18:51:32Z",
-      "kind": "ship",
-      "title": "[jobley] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "1f33983",
-      "url": "https://github.com/projectatomai/jobley/commit/1f33983b1d2eaae671dc68731854a236d3906b0a"
     },
     {
       "id": "28690287461",
@@ -358,6 +322,41 @@
       "count": 1,
       "sha": "853d05c",
       "url": "https://github.com/projectatomai/voxley/commit/853d05c3c0310fc532e23092f4de4e6fce704f21"
+    },
+    {
+      "id": "28699749513",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-27T14:52:43Z",
+      "kind": "ship",
+      "title": "Describe Glimmer as our social network, not a life coach",
+      "count": 1,
+      "sha": "ecdfef3",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/ecdfef3abdb021bd30ca64596de3fe32ee6774e2"
+    },
+    {
+      "id": "21500713163",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-27T14:44:53Z",
+      "kind": "release",
+      "title": "Textley 1.1.10",
+      "tag": "v1.1.10",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.10"
+    },
+    {
+      "id": "28696786183",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-27T14:28:22Z",
+      "kind": "ship",
+      "title": "[jobley] A Project ATOM project: atom credit pill, feedback form for help, no Lab, newsletter or Protomota links",
+      "count": 1,
+      "sha": "505e589",
+      "url": "https://github.com/projectatomai/jobley/commit/505e5893723c456ad6d696ea4d431f17df863b33"
     }
   ]
 }
