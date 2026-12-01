@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T13:56:48.289Z",
+  "generated": "2026-12-01T16:56:51.357Z",
   "user": "projectatomai",
   "items": [
     {
@@ -73,6 +73,18 @@
       "count": 1,
       "sha": "485fe08",
       "url": "https://github.com/projectatomai/atom-platform/commit/485fe08a4811500137b632a5054267156fac1695"
+    },
+    {
+      "id": "28846410180",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T02:38:29Z",
+      "kind": "ship",
+      "title": "[atom] ATOM Homes with cleaning and maintenance add-ons; every company is for-profit",
+      "count": 1,
+      "sha": "7fd8837",
+      "url": "https://github.com/projectatomai/atom-platform/commit/7fd88373a57e3f2d722aba9ecbbbbd1124e2e22a"
     },
     {
       "id": "28751914995",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "a7a0377",
       "url": "https://github.com/projectatomai/bucksley-site/commit/a7a0377539c1d0f8a20a9b52301bd10a8341c4f1"
-    },
-    {
-      "id": "28754302729",
-      "repo": "jotley",
-      "repoUrl": "https://github.com/projectatomai/jotley",
-      "site": "jotley.ai",
-      "at": "2026-11-28T15:13:45Z",
-      "kind": "ship",
-      "title": "[jotley] show the atom icon in the Project ATOM pill",
-      "count": 1,
-      "sha": "1ba71e8",
-      "url": "https://github.com/projectatomai/jotley/commit/1ba71e87abec243ac13c449038e9659b50144fd4"
     }
   ]
 }
