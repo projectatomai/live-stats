@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T03:52:12.653Z",
+  "generated": "2026-12-01T04:47:47.342Z",
   "user": "projectatomai",
   "items": [
     {
@@ -168,6 +168,30 @@
       "url": "https://github.com/projectatomai/textley/commit/9da32baa9dca00891528e9d67ee04f7ede3a2929"
     },
     {
+      "id": "28796856533",
+      "repo": "ogre-teleop",
+      "repoUrl": "https://github.com/projectatomai/ogre-teleop",
+      "site": null,
+      "at": "2026-11-29T01:03:49Z",
+      "kind": "ship",
+      "title": "Use current public GitHub links",
+      "count": 1,
+      "sha": "2584f1b",
+      "url": "https://github.com/projectatomai/ogre-teleop/commit/2584f1ba56ecd6855ce4022cf584eb9fd677d1a3"
+    },
+    {
+      "id": "28796806029",
+      "repo": "inkspring",
+      "repoUrl": "https://github.com/projectatomai/inkspring",
+      "site": "inkspring.ai",
+      "at": "2026-11-29T01:02:46Z",
+      "kind": "ship",
+      "title": "Replace legacy product branding with Project ATOM",
+      "count": 1,
+      "sha": "f72b031",
+      "url": "https://github.com/projectatomai/inkspring/commit/f72b031371560cf495626974373b8ec9c32e7783"
+    },
+    {
       "id": "28779054063",
       "repo": "textley",
       "repoUrl": "https://github.com/projectatomai/textley",
@@ -178,6 +202,30 @@
       "count": 1,
       "sha": "0e5643f",
       "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
+    },
+    {
+      "id": "28796621989",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "b47e3d1",
+      "url": "https://github.com/projectatomai/jobley/commit/b47e3d1a246658439abde4ffe5a955304a9eddc4"
+    },
+    {
+      "id": "28796622150",
+      "repo": "mcp",
+      "repoUrl": "https://github.com/projectatomai/mcp",
+      "site": "projectatom.ai/apps",
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "63aad7b",
+      "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
     },
     {
       "id": "28754302729",
@@ -309,50 +357,6 @@
       "count": 1,
       "sha": "505e589",
       "url": "https://github.com/projectatomai/jobley/commit/505e5893723c456ad6d696ea4d431f17df863b33"
-    },
-    {
-      "id": "21392725891",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-26T14:39:22Z",
-      "kind": "release",
-      "title": "Textley 1.1.9",
-      "tag": "v1.1.9",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.9"
-    },
-    {
-      "id": "21387062133",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-26T13:41:02Z",
-      "kind": "release",
-      "title": "Textley 1.1.8",
-      "tag": "v1.1.8",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.8"
-    },
-    {
-      "id": "21371070724",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-26T10:47:52Z",
-      "kind": "release",
-      "title": "Textley 1.1.7",
-      "tag": "v1.1.7",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.7"
-    },
-    {
-      "id": "21320510741",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-25T23:11:14Z",
-      "kind": "release",
-      "title": "Textley 1.1.6",
-      "tag": "v1.1.6",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.6"
     }
   ]
 }
