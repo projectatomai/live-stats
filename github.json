@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T00:51:10.666Z",
+  "generated": "2026-12-01T01:39:38.476Z",
   "user": "projectatomai",
   "items": [
     {
@@ -204,42 +204,6 @@
       "url": "https://github.com/projectatomai/textley/commit/3f64885d76b35323740e30cf4e8d0ff38ec43b0d"
     },
     {
-      "id": "28682830387",
-      "repo": "skills-resolve-merge-conflicts",
-      "repoUrl": "https://github.com/projectatomai/skills-resolve-merge-conflicts",
-      "site": null,
-      "at": "2026-11-29T01:03:54Z",
-      "kind": "ship",
-      "title": "Use current public GitHub links",
-      "count": 1,
-      "sha": "d05be90",
-      "url": "https://github.com/projectatomai/skills-resolve-merge-conflicts/commit/d05be90e2da9bf9bbf9fe84c3d22b48c2f9a5bd2"
-    },
-    {
-      "id": "28682819804",
-      "repo": "ogre-lab",
-      "repoUrl": "https://github.com/projectatomai/ogre-lab",
-      "site": null,
-      "at": "2026-11-29T01:03:46Z",
-      "kind": "ship",
-      "title": "Use current public GitHub links",
-      "count": 1,
-      "sha": "d641c9f",
-      "url": "https://github.com/projectatomai/ogre-lab/commit/d641c9f6c9900514bf84d0095b3cfde972995437"
-    },
-    {
-      "id": "28682589870",
-      "repo": "mcp",
-      "repoUrl": "https://github.com/projectatomai/mcp",
-      "site": "projectatom.ai/apps",
-      "at": "2026-11-29T01:00:42Z",
-      "kind": "ship",
-      "title": "Remove legacy links from Project ATOM public surfaces",
-      "count": 1,
-      "sha": "19dae76",
-      "url": "https://github.com/projectatomai/mcp/commit/19dae76017ac6761c834eb881e35b465e72884fb"
-    },
-    {
       "id": "28779054063",
       "repo": "textley",
       "repoUrl": "https://github.com/projectatomai/textley",
@@ -250,18 +214,6 @@
       "count": 1,
       "sha": "0e5643f",
       "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
-    },
-    {
-      "id": "28682421173",
-      "repo": "inkspring",
-      "repoUrl": "https://github.com/projectatomai/inkspring",
-      "site": "inkspring.ai",
-      "at": "2026-11-29T00:58:34Z",
-      "kind": "ship",
-      "title": "Update public documentation to Project ATOM branding",
-      "count": 1,
-      "sha": "dc4db31",
-      "url": "https://github.com/projectatomai/inkspring/commit/dc4db31d57f6f1e3e24f1c71b7dfd89de36977ca"
     },
     {
       "id": "28754302729",
@@ -358,6 +310,54 @@
       "count": 1,
       "sha": "3071e72",
       "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
+    },
+    {
+      "id": "28685164593",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-27T18:51:32Z",
+      "kind": "ship",
+      "title": "[jobley] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "1f33983",
+      "url": "https://github.com/projectatomai/jobley/commit/1f33983b1d2eaae671dc68731854a236d3906b0a"
+    },
+    {
+      "id": "28690287461",
+      "repo": "inkspring",
+      "repoUrl": "https://github.com/projectatomai/inkspring",
+      "site": "inkspring.ai",
+      "at": "2026-11-27T18:51:30Z",
+      "kind": "ship",
+      "title": "[inkspring] release under The Unlicense (public domain)",
+      "count": 1,
+      "sha": "7a27672",
+      "url": "https://github.com/projectatomai/inkspring/commit/7a276726c9a96a3d7ff270ad69b8a2e971d28f5d"
+    },
+    {
+      "id": "28705831154",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-27T18:46:24Z",
+      "kind": "ship",
+      "title": "Apps are now public domain (Unlicense), not MIT",
+      "count": 1,
+      "sha": "93b5394",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
+    },
+    {
+      "id": "28687058323",
+      "repo": "voxley",
+      "repoUrl": "https://github.com/projectatomai/voxley",
+      "site": "voxley.si",
+      "at": "2026-11-27T16:40:25Z",
+      "kind": "ship",
+      "title": "[voxley] remove the automatic support card; it lives in Settings only, rating request kept",
+      "count": 1,
+      "sha": "853d05c",
+      "url": "https://github.com/projectatomai/voxley/commit/853d05c3c0310fc532e23092f4de4e6fce704f21"
     }
   ]
 }
