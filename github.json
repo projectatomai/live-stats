@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-01T18:49:37.512Z",
+  "generated": "2026-12-01T19:44:35.228Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28857567518",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-12-01T04:29:58Z",
+      "kind": "ship",
+      "title": "Move Bucksley visitor welcome above homepage hero",
+      "count": 1,
+      "sha": "7330d65",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/7330d6529074d3bc09f392875e24cf5b00c14636"
+    },
     {
       "id": "28835006619",
       "repo": "atom-platform",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "63aad7b",
       "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
-    },
-    {
-      "id": "28801384995",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "a7a0377",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/a7a0377539c1d0f8a20a9b52301bd10a8341c4f1"
     }
   ]
 }
