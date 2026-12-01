@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-01T07:49:35.176Z",
+  "generated": "2026-12-01T07:59:13.692Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28810091135",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T02:40:45Z",
+      "kind": "ship",
+      "title": "[atom] ATOM Homes land strategy: buy cheap land and keep homes affordable",
+      "count": 1,
+      "sha": "8883cdd",
+      "url": "https://github.com/projectatomai/atom-platform/commit/8883cdd32becf76b217920304e6fbb9a2a54bddd"
+    },
     {
       "id": "28798975200",
       "repo": "atom-platform",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "e1bfeb0",
       "url": "https://github.com/projectatomai/bucksley-site/commit/e1bfeb0f39a8c0071a12ea75892ac7de787f1fa2"
-    },
-    {
-      "id": "28701551552",
-      "repo": "opentalon",
-      "repoUrl": "https://github.com/projectatomai/opentalon",
-      "site": "opentalon.ai",
-      "at": "2026-11-27T18:51:38Z",
-      "kind": "ship",
-      "title": "[opentalon] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "c243da4",
-      "url": "https://github.com/projectatomai/opentalon/commit/c243da47e4530c24094b2c2545d8cb602a196ecf"
     }
   ]
 }
