@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-01T13:45:32.559Z",
+  "generated": "2026-12-01T13:56:48.289Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28835006619",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T02:43:56Z",
+      "kind": "ship",
+      "title": "[glimmer] hiring: read every resume, interview in arrival order",
+      "count": 1,
+      "sha": "922baeb",
+      "url": "https://github.com/projectatomai/atom-platform/commit/922baeb56159f12727d2beb47de2d07a1dd97f3d"
+    },
+    {
+      "id": "28834985056",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T02:43:41Z",
+      "kind": "ship",
+      "title": "[glimmer] hiring: replace three strikes with correcting behavior",
+      "count": 1,
+      "sha": "23d1ff6",
+      "url": "https://github.com/projectatomai/atom-platform/commit/23d1ff6775ceee841aff1daffeaa3c63d53ba747"
+    },
     {
       "id": "28810091135",
       "repo": "atom-platform",
@@ -13,6 +37,18 @@
       "count": 1,
       "sha": "8883cdd",
       "url": "https://github.com/projectatomai/atom-platform/commit/8883cdd32becf76b217920304e6fbb9a2a54bddd"
+    },
+    {
+      "id": "28834685846",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T02:40:26Z",
+      "kind": "ship",
+      "title": "[atom] ATOM Homes mortgage legal review (NMLS/SAFE, TILA/RESPA, no builder seller-finance exclusion); ATOM Services worker classification",
+      "count": 1,
+      "sha": "1f6c569",
+      "url": "https://github.com/projectatomai/atom-platform/commit/1f6c5690604de43d42e2865be6d597c28c07fdf0"
     },
     {
       "id": "28798975200",
@@ -322,42 +358,6 @@
       "count": 1,
       "sha": "1ba71e8",
       "url": "https://github.com/projectatomai/jotley/commit/1ba71e87abec243ac13c449038e9659b50144fd4"
-    },
-    {
-      "id": "28761030008",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-28T15:12:33Z",
-      "kind": "ship",
-      "title": "[jobley] use the atom icon in the Project ATOM pill",
-      "count": 1,
-      "sha": "cd47f2c",
-      "url": "https://github.com/projectatomai/jobley/commit/cd47f2ca3f3c35978b7302fd15fff2588bb6487b"
-    },
-    {
-      "id": "28744812032",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-28T13:17:35Z",
-      "kind": "ship",
-      "title": "[jobley] fair-pay rule, the $100-an-hour floor and the human-review promise in the apps",
-      "count": 1,
-      "sha": "1510b02",
-      "url": "https://github.com/projectatomai/jobley/commit/1510b021a5cfe6023cfe716041eb7cc739e2599d"
-    },
-    {
-      "id": "28702630653",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-27T19:03:15Z",
-      "kind": "ship",
-      "title": "Update privacy and terms for Project ATOM",
-      "count": 1,
-      "sha": "e1bfeb0",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/e1bfeb0f39a8c0071a12ea75892ac7de787f1fa2"
     }
   ]
 }
