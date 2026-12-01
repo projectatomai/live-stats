@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T02:28:20.853Z",
+  "generated": "2026-12-01T03:26:05.859Z",
   "user": "projectatomai",
   "items": [
     {
@@ -300,18 +300,6 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/93b53941fd39eb1910786eced677dc714fcbd627"
     },
     {
-      "id": "28687058323",
-      "repo": "voxley",
-      "repoUrl": "https://github.com/projectatomai/voxley",
-      "site": "voxley.si",
-      "at": "2026-11-27T16:40:25Z",
-      "kind": "ship",
-      "title": "[voxley] remove the automatic support card; it lives in Settings only, rating request kept",
-      "count": 1,
-      "sha": "853d05c",
-      "url": "https://github.com/projectatomai/voxley/commit/853d05c3c0310fc532e23092f4de4e6fce704f21"
-    },
-    {
       "id": "28699749513",
       "repo": "bucksley-site",
       "repoUrl": "https://github.com/projectatomai/bucksley-site",
@@ -356,6 +344,17 @@
       "title": "Textley 1.1.9",
       "tag": "v1.1.9",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.9"
+    },
+    {
+      "id": "21387062133",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-26T13:41:02Z",
+      "kind": "release",
+      "title": "Textley 1.1.8",
+      "tag": "v1.1.8",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.8"
     }
   ]
 }
