@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-01T04:47:47.342Z",
+  "generated": "2026-12-01T05:22:02.037Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28798975200",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T02:40:04Z",
+      "kind": "ship",
+      "title": "[atom] ATOM Homes land strategy: buy cheap land and build its value",
+      "count": 1,
+      "sha": "26cfcdf",
+      "url": "https://github.com/projectatomai/atom-platform/commit/26cfcdfa878fc6ed4208c8d75720cc195365626c"
+    },
     {
       "id": "28751914995",
       "repo": "atom-platform",
@@ -168,6 +180,18 @@
       "url": "https://github.com/projectatomai/textley/commit/9da32baa9dca00891528e9d67ee04f7ede3a2929"
     },
     {
+      "id": "28799479307",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-29T01:23:54Z",
+      "kind": "ship",
+      "title": "Pause public app downloads and update feeds",
+      "count": 1,
+      "sha": "12784de",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/12784dee46c90303476cc6e4e6e72c11b2582e56"
+    },
+    {
       "id": "28796856533",
       "repo": "ogre-teleop",
       "repoUrl": "https://github.com/projectatomai/ogre-teleop",
@@ -286,30 +310,6 @@
       "count": 1,
       "sha": "c243da4",
       "url": "https://github.com/projectatomai/opentalon/commit/c243da47e4530c24094b2c2545d8cb602a196ecf"
-    },
-    {
-      "id": "28690293679",
-      "repo": "jotley",
-      "repoUrl": "https://github.com/projectatomai/jotley",
-      "site": "jotley.ai",
-      "at": "2026-11-27T18:51:34Z",
-      "kind": "ship",
-      "title": "[jotley] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "3071e72",
-      "url": "https://github.com/projectatomai/jotley/commit/3071e725d76d5a42881904450ab94827c2e4fc3b"
-    },
-    {
-      "id": "28690287461",
-      "repo": "inkspring",
-      "repoUrl": "https://github.com/projectatomai/inkspring",
-      "site": "inkspring.ai",
-      "at": "2026-11-27T18:51:30Z",
-      "kind": "ship",
-      "title": "[inkspring] release under The Unlicense (public domain)",
-      "count": 1,
-      "sha": "7a27672",
-      "url": "https://github.com/projectatomai/inkspring/commit/7a276726c9a96a3d7ff270ad69b8a2e971d28f5d"
     },
     {
       "id": "28705831154",
