@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T03:26:05.859Z",
+  "generated": "2026-12-01T03:52:12.653Z",
   "user": "projectatomai",
   "items": [
     {
@@ -168,30 +168,6 @@
       "url": "https://github.com/projectatomai/textley/commit/9da32baa9dca00891528e9d67ee04f7ede3a2929"
     },
     {
-      "id": "28687439184",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-29T03:22:08Z",
-      "kind": "ship",
-      "title": "Document how to contribute through a fork and pull request",
-      "count": 1,
-      "sha": "410d5cf",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/410d5cfefc1ec90c95fd96d218c73100438f7e1a"
-    },
-    {
-      "id": "28687438783",
-      "repo": "bucksley",
-      "repoUrl": "https://github.com/projectatomai/bucksley",
-      "site": "bucksley.ai",
-      "at": "2026-11-29T03:22:07Z",
-      "kind": "ship",
-      "title": "Document how to contribute through a fork and pull request",
-      "count": 1,
-      "sha": "2b49d12",
-      "url": "https://github.com/projectatomai/bucksley/commit/2b49d122bb5b65633fe07d487a31789b5625b4f0"
-    },
-    {
       "id": "28779054063",
       "repo": "textley",
       "repoUrl": "https://github.com/projectatomai/textley",
@@ -355,6 +331,28 @@
       "title": "Textley 1.1.8",
       "tag": "v1.1.8",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.8"
+    },
+    {
+      "id": "21371070724",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-26T10:47:52Z",
+      "kind": "release",
+      "title": "Textley 1.1.7",
+      "tag": "v1.1.7",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.7"
+    },
+    {
+      "id": "21320510741",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-25T23:11:14Z",
+      "kind": "release",
+      "title": "Textley 1.1.6",
+      "tag": "v1.1.6",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.6"
     }
   ]
 }
