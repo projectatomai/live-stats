@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T19:56:43.941Z",
+  "generated": "2026-12-02T20:22:22.712Z",
   "user": "projectatomai",
   "items": [
     {
@@ -144,6 +144,18 @@
       "count": 1,
       "sha": "85c47ef",
       "url": "https://github.com/projectatomai/hosting-research/commit/85c47ef39df0e08e488ed5c9a371b22ed7495e0c"
+    },
+    {
+      "id": "28951206962",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:09:50Z",
+      "kind": "ship",
+      "title": "Tradenook: full site with app, local nooks and good-trades pages, careers request form",
+      "count": 1,
+      "sha": "119730f",
+      "url": "https://github.com/projectatomai/hosting-research/commit/119730f248d9ae69c333ebea9389174d8a20d327"
     },
     {
       "id": "28925378478",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "68d0347",
       "url": "https://github.com/projectatomai/atom-platform/commit/68d0347011c46784ad6368db9c7f55a7c8adcf06"
-    },
-    {
-      "id": "28908257427",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:28:10Z",
-      "kind": "ship",
-      "title": "[glimmer-ui] USB keyboard and mouse from the drivers' HID queue",
-      "count": 1,
-      "sha": "07319ef",
-      "url": "https://github.com/projectatomai/atom-platform/commit/07319ef146feaac69df318ae7132a56d003f3e91"
     }
   ]
 }
