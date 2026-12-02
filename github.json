@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T19:01:11.429Z",
+  "generated": "2026-12-02T19:33:02.350Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28948816852",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T16:11:50Z",
+      "kind": "ship",
+      "title": "branch-gen: copy for Mac-hosted sites",
+      "count": 1,
+      "sha": "62f3101",
+      "url": "https://github.com/projectatomai/hosting-research/commit/62f3101adf0f0c8b50fe39104214000e7c035d23"
+    },
     {
       "id": "28943336721",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "6262f8a",
       "url": "https://github.com/projectatomai/atom-platform/commit/6262f8a936269aca9c7a4c5a92eae77aaf20e19b"
-    },
-    {
-      "id": "28944288727",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:25:10Z",
-      "kind": "ship",
-      "title": "[nvidia] kernel runs NVIDIA's resource manager: KernelHost on kapi, opt-in core link",
-      "count": 1,
-      "sha": "d25292d",
-      "url": "https://github.com/projectatomai/atom-platform/commit/d25292dbf13baf6776ba42c3d70f29ec7f4c5571"
     }
   ]
 }
