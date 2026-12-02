@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T01:39:26.607Z",
+  "generated": "2026-12-02T02:50:50.467Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28885518288",
+      "repo": "groundroom-site",
+      "repoUrl": "https://github.com/projectatomai/groundroom-site",
+      "site": null,
+      "at": "2026-12-01T19:06:12Z",
+      "kind": "ship",
+      "title": "Groundroom lives at groundroom.ai on Cloudflare Pages; apply via projectatom.ai/jobs",
+      "count": 1,
+      "sha": "2ca4dc7",
+      "url": "https://github.com/projectatomai/groundroom-site/commit/2ca4dc74ace2d0582c4cbae8876c5ddf2d219f49"
+    },
     {
       "id": "28857567518",
       "repo": "bucksley-site",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "f72b031",
       "url": "https://github.com/projectatomai/inkspring/commit/f72b031371560cf495626974373b8ec9c32e7783"
-    },
-    {
-      "id": "28779054063",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "0e5643f",
-      "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
     }
   ]
 }
