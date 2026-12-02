@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T10:56:59.021Z",
+  "generated": "2026-12-02T11:20:04.504Z",
   "user": "projectatomai",
   "items": [
     {
@@ -63,6 +63,30 @@
       "url": "https://github.com/projectatomai/atom-platform/commit/56768f29524a482edd47c5da7576e941a865edc8"
     },
     {
+      "id": "28919951151",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T21:59:39Z",
+      "kind": "ship",
+      "title": "Cyclical: link the Mac download",
+      "count": 2,
+      "sha": "9b911ce",
+      "url": "https://github.com/projectatomai/hosting-research/commit/9b911cec4a44e2b8bab5253d55a94e0f337ca8d0"
+    },
+    {
+      "id": "28919659295",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T20:59:13Z",
+      "kind": "ship",
+      "title": "Clothworks: new site for clothworks.ai (tapered pants, gray/black shirts, slip-ons, own fabric research)",
+      "count": 1,
+      "sha": "bb7198f",
+      "url": "https://github.com/projectatomai/hosting-research/commit/bb7198f93e7b7468e2eda072b6263cefd886b403"
+    },
+    {
       "id": "28912759525",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -73,6 +97,18 @@
       "count": 1,
       "sha": "34a86ad",
       "url": "https://github.com/projectatomai/hosting-research/commit/34a86ad9f49883162cc166696594065c9b34e289"
+    },
+    {
+      "id": "28919326912",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T20:57:03Z",
+      "kind": "ship",
+      "title": "Common Grocer: basket icon, University Park opening line, local farmer area",
+      "count": 1,
+      "sha": "68acc0c",
+      "url": "https://github.com/projectatomai/hosting-research/commit/68acc0cd399de736aa6331aa1d6470771bebb8ef"
     },
     {
       "id": "28907924885",
@@ -323,41 +359,6 @@
       "count": 1,
       "sha": "633e90f",
       "url": "https://github.com/projectatomai/skills/commit/633e90feffc8c3e3157cfffad33f96252ef7495f"
-    },
-    {
-      "id": "21639735901",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-29T12:46:55Z",
-      "kind": "release",
-      "title": "Textley 1.1.11",
-      "tag": "v1.1.11",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.11"
-    },
-    {
-      "id": "28806006182",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-29T02:10:04Z",
-      "kind": "ship",
-      "title": "Restore public app downloads using the existing signed release",
-      "count": 1,
-      "sha": "46d96ff",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/46d96ff96e0a9f412cfac702be3590e362969487"
-    },
-    {
-      "id": "28799479307",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-29T01:23:54Z",
-      "kind": "ship",
-      "title": "Pause public app downloads and update feeds",
-      "count": 1,
-      "sha": "12784de",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/12784dee46c90303476cc6e4e6e72c11b2582e56"
     }
   ]
 }
