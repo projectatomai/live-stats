@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T13:21:42.809Z",
+  "generated": "2026-12-02T13:36:11.005Z",
   "user": "projectatomai",
   "items": [
     {
@@ -13,6 +13,18 @@
       "count": 1,
       "sha": "2dcd3cd",
       "url": "https://github.com/projectatomai/hosting-research/commit/2dcd3cd99d3ed04ea14e7bfd4b5db6c53f047745"
+    },
+    {
+      "id": "28928075249",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:31:09Z",
+      "kind": "ship",
+      "title": "Watch Encyclopedia: single-color bezel on the travel watch photo",
+      "count": 1,
+      "sha": "376e1c2",
+      "url": "https://github.com/projectatomai/hosting-research/commit/376e1c297a0d21c113b03acfba1a3a3bdeaab059"
     },
     {
       "id": "28920153393",
@@ -349,18 +361,6 @@
       "count": 1,
       "sha": "7330d65",
       "url": "https://github.com/projectatomai/bucksley-site/commit/7330d6529074d3bc09f392875e24cf5b00c14636"
-    },
-    {
-      "id": "28922623947",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:47:17Z",
-      "kind": "ship",
-      "title": "Glimmer hiring: everyone applies at projectatom.ai/jobs",
-      "count": 1,
-      "sha": "1870f40",
-      "url": "https://github.com/projectatomai/atom-platform/commit/1870f40c5ddb5165420558647817bf9962bffcbb"
     }
   ]
 }
