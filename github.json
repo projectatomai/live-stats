@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T02:50:50.467Z",
+  "generated": "2026-12-02T03:24:26.632Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28887788328",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T19:25:42Z",
+      "kind": "ship",
+      "title": "Remove all links and mentions of other sites from domain sites",
+      "count": 1,
+      "sha": "e6de4f8",
+      "url": "https://github.com/projectatomai/hosting-research/commit/e6de4f88c4efc794cabb8f16b919af536db809f4"
+    },
     {
       "id": "28885518288",
       "repo": "groundroom-site",
@@ -180,18 +192,6 @@
       "count": 1,
       "sha": "d82c290",
       "url": "https://github.com/projectatomai/atom-platform/commit/d82c29038921922d2f115745ec4ce41f112353a7"
-    },
-    {
-      "id": "28731786681",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-11-30T12:03:54Z",
-      "kind": "ship",
-      "title": "Document direct at-cost ATOM hardware distribution policy",
-      "count": 1,
-      "sha": "1bfb35c",
-      "url": "https://github.com/projectatomai/atom-platform/commit/1bfb35c0aa850283ca24a12a95b8d5eb6c7e4844"
     },
     {
       "id": "28868829807",
