@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T13:36:11.005Z",
+  "generated": "2026-12-02T13:57:01.121Z",
   "user": "projectatomai",
   "items": [
     {
@@ -13,6 +13,18 @@
       "count": 1,
       "sha": "2dcd3cd",
       "url": "https://github.com/projectatomai/hosting-research/commit/2dcd3cd99d3ed04ea14e7bfd4b5db6c53f047745"
+    },
+    {
+      "id": "28929833178",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:47:39Z",
+      "kind": "ship",
+      "title": "clearwake.ai: Mac download and app screenshot",
+      "count": 1,
+      "sha": "c095ad3",
+      "url": "https://github.com/projectatomai/hosting-research/commit/c095ad3900fb4f1b2683fa5ab9ce6a303ccf42fa"
     },
     {
       "id": "28928075249",
@@ -145,6 +157,18 @@
       "count": 6,
       "sha": "343164e",
       "url": "https://github.com/projectatomai/atom-platform/commit/343164ec504fedd287746cc30d9deec655ec8b54"
+    },
+    {
+      "id": "28929774297",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:22:27Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] README: user mode status and ownership",
+      "count": 1,
+      "sha": "531628c",
+      "url": "https://github.com/projectatomai/atom-platform/commit/531628c4b77b84b1140e7a06d45c2bef5d7bb31a"
     },
     {
       "id": "28907174458",
@@ -337,30 +361,6 @@
       "count": 1,
       "sha": "427c060",
       "url": "https://github.com/projectatomai/bucksley-site/commit/427c0602625b12941dd91d2b4f10d527a6e241a9"
-    },
-    {
-      "id": "28895410622",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T18:06:53Z",
-      "kind": "ship",
-      "title": "[glimmer] Document kiosk VM recovery and live update results",
-      "count": 5,
-      "sha": "70d6c4b",
-      "url": "https://github.com/projectatomai/atom-platform/commit/70d6c4b1d593dd22c88a48fe8aa7c4c3e3aa94cd"
-    },
-    {
-      "id": "28857567518",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-12-01T04:29:58Z",
-      "kind": "ship",
-      "title": "Move Bucksley visitor welcome above homepage hero",
-      "count": 1,
-      "sha": "7330d65",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/7330d6529074d3bc09f392875e24cf5b00c14636"
     }
   ]
 }
