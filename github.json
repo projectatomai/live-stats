@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-02T14:57:50.244Z",
+  "generated": "2026-12-02T15:18:57.823Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "22015729720",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-12-02T15:01:06Z",
+      "kind": "release",
+      "title": "Text Editor 1.1.14",
+      "tag": "v1.1.14",
+      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.14"
+    },
     {
       "id": "28933373340",
       "repo": "hosting-research",
@@ -121,6 +132,18 @@
       "count": 1,
       "sha": "3cc0d3e",
       "url": "https://github.com/projectatomai/atom-platform/commit/3cc0d3e8c9d444f06be8ccdc2d2c81fe3afb26f4"
+    },
+    {
+      "id": "28934481080",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T23:00:03Z",
+      "kind": "ship",
+      "title": "docs/cuda: describe UVM's RM flow, what is verified and what is not",
+      "count": 3,
+      "sha": "e5e45eb",
+      "url": "https://github.com/projectatomai/atom-platform/commit/e5e45eb82559235e84b0763b21bc6ab77db7d474"
     },
     {
       "id": "28933099032",
@@ -279,6 +302,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/9b911cec4a44e2b8bab5253d55a94e0f337ca8d0"
     },
     {
+      "id": "28934629006",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T21:56:46Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] our own Rust kernel: UEFI boot, own GDT/IDT/paging, PCIe, NVIDIA ID, Glimmer screen",
+      "count": 1,
+      "sha": "2995fdd",
+      "url": "https://github.com/projectatomai/atom-platform/commit/2995fdddd7324905e1e569cb535051be49692296"
+    },
+    {
       "id": "28926201264",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -325,42 +360,6 @@
       "count": 1,
       "sha": "68acc0c",
       "url": "https://github.com/projectatomai/hosting-research/commit/68acc0cd399de736aa6331aa1d6470771bebb8ef"
-    },
-    {
-      "id": "28907924885",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T20:21:55Z",
-      "kind": "ship",
-      "title": "Add commongrocer.ai: Common Grocer grocery store site",
-      "count": 1,
-      "sha": "50deaa8",
-      "url": "https://github.com/projectatomai/hosting-research/commit/50deaa8fc674beb5386627eee5bbbc77656d6e44"
-    },
-    {
-      "id": "28930107561",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T20:18:06Z",
-      "kind": "ship",
-      "title": "[wallet] Never lose the wallet: 12-word phrase, device copies, guided recovery",
-      "count": 1,
-      "sha": "6abf4ab",
-      "url": "https://github.com/projectatomai/atom-platform/commit/6abf4ab990150cbd43eefe53a4dfe7dd9cf25522"
-    },
-    {
-      "id": "28905660399",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T20:05:16Z",
-      "kind": "ship",
-      "title": "KindPaw: pet products only, remove easy-clean fabrics",
-      "count": 1,
-      "sha": "b46dec7",
-      "url": "https://github.com/projectatomai/hosting-research/commit/b46dec764f69da7f7ea1190e4e5c91d26ff97d00"
     }
   ]
 }
