@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-02T07:59:44.412Z",
+  "generated": "2026-12-02T08:27:01.486Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28909016576",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:34:19Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] linux-abi: bind /dev/nvidia* to the ported RM core",
+      "count": 1,
+      "sha": "fb478e4",
+      "url": "https://github.com/projectatomai/atom-platform/commit/fb478e4a70b311573949c1f8abcab019f117f9ec"
+    },
+    {
+      "id": "28908257427",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:28:10Z",
+      "kind": "ship",
+      "title": "[glimmer-ui] USB keyboard and mouse from the drivers' HID queue",
+      "count": 1,
+      "sha": "07319ef",
+      "url": "https://github.com/projectatomai/atom-platform/commit/07319ef146feaac69df318ae7132a56d003f3e91"
+    },
+    {
+      "id": "28907853893",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:24:42Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] storage: VM self-test (listings, host CRC32 checks, \\EFI\\GLIMMER writes, refused writes)",
+      "count": 6,
+      "sha": "343164e",
+      "url": "https://github.com/projectatomai/atom-platform/commit/343164ec504fedd287746cc30d9deec655ec8b54"
+    },
     {
       "id": "28907174458",
       "repo": "atom-platform",
@@ -13,6 +49,18 @@
       "count": 1,
       "sha": "56768f2",
       "url": "https://github.com/projectatomai/atom-platform/commit/56768f29524a482edd47c5da7576e941a865edc8"
+    },
+    {
+      "id": "28907924885",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T20:21:55Z",
+      "kind": "ship",
+      "title": "Add commongrocer.ai: Common Grocer grocery store site",
+      "count": 1,
+      "sha": "50deaa8",
+      "url": "https://github.com/projectatomai/hosting-research/commit/50deaa8fc674beb5386627eee5bbbc77656d6e44"
     },
     {
       "id": "28905660399",
@@ -310,54 +358,6 @@
       "count": 1,
       "sha": "2584f1b",
       "url": "https://github.com/projectatomai/ogre-teleop/commit/2584f1ba56ecd6855ce4022cf584eb9fd677d1a3"
-    },
-    {
-      "id": "28796806029",
-      "repo": "inkspring",
-      "repoUrl": "https://github.com/projectatomai/inkspring",
-      "site": "inkspring.ai",
-      "at": "2026-11-29T01:02:46Z",
-      "kind": "ship",
-      "title": "Replace legacy product branding with Project ATOM",
-      "count": 1,
-      "sha": "f72b031",
-      "url": "https://github.com/projectatomai/inkspring/commit/f72b031371560cf495626974373b8ec9c32e7783"
-    },
-    {
-      "id": "28779054063",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "0e5643f",
-      "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
-    },
-    {
-      "id": "28796621989",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "b47e3d1",
-      "url": "https://github.com/projectatomai/jobley/commit/b47e3d1a246658439abde4ffe5a955304a9eddc4"
-    },
-    {
-      "id": "28796622150",
-      "repo": "mcp",
-      "repoUrl": "https://github.com/projectatomai/mcp",
-      "site": "projectatom.ai/apps",
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "63aad7b",
-      "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
     }
   ]
 }
