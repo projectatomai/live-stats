@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T13:57:01.121Z",
+  "generated": "2026-12-02T14:23:11.716Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28930299500",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T13:16:08Z",
+      "kind": "ship",
+      "title": "Publish Chew & Rinse oral-care research landing page",
+      "count": 1,
+      "sha": "103588b",
+      "url": "https://github.com/projectatomai/hosting-research/commit/103588b61ed3dc2fe71ef72df5e1e578922ab8b7"
+    },
     {
       "id": "28923750736",
       "repo": "hosting-research",
@@ -133,6 +145,18 @@
       "count": 1,
       "sha": "07319ef",
       "url": "https://github.com/projectatomai/atom-platform/commit/07319ef146feaac69df318ae7132a56d003f3e91"
+    },
+    {
+      "id": "28930282462",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:26:11Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] storage: shut NVMe controllers down cleanly before reboot",
+      "count": 1,
+      "sha": "6262f8a",
+      "url": "https://github.com/projectatomai/atom-platform/commit/6262f8a936269aca9c7a4c5a92eae77aaf20e19b"
     },
     {
       "id": "28923050916",
@@ -279,6 +303,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/50deaa8fc674beb5386627eee5bbbc77656d6e44"
     },
     {
+      "id": "28930107561",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T20:18:06Z",
+      "kind": "ship",
+      "title": "[wallet] Never lose the wallet: 12-word phrase, device copies, guided recovery",
+      "count": 1,
+      "sha": "6abf4ab",
+      "url": "https://github.com/projectatomai/atom-platform/commit/6abf4ab990150cbd43eefe53a4dfe7dd9cf25522"
+    },
+    {
       "id": "28905660399",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -325,42 +361,6 @@
       "count": 1,
       "sha": "2e66242",
       "url": "https://github.com/projectatomai/skills/commit/2e66242c2f0b9cd83205a26e3452169703f741ad"
-    },
-    {
-      "id": "28885518288",
-      "repo": "groundroom-site",
-      "repoUrl": "https://github.com/projectatomai/groundroom-site",
-      "site": null,
-      "at": "2026-12-01T19:06:12Z",
-      "kind": "ship",
-      "title": "Groundroom lives at groundroom.ai on Cloudflare Pages; apply via projectatom.ai/jobs",
-      "count": 1,
-      "sha": "2ca4dc7",
-      "url": "https://github.com/projectatomai/groundroom-site/commit/2ca4dc74ace2d0582c4cbae8876c5ddf2d219f49"
-    },
-    {
-      "id": "28920730128",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T19:06:10Z",
-      "kind": "ship",
-      "title": "Add small static sites for our unused domains",
-      "count": 1,
-      "sha": "d64d141",
-      "url": "https://github.com/projectatomai/hosting-research/commit/d64d141feef43ca101fa082ff1daeae464f5631e"
-    },
-    {
-      "id": "28913995963",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-12-01T18:11:01Z",
-      "kind": "ship",
-      "title": "Remove cross promotion: Glimmer, volunteer and More from Project ATOM blocks",
-      "count": 1,
-      "sha": "427c060",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/427c0602625b12941dd91d2b4f10d527a6e241a9"
     }
   ]
 }
