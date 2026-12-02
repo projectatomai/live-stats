@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T17:19:04.597Z",
+  "generated": "2026-12-02T17:56:21.126Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28943336721",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T15:40:39Z",
+      "kind": "ship",
+      "title": "Describe Evenharbor’s planned nationwide rollout",
+      "count": 1,
+      "sha": "8baf2d9",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8baf2d9e51c7723eabf6ab8ff2b4b45541d800da"
+    },
     {
       "id": "28941131805",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "56768f2",
       "url": "https://github.com/projectatomai/atom-platform/commit/56768f29524a482edd47c5da7576e941a865edc8"
-    },
-    {
-      "id": "28921389986",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:11:42Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] UEFI runtime services in the kernel (variables, reset), drivers::poll idle hook",
-      "count": 1,
-      "sha": "e4a6773",
-      "url": "https://github.com/projectatomai/atom-platform/commit/e4a6773ff5fe78f933f0bbaec5c1a484fa741318"
     }
   ]
 }
