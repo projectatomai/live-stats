@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T05:37:03.218Z",
+  "generated": "2026-12-02T05:49:54.986Z",
   "user": "projectatomai",
   "items": [
     {
@@ -157,18 +157,6 @@
       "count": 1,
       "sha": "5c2bc41",
       "url": "https://github.com/projectatomai/pulsecanvas/commit/5c2bc411207703c9a1461fbdf4f0ce5ad0be0885"
-    },
-    {
-      "id": "28740482992",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-30T13:20:10Z",
-      "kind": "ship",
-      "title": "Declare English as the Text Editor interface language",
-      "count": 1,
-      "sha": "3ad2cfc",
-      "url": "https://github.com/projectatomai/textley/commit/3ad2cfc58382424594bd3429ba03b1f641b02d2f"
     },
     {
       "id": "21730017282",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "0e5643f",
       "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
+    },
+    {
+      "id": "28796621989",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "b47e3d1",
+      "url": "https://github.com/projectatomai/jobley/commit/b47e3d1a246658439abde4ffe5a955304a9eddc4"
     }
   ]
 }
