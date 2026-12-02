@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T12:28:32.658Z",
+  "generated": "2026-12-02T12:52:57.574Z",
   "user": "projectatomai",
   "items": [
     {
@@ -25,6 +25,18 @@
       "count": 1,
       "sha": "85c47ef",
       "url": "https://github.com/projectatomai/hosting-research/commit/85c47ef39df0e08e488ed5c9a371b22ed7495e0c"
+    },
+    {
+      "id": "28925378478",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:04:57Z",
+      "kind": "ship",
+      "title": "[fieldofwhy] add gouache illustrations and og image",
+      "count": 1,
+      "sha": "8b174f0",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8b174f020610960d9a7ba39cfe96425cfdbe8073"
     },
     {
       "id": "28924278163",
@@ -61,6 +73,18 @@
       "count": 1,
       "sha": "3cc0d3e",
       "url": "https://github.com/projectatomai/atom-platform/commit/3cc0d3e8c9d444f06be8ccdc2d2c81fe3afb26f4"
+    },
+    {
+      "id": "28924898876",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:37:37Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] SMP scheduler: every CPU runs threads (shared run queue, per-CPU idle/timer/GDT/TSS/GS block, on_cpu handoff, resched and T",
+      "count": 1,
+      "sha": "0af09c4",
+      "url": "https://github.com/projectatomai/atom-platform/commit/0af09c4de0451974002167355afbb932cb80385d"
     },
     {
       "id": "28909016576",
@@ -219,6 +243,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/b46dec764f69da7f7ea1190e4e5c91d26ff97d00"
     },
     {
+      "id": "28924790454",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-12-01T19:37:53Z",
+      "kind": "ship",
+      "title": "Make Bucksley independent: no Project ATOM, counter or feedback; footer is © Bucksley",
+      "count": 1,
+      "sha": "f1f4f1e",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/f1f4f1e1e355c7c3addf4a9d6e9527258c61c00d"
+    },
+    {
       "id": "28887788328",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -325,42 +361,6 @@
       "count": 1,
       "sha": "922baeb",
       "url": "https://github.com/projectatomai/atom-platform/commit/922baeb56159f12727d2beb47de2d07a1dd97f3d"
-    },
-    {
-      "id": "28834985056",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:43:41Z",
-      "kind": "ship",
-      "title": "[glimmer] hiring: replace three strikes with correcting behavior",
-      "count": 1,
-      "sha": "23d1ff6",
-      "url": "https://github.com/projectatomai/atom-platform/commit/23d1ff6775ceee841aff1daffeaa3c63d53ba747"
-    },
-    {
-      "id": "28810091135",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:40:45Z",
-      "kind": "ship",
-      "title": "[atom] ATOM Homes land strategy: buy cheap land and keep homes affordable",
-      "count": 1,
-      "sha": "8883cdd",
-      "url": "https://github.com/projectatomai/atom-platform/commit/8883cdd32becf76b217920304e6fbb9a2a54bddd"
-    },
-    {
-      "id": "28834685846",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:40:26Z",
-      "kind": "ship",
-      "title": "[atom] ATOM Homes mortgage legal review (NMLS/SAFE, TILA/RESPA, no builder seller-finance exclusion); ATOM Services worker classification",
-      "count": 1,
-      "sha": "1f6c569",
-      "url": "https://github.com/projectatomai/atom-platform/commit/1f6c5690604de43d42e2865be6d597c28c07fdf0"
     }
   ]
 }
