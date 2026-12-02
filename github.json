@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T06:33:12.001Z",
+  "generated": "2026-12-02T06:59:42.296Z",
   "user": "projectatomai",
   "items": [
     {
@@ -145,18 +145,6 @@
       "count": 1,
       "sha": "088a5c6",
       "url": "https://github.com/projectatomai/atom-platform/commit/088a5c640977da30fde33260be20fea8047a2f18"
-    },
-    {
-      "id": "28740721774",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-11-30T13:22:36Z",
-      "kind": "ship",
-      "title": "Ship the Visualizer interface in English only",
-      "count": 1,
-      "sha": "5c2bc41",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/5c2bc411207703c9a1461fbdf4f0ce5ad0be0885"
     },
     {
       "id": "21730017282",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "63aad7b",
       "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
+    },
+    {
+      "id": "28801384995",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "a7a0377",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/a7a0377539c1d0f8a20a9b52301bd10a8341c4f1"
     }
   ]
 }
