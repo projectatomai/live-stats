@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T19:33:02.350Z",
+  "generated": "2026-12-02T19:56:43.941Z",
   "user": "projectatomai",
   "items": [
     {
@@ -156,6 +156,18 @@
       "count": 1,
       "sha": "8b174f0",
       "url": "https://github.com/projectatomai/hosting-research/commit/8b174f020610960d9a7ba39cfe96425cfdbe8073"
+    },
+    {
+      "id": "28950499833",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-12-02T01:02:45Z",
+      "kind": "ship",
+      "title": "Add Careers page with one-field request form",
+      "count": 1,
+      "sha": "8378e32",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/8378e32d9a3d21851acbb8c41b30950570843e3d"
     },
     {
       "id": "28924278163",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "07319ef",
       "url": "https://github.com/projectatomai/atom-platform/commit/07319ef146feaac69df318ae7132a56d003f3e91"
-    },
-    {
-      "id": "28930282462",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:26:11Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] storage: shut NVMe controllers down cleanly before reboot",
-      "count": 1,
-      "sha": "6262f8a",
-      "url": "https://github.com/projectatomai/atom-platform/commit/6262f8a936269aca9c7a4c5a92eae77aaf20e19b"
     }
   ]
 }
