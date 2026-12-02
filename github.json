@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T20:22:22.712Z",
+  "generated": "2026-12-02T20:35:24.692Z",
   "user": "projectatomai",
   "items": [
     {
@@ -132,6 +132,18 @@
       "count": 1,
       "sha": "8337191",
       "url": "https://github.com/projectatomai/hosting-research/commit/8337191eb8f8d4a3cdea71c85080db26bd182878"
+    },
+    {
+      "id": "28952507633",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:21:09Z",
+      "kind": "ship",
+      "title": "Tradenook + Commonwake: full-width gallery tiles; no repeated photo on nooks page",
+      "count": 1,
+      "sha": "4dbd2d2",
+      "url": "https://github.com/projectatomai/hosting-research/commit/4dbd2d2b55c5d8e6d3e93e5726a20748b4f684be"
     },
     {
       "id": "28920153393",
@@ -348,18 +360,6 @@
       "count": 5,
       "sha": "18edca1",
       "url": "https://github.com/projectatomai/atom-platform/commit/18edca14789df813ff7c1aa4b5e472f375773dfa"
-    },
-    {
-      "id": "28944995593",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:31:48Z",
-      "kind": "ship",
-      "title": "[nvidia-glue] RM API for processes: RmFile open/ioctl/mmap plan/events; GPU open counting; display core sees probed GPUs",
-      "count": 1,
-      "sha": "68d0347",
-      "url": "https://github.com/projectatomai/atom-platform/commit/68d0347011c46784ad6368db9c7f55a7c8adcf06"
     }
   ]
 }
