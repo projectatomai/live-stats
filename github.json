@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T22:44:08.492Z",
+  "generated": "2026-12-02T22:56:07.907Z",
   "user": "projectatomai",
   "items": [
     {
@@ -13,6 +13,18 @@
       "count": 1,
       "sha": "8aab95b",
       "url": "https://github.com/projectatomai/hosting-research/commit/8aab95bcd6267a91ba7731df1ca67c530a7a4e75"
+    },
+    {
+      "id": "28961801580",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T17:16:03Z",
+      "kind": "ship",
+      "title": "Specify public daily coworker votes on Paywell",
+      "count": 1,
+      "sha": "cdd4051",
+      "url": "https://github.com/projectatomai/hosting-research/commit/cdd40512c8cdcc2b6a91b7edafbf59a9d9939f82"
     },
     {
       "id": "28948816852",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "0af09c4",
       "url": "https://github.com/projectatomai/atom-platform/commit/0af09c4de0451974002167355afbb932cb80385d"
-    },
-    {
-      "id": "28909016576",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:34:19Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] linux-abi: bind /dev/nvidia* to the ported RM core",
-      "count": 1,
-      "sha": "fb478e4",
-      "url": "https://github.com/projectatomai/atom-platform/commit/fb478e4a70b311573949c1f8abcab019f117f9ec"
     }
   ]
 }
