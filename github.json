@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T18:26:48.901Z",
+  "generated": "2026-12-02T18:51:37.078Z",
   "user": "projectatomai",
   "items": [
     {
@@ -108,6 +108,18 @@
       "count": 1,
       "sha": "376e1c2",
       "url": "https://github.com/projectatomai/hosting-research/commit/376e1c297a0d21c113b03acfba1a3a3bdeaab059"
+    },
+    {
+      "id": "28946280610",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:23:12Z",
+      "kind": "ship",
+      "title": "clearwake.ai: Rust browser site with downloads, web app and /fetch loader",
+      "count": 1,
+      "sha": "8337191",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8337191eb8f8d4a3cdea71c85080db26bd182878"
     },
     {
       "id": "28920153393",
@@ -230,6 +242,18 @@
       "url": "https://github.com/projectatomai/atom-platform/commit/3287f321766cbc63c061c691c690fe92a2efdb55"
     },
     {
+      "id": "28945962801",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:42:07Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] for the NVIDIA and CUDA ports: drivers::nvidia::init(info, devices) starts the RM with boot info, mem::alloc_frames_below, ",
+      "count": 1,
+      "sha": "73e3a1a",
+      "url": "https://github.com/projectatomai/atom-platform/commit/73e3a1a8e938d25be3192cc9b33b924ad9803650"
+    },
+    {
       "id": "28924898876",
       "repo": "atom-platform",
       "repoUrl": "https://github.com/projectatomai/atom-platform",
@@ -336,30 +360,6 @@
       "count": 1,
       "sha": "51453db",
       "url": "https://github.com/projectatomai/atom-platform/commit/51453dbb1ef50d8f725a23277f34593d7b22ec82"
-    },
-    {
-      "id": "28923050916",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T22:24:49Z",
-      "kind": "ship",
-      "title": "Cyclical: Mac download served by the library server",
-      "count": 1,
-      "sha": "99f2862",
-      "url": "https://github.com/projectatomai/hosting-research/commit/99f2862dcb694d46cfdb70255ab87a465ce6442d"
-    },
-    {
-      "id": "28944230538",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:24:49Z",
-      "kind": "ship",
-      "title": "[nvidia-glue] fetch-firmware.sh: GSP firmware 620.70.06 as boot modules",
-      "count": 1,
-      "sha": "c5ca5d1",
-      "url": "https://github.com/projectatomai/atom-platform/commit/c5ca5d1959dbcdbb796aeb0ecb0799009ece19ba"
     }
   ]
 }
