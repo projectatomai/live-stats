@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-02T22:56:07.907Z",
+  "generated": "2026-12-02T23:44:40.360Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28964973872",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-12-02T17:43:17Z",
+      "kind": "ship",
+      "title": "Research: how it works, how we're organized and how to start your own",
+      "count": 1,
+      "sha": "87c3064",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/87c306401fc40f65e2c0b9796f795f64ac8dc0d8"
+    },
+    {
+      "id": "28964763228",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T17:40:52Z",
+      "kind": "ship",
+      "title": "Add Lowline material sourcing and testing references",
+      "count": 1,
+      "sha": "3686ace",
+      "url": "https://github.com/projectatomai/hosting-research/commit/3686aceb36baf613d840d2a8e3b9aa6569c51a3d"
+    },
+    {
+      "id": "28964629835",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T17:39:53Z",
+      "kind": "ship",
+      "title": "Tradenook: no haggling, first offer that fits takes the item (site, app concept, research)",
+      "count": 1,
+      "sha": "fde1880",
+      "url": "https://github.com/projectatomai/hosting-research/commit/fde1880f2367db92ae765f6bda60031d279fc60f"
+    },
     {
       "id": "28960693244",
       "repo": "hosting-research",
@@ -324,42 +360,6 @@
       "count": 1,
       "sha": "5d193d3",
       "url": "https://github.com/projectatomai/atom-platform/commit/5d193d3b7eb6cb899439aa1ffa7b19b1f17c35b3"
-    },
-    {
-      "id": "28932683314",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:45:29Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] Secure Boot USB kit for Gojira (tools/sb-kit.sh) and Microsoft-only firmware VM modes: refused before db append, boots afte",
-      "count": 1,
-      "sha": "3287f32",
-      "url": "https://github.com/projectatomai/atom-platform/commit/3287f321766cbc63c061c691c690fe92a2efdb55"
-    },
-    {
-      "id": "28945962801",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:42:07Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] for the NVIDIA and CUDA ports: drivers::nvidia::init(info, devices) starts the RM with boot info, mem::alloc_frames_below, ",
-      "count": 1,
-      "sha": "73e3a1a",
-      "url": "https://github.com/projectatomai/atom-platform/commit/73e3a1a8e938d25be3192cc9b33b924ad9803650"
-    },
-    {
-      "id": "28924898876",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:37:37Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] SMP scheduler: every CPU runs threads (shared run queue, per-CPU idle/timer/GDT/TSS/GS block, on_cpu handoff, resched and T",
-      "count": 1,
-      "sha": "0af09c4",
-      "url": "https://github.com/projectatomai/atom-platform/commit/0af09c4de0451974002167355afbb932cb80385d"
     }
   ]
 }
