@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T07:50:28.775Z",
+  "generated": "2026-12-02T07:59:44.412Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28907174458",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:19:40Z",
+      "kind": "ship",
+      "title": "[glimmer-ui] Glimmer's native interface on our kernel",
+      "count": 1,
+      "sha": "56768f2",
+      "url": "https://github.com/projectatomai/atom-platform/commit/56768f29524a482edd47c5da7576e941a865edc8"
+    },
     {
       "id": "28905660399",
       "repo": "hosting-research",
@@ -227,18 +239,6 @@
       "count": 1,
       "sha": "633e90f",
       "url": "https://github.com/projectatomai/skills/commit/633e90feffc8c3e3157cfffad33f96252ef7495f"
-    },
-    {
-      "id": "28743344793",
-      "repo": "skills",
-      "repoUrl": "https://github.com/projectatomai/skills",
-      "site": "projectatom.ai/apps",
-      "at": "2026-11-29T14:48:17Z",
-      "kind": "ship",
-      "title": "Add end-to-end Project ATOM launch and deployment skills",
-      "count": 1,
-      "sha": "d48e0eb",
-      "url": "https://github.com/projectatomai/skills/commit/d48e0eb58692ad1654823cd3a40e596ce7bb6316"
     },
     {
       "id": "28746443379",
