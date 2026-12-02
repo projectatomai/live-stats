@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T17:56:21.126Z",
+  "generated": "2026-12-02T18:26:48.901Z",
   "user": "projectatomai",
   "items": [
     {
@@ -266,6 +266,30 @@
       "url": "https://github.com/projectatomai/atom-platform/commit/819b11d710714a7e53b2ee2baca242e9aaf3bdf5"
     },
     {
+      "id": "28945141689",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:33:25Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] README: hardware drivers status",
+      "count": 5,
+      "sha": "18edca1",
+      "url": "https://github.com/projectatomai/atom-platform/commit/18edca14789df813ff7c1aa4b5e472f375773dfa"
+    },
+    {
+      "id": "28944995593",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:31:48Z",
+      "kind": "ship",
+      "title": "[nvidia-glue] RM API for processes: RmFile open/ioctl/mmap plan/events; GPU open counting; display core sees probed GPUs",
+      "count": 1,
+      "sha": "68d0347",
+      "url": "https://github.com/projectatomai/atom-platform/commit/68d0347011c46784ad6368db9c7f55a7c8adcf06"
+    },
+    {
       "id": "28908257427",
       "repo": "atom-platform",
       "repoUrl": "https://github.com/projectatomai/atom-platform",
@@ -288,6 +312,18 @@
       "count": 1,
       "sha": "6262f8a",
       "url": "https://github.com/projectatomai/atom-platform/commit/6262f8a936269aca9c7a4c5a92eae77aaf20e19b"
+    },
+    {
+      "id": "28944288727",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:25:10Z",
+      "kind": "ship",
+      "title": "[nvidia] kernel runs NVIDIA's resource manager: KernelHost on kapi, opt-in core link",
+      "count": 1,
+      "sha": "d25292d",
+      "url": "https://github.com/projectatomai/atom-platform/commit/d25292dbf13baf6776ba42c3d70f29ec7f4c5571"
     },
     {
       "id": "28938276056",
@@ -314,52 +350,16 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/99f2862dcb694d46cfdb70255ab87a465ce6442d"
     },
     {
-      "id": "28907853893",
+      "id": "28944230538",
       "repo": "atom-platform",
       "repoUrl": "https://github.com/projectatomai/atom-platform",
       "site": null,
-      "at": "2026-12-01T22:24:42Z",
+      "at": "2026-12-01T22:24:49Z",
       "kind": "ship",
-      "title": "[glimmer-kernel] storage: VM self-test (listings, host CRC32 checks, \\EFI\\GLIMMER writes, refused writes)",
-      "count": 6,
-      "sha": "343164e",
-      "url": "https://github.com/projectatomai/atom-platform/commit/343164ec504fedd287746cc30d9deec655ec8b54"
-    },
-    {
-      "id": "28937968839",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:22:56Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] smp: start every MADT CPU (INIT/SIPI trampoline, per-CPU GDT/TSS, IDT, LAPIC), run_on() work slots; 8 of 8 CPUs online in V",
+      "title": "[nvidia-glue] fetch-firmware.sh: GSP firmware 620.70.06 as boot modules",
       "count": 1,
-      "sha": "1fafe06",
-      "url": "https://github.com/projectatomai/atom-platform/commit/1fafe060e4146dbedc3b6d508f95b4e01eec30f4"
-    },
-    {
-      "id": "28929774297",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:22:27Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] README: user mode status and ownership",
-      "count": 1,
-      "sha": "531628c",
-      "url": "https://github.com/projectatomai/atom-platform/commit/531628c4b77b84b1140e7a06d45c2bef5d7bb31a"
-    },
-    {
-      "id": "28907174458",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:19:40Z",
-      "kind": "ship",
-      "title": "[glimmer-ui] Glimmer's native interface on our kernel",
-      "count": 1,
-      "sha": "56768f2",
-      "url": "https://github.com/projectatomai/atom-platform/commit/56768f29524a482edd47c5da7576e941a865edc8"
+      "sha": "c5ca5d1",
+      "url": "https://github.com/projectatomai/atom-platform/commit/c5ca5d1959dbcdbb796aeb0ecb0799009ece19ba"
     }
   ]
 }
