@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T14:23:11.716Z",
+  "generated": "2026-12-02T14:46:59.967Z",
   "user": "projectatomai",
   "items": [
     {
@@ -109,6 +109,18 @@
       "count": 1,
       "sha": "3cc0d3e",
       "url": "https://github.com/projectatomai/atom-platform/commit/3cc0d3e8c9d444f06be8ccdc2d2c81fe3afb26f4"
+    },
+    {
+      "id": "28932683314",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:45:29Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] Secure Boot USB kit for Gojira (tools/sb-kit.sh) and Microsoft-only firmware VM modes: refused before db append, boots afte",
+      "count": 1,
+      "sha": "3287f32",
+      "url": "https://github.com/projectatomai/atom-platform/commit/3287f321766cbc63c061c691c690fe92a2efdb55"
     },
     {
       "id": "28924898876",
@@ -349,18 +361,6 @@
       "count": 1,
       "sha": "e6de4f8",
       "url": "https://github.com/projectatomai/hosting-research/commit/e6de4f88c4efc794cabb8f16b919af536db809f4"
-    },
-    {
-      "id": "28915799800",
-      "repo": "skills",
-      "repoUrl": "https://github.com/projectatomai/skills",
-      "site": "projectatom.ai/apps",
-      "at": "2026-12-01T19:25:29Z",
-      "kind": "ship",
-      "title": "glimmer-mcp: predict and do",
-      "count": 1,
-      "sha": "2e66242",
-      "url": "https://github.com/projectatomai/skills/commit/2e66242c2f0b9cd83205a26e3452169703f741ad"
     }
   ]
 }
