@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T12:52:57.574Z",
+  "generated": "2026-12-02T13:21:42.809Z",
   "user": "projectatomai",
   "items": [
     {
@@ -183,6 +183,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/9b911cec4a44e2b8bab5253d55a94e0f337ca8d0"
     },
     {
+      "id": "28926201264",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T21:53:10Z",
+      "kind": "ship",
+      "title": "brightiris.ai: three colors per frame with swatches (Harbor black/navy/clear, Willow tortoise/black/clear, Lumen blue/ruby/clear)",
+      "count": 1,
+      "sha": "c7f68a8",
+      "url": "https://github.com/projectatomai/hosting-research/commit/c7f68a8901665f6df4bd03bb0ae9b5cfa960b49e"
+    },
+    {
       "id": "28919659295",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -349,18 +361,6 @@
       "count": 1,
       "sha": "1870f40",
       "url": "https://github.com/projectatomai/atom-platform/commit/1870f40c5ddb5165420558647817bf9962bffcbb"
-    },
-    {
-      "id": "28835006619",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:43:56Z",
-      "kind": "ship",
-      "title": "[glimmer] hiring: read every resume, interview in arrival order",
-      "count": 1,
-      "sha": "922baeb",
-      "url": "https://github.com/projectatomai/atom-platform/commit/922baeb56159f12727d2beb47de2d07a1dd97f3d"
     }
   ]
 }
