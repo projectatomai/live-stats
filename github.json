@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T09:22:51.762Z",
+  "generated": "2026-12-02T09:46:48.209Z",
   "user": "projectatomai",
   "items": [
     {
@@ -51,6 +51,18 @@
       "url": "https://github.com/projectatomai/atom-platform/commit/56768f29524a482edd47c5da7576e941a865edc8"
     },
     {
+      "id": "28912759525",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T20:58:35Z",
+      "kind": "ship",
+      "title": "Common Grocer: add food photos",
+      "count": 1,
+      "sha": "34a86ad",
+      "url": "https://github.com/projectatomai/hosting-research/commit/34a86ad9f49883162cc166696594065c9b34e289"
+    },
+    {
       "id": "28907924885",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -97,6 +109,18 @@
       "count": 1,
       "sha": "2ca4dc7",
       "url": "https://github.com/projectatomai/groundroom-site/commit/2ca4dc74ace2d0582c4cbae8876c5ddf2d219f49"
+    },
+    {
+      "id": "28913995963",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-12-01T18:11:01Z",
+      "kind": "ship",
+      "title": "Remove cross promotion: Glimmer, volunteer and More from Project ATOM blocks",
+      "count": 1,
+      "sha": "427c060",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/427c0602625b12941dd91d2b4f10d527a6e241a9"
     },
     {
       "id": "28895410622",
@@ -334,30 +358,6 @@
       "count": 1,
       "sha": "07f9d59",
       "url": "https://github.com/projectatomai/skills-introduction-to-git/commit/07f9d595e8c480451452e1718ab9d5c956691c53"
-    },
-    {
-      "id": "28796856533",
-      "repo": "ogre-teleop",
-      "repoUrl": "https://github.com/projectatomai/ogre-teleop",
-      "site": null,
-      "at": "2026-11-29T01:03:49Z",
-      "kind": "ship",
-      "title": "Use current public GitHub links",
-      "count": 1,
-      "sha": "2584f1b",
-      "url": "https://github.com/projectatomai/ogre-teleop/commit/2584f1ba56ecd6855ce4022cf584eb9fd677d1a3"
-    },
-    {
-      "id": "28796806029",
-      "repo": "inkspring",
-      "repoUrl": "https://github.com/projectatomai/inkspring",
-      "site": "inkspring.ai",
-      "at": "2026-11-29T01:02:46Z",
-      "kind": "ship",
-      "title": "Replace legacy product branding with Project ATOM",
-      "count": 1,
-      "sha": "f72b031",
-      "url": "https://github.com/projectatomai/inkspring/commit/f72b031371560cf495626974373b8ec9c32e7783"
     }
   ]
 }
