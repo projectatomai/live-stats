@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T21:34:57.318Z",
+  "generated": "2026-12-02T22:44:08.492Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28960693244",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T17:38:54Z",
+      "kind": "ship",
+      "title": "Tradenook: app concept page (7 screens, trade model, matching), consignment with 50-50 split, small-item shipping with packing station and l",
+      "count": 1,
+      "sha": "8aab95b",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8aab95bcd6267a91ba7731df1ca67c530a7a4e75"
+    },
     {
       "id": "28948816852",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "fb478e4",
       "url": "https://github.com/projectatomai/atom-platform/commit/fb478e4a70b311573949c1f8abcab019f117f9ec"
-    },
-    {
-      "id": "28939582070",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:34:13Z",
-      "kind": "ship",
-      "title": "[nvidia-glue] uvm: rm_gpu_ops_* bindings for CUDA's unified-memory layer, GPU open by UUID",
-      "count": 1,
-      "sha": "819b11d",
-      "url": "https://github.com/projectatomai/atom-platform/commit/819b11d710714a7e53b2ee2baca242e9aaf3bdf5"
     }
   ]
 }
