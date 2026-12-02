@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T11:20:04.504Z",
+  "generated": "2026-12-02T11:35:07.406Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28920153393",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:12:16Z",
+      "kind": "ship",
+      "title": "fieldofwhy-interest: built-in defaults (deployed via dashboard)",
+      "count": 1,
+      "sha": "85c47ef",
+      "url": "https://github.com/projectatomai/hosting-research/commit/85c47ef39df0e08e488ed5c9a371b22ed7495e0c"
+    },
     {
       "id": "28918010093",
       "repo": "atom-platform",
@@ -171,6 +183,18 @@
       "url": "https://github.com/projectatomai/groundroom-site/commit/2ca4dc74ace2d0582c4cbae8876c5ddf2d219f49"
     },
     {
+      "id": "28920730128",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T19:06:10Z",
+      "kind": "ship",
+      "title": "Add small static sites for our unused domains",
+      "count": 1,
+      "sha": "d64d141",
+      "url": "https://github.com/projectatomai/hosting-research/commit/d64d141feef43ca101fa082ff1daeae464f5631e"
+    },
+    {
       "id": "28913995963",
       "repo": "bucksley-site",
       "repoUrl": "https://github.com/projectatomai/bucksley-site",
@@ -335,30 +359,6 @@
       "title": "Textley 1.1.12",
       "tag": "v1.1.12",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.12"
-    },
-    {
-      "id": "28761781030",
-      "repo": "project-atom-web",
-      "repoUrl": "https://github.com/projectatomai/project-atom-web",
-      "site": null,
-      "at": "2026-11-29T18:14:34Z",
-      "kind": "ship",
-      "title": "Publish Project ATOM film templates and original logo artwork",
-      "count": 1,
-      "sha": "b381f04",
-      "url": "https://github.com/projectatomai/project-atom-web/commit/b381f04daee16cf1a58c83e4287255f5ccaf7976"
-    },
-    {
-      "id": "28757209760",
-      "repo": "skills",
-      "repoUrl": "https://github.com/projectatomai/skills",
-      "site": "projectatom.ai/apps",
-      "at": "2026-11-29T16:17:04Z",
-      "kind": "ship",
-      "title": "Document ATOM content scope and add guidance maintenance skill",
-      "count": 1,
-      "sha": "633e90f",
-      "url": "https://github.com/projectatomai/skills/commit/633e90feffc8c3e3157cfffad33f96252ef7495f"
     }
   ]
 }
