@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:27:01.486Z",
+  "generated": "2026-12-02T09:22:51.762Z",
   "user": "projectatomai",
   "items": [
     {
@@ -289,18 +289,6 @@
       "url": "https://github.com/projectatomai/skills/commit/633e90feffc8c3e3157cfffad33f96252ef7495f"
     },
     {
-      "id": "28746443379",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-29T14:27:14Z",
-      "kind": "ship",
-      "title": "Show authentic Bucksley Mac UI with demo bank data",
-      "count": 1,
-      "sha": "c337393",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/c337393124f9e576947cd63c6c60a01f8bfd0685"
-    },
-    {
       "id": "21639735901",
       "repo": "textley",
       "repoUrl": "https://github.com/projectatomai/textley",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "2584f1b",
       "url": "https://github.com/projectatomai/ogre-teleop/commit/2584f1ba56ecd6855ce4022cf584eb9fd677d1a3"
+    },
+    {
+      "id": "28796806029",
+      "repo": "inkspring",
+      "repoUrl": "https://github.com/projectatomai/inkspring",
+      "site": "inkspring.ai",
+      "at": "2026-11-29T01:02:46Z",
+      "kind": "ship",
+      "title": "Replace legacy product branding with Project ATOM",
+      "count": 1,
+      "sha": "f72b031",
+      "url": "https://github.com/projectatomai/inkspring/commit/f72b031371560cf495626974373b8ec9c32e7783"
     }
   ]
 }
