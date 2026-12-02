@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T03:24:26.632Z",
+  "generated": "2026-12-02T03:49:09.270Z",
   "user": "projectatomai",
   "items": [
     {
@@ -168,18 +168,6 @@
       "title": "Text Editor 1.1.13",
       "tag": "v1.1.13",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.13"
-    },
-    {
-      "id": "28732052228",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-11-30T12:05:58Z",
-      "kind": "ship",
-      "title": "Document rugged RTX 5090 Linux laptop direction",
-      "count": 1,
-      "sha": "e5a1992",
-      "url": "https://github.com/projectatomai/atom-platform/commit/e5a19923baa5c9e986dca2ffb47fef79575ee6ae"
     },
     {
       "id": "28880560056",
@@ -358,6 +346,18 @@
       "count": 1,
       "sha": "f72b031",
       "url": "https://github.com/projectatomai/inkspring/commit/f72b031371560cf495626974373b8ec9c32e7783"
+    },
+    {
+      "id": "28779054063",
+      "repo": "textley",
+      "repoUrl": "https://github.com/projectatomai/textley",
+      "site": "textley.ai",
+      "at": "2026-11-29T00:58:39Z",
+      "kind": "ship",
+      "title": "Use Project ATOM branding and canonical repository links",
+      "count": 1,
+      "sha": "0e5643f",
+      "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
     }
   ]
 }
