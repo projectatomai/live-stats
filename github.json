@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T16:46:37.510Z",
+  "generated": "2026-12-02T17:19:04.597Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28941131805",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T15:26:21Z",
+      "kind": "ship",
+      "title": "Bright Iris: desk setup page (monitor + small computer or all-in-one instead of a laptop)",
+      "count": 1,
+      "sha": "67ce9a7",
+      "url": "https://github.com/projectatomai/hosting-research/commit/67ce9a712c10df3cbead83d81d9a8d1cbb2f08bf"
+    },
     {
       "id": "22015729720",
       "repo": "textley",
@@ -144,6 +156,30 @@
       "count": 1,
       "sha": "3cc0d3e",
       "url": "https://github.com/projectatomai/atom-platform/commit/3cc0d3e8c9d444f06be8ccdc2d2c81fe3afb26f4"
+    },
+    {
+      "id": "28941052854",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T23:45:59Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] boot log falls back to the internal boot ESP and saves again on restart; other CPUs keep time if CPU 0 stalls",
+      "count": 1,
+      "sha": "3717398",
+      "url": "https://github.com/projectatomai/atom-platform/commit/37173980634c81dd7aad2897981f1fa4f61f5548"
+    },
+    {
+      "id": "28940559205",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T23:43:02Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] run-vm: MEM and CPU overrides (12 GiB boot verified)",
+      "count": 1,
+      "sha": "bba6831",
+      "url": "https://github.com/projectatomai/atom-platform/commit/bba68315b847da7b7c57389b99cbf849b39c55b1"
     },
     {
       "id": "28934481080",
@@ -324,42 +360,6 @@
       "count": 1,
       "sha": "e4a6773",
       "url": "https://github.com/projectatomai/atom-platform/commit/e4a6773ff5fe78f933f0bbaec5c1a484fa741318"
-    },
-    {
-      "id": "28921223455",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:10:25Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] loader reads \\glimmer\\modules (GSP firmware) into BootInfo; kapi::modules",
-      "count": 1,
-      "sha": "d39fe99",
-      "url": "https://github.com/projectatomai/atom-platform/commit/d39fe99aa4ba28882bcb2c9cddd0e0f769d3f0c4"
-    },
-    {
-      "id": "28919951151",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T21:59:39Z",
-      "kind": "ship",
-      "title": "Cyclical: link the Mac download",
-      "count": 2,
-      "sha": "9b911ce",
-      "url": "https://github.com/projectatomai/hosting-research/commit/9b911cec4a44e2b8bab5253d55a94e0f337ca8d0"
-    },
-    {
-      "id": "28934629006",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T21:56:46Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] our own Rust kernel: UEFI boot, own GDT/IDT/paging, PCIe, NVIDIA ID, Glimmer screen",
-      "count": 1,
-      "sha": "2995fdd",
-      "url": "https://github.com/projectatomai/atom-platform/commit/2995fdddd7324905e1e569cb535051be49692296"
     }
   ]
 }
