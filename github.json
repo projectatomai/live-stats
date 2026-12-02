@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T15:18:57.823Z",
+  "generated": "2026-12-02T15:57:06.554Z",
   "user": "projectatomai",
   "items": [
     {
@@ -12,6 +12,18 @@
       "title": "Text Editor 1.1.14",
       "tag": "v1.1.14",
       "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.14"
+    },
+    {
+      "id": "28936717632",
+      "repo": "jobley",
+      "repoUrl": "https://github.com/projectatomai/jobley",
+      "site": null,
+      "at": "2026-12-02T14:55:33Z",
+      "kind": "ship",
+      "title": "[jobley] Remove all automatic prompts and support/feedback buttons",
+      "count": 1,
+      "sha": "7565f82",
+      "url": "https://github.com/projectatomai/jobley/commit/7565f829b40d00dee9222db57ac260dae02314ac"
     },
     {
       "id": "28933373340",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "34a86ad",
       "url": "https://github.com/projectatomai/hosting-research/commit/34a86ad9f49883162cc166696594065c9b34e289"
-    },
-    {
-      "id": "28919326912",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T20:57:03Z",
-      "kind": "ship",
-      "title": "Common Grocer: basket icon, University Park opening line, local farmer area",
-      "count": 1,
-      "sha": "68acc0c",
-      "url": "https://github.com/projectatomai/hosting-research/commit/68acc0cd399de736aa6331aa1d6470771bebb8ef"
     }
   ]
 }
