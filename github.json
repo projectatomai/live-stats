@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T11:35:07.406Z",
+  "generated": "2026-12-02T11:46:31.441Z",
   "user": "projectatomai",
   "items": [
     {
@@ -73,6 +73,30 @@
       "count": 1,
       "sha": "56768f2",
       "url": "https://github.com/projectatomai/atom-platform/commit/56768f29524a482edd47c5da7576e941a865edc8"
+    },
+    {
+      "id": "28921389986",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:11:42Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] UEFI runtime services in the kernel (variables, reset), drivers::poll idle hook",
+      "count": 1,
+      "sha": "e4a6773",
+      "url": "https://github.com/projectatomai/atom-platform/commit/e4a6773ff5fe78f933f0bbaec5c1a484fa741318"
+    },
+    {
+      "id": "28921223455",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:10:25Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] loader reads \\glimmer\\modules (GSP firmware) into BootInfo; kapi::modules",
+      "count": 1,
+      "sha": "d39fe99",
+      "url": "https://github.com/projectatomai/atom-platform/commit/d39fe99aa4ba28882bcb2c9cddd0e0f769d3f0c4"
     },
     {
       "id": "28919951151",
@@ -336,29 +360,6 @@
       "count": 1,
       "sha": "d82c290",
       "url": "https://github.com/projectatomai/atom-platform/commit/d82c29038921922d2f115745ec4ce41f112353a7"
-    },
-    {
-      "id": "28868829807",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-11-30T12:02:27Z",
-      "kind": "ship",
-      "title": "Document unified Glimmer media architecture and delivery plan",
-      "count": 1,
-      "sha": "97a5290",
-      "url": "https://github.com/projectatomai/atom-platform/commit/97a5290961e9c893d26c5cf4fd0b772a3eab4807"
-    },
-    {
-      "id": "21699459090",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-30T06:56:44Z",
-      "kind": "release",
-      "title": "Textley 1.1.12",
-      "tag": "v1.1.12",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.12"
     }
   ]
 }
