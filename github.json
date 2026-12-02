@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T09:46:48.209Z",
+  "generated": "2026-12-02T10:21:19.339Z",
   "user": "projectatomai",
   "items": [
     {
@@ -97,6 +97,18 @@
       "count": 1,
       "sha": "e6de4f8",
       "url": "https://github.com/projectatomai/hosting-research/commit/e6de4f88c4efc794cabb8f16b919af536db809f4"
+    },
+    {
+      "id": "28915799800",
+      "repo": "skills",
+      "repoUrl": "https://github.com/projectatomai/skills",
+      "site": "projectatom.ai/apps",
+      "at": "2026-12-01T19:25:29Z",
+      "kind": "ship",
+      "title": "glimmer-mcp: predict and do",
+      "count": 1,
+      "sha": "2e66242",
+      "url": "https://github.com/projectatomai/skills/commit/2e66242c2f0b9cd83205a26e3452169703f741ad"
     },
     {
       "id": "28885518288",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "12784de",
       "url": "https://github.com/projectatomai/bucksley-site/commit/12784dee46c90303476cc6e4e6e72c11b2582e56"
-    },
-    {
-      "id": "28801737075",
-      "repo": "skills-introduction-to-git",
-      "repoUrl": "https://github.com/projectatomai/skills-introduction-to-git",
-      "site": null,
-      "at": "2026-11-29T01:03:52Z",
-      "kind": "ship",
-      "title": "Use current public GitHub links",
-      "count": 1,
-      "sha": "07f9d59",
-      "url": "https://github.com/projectatomai/skills-introduction-to-git/commit/07f9d595e8c480451452e1718ab9d5c956691c53"
     }
   ]
 }
