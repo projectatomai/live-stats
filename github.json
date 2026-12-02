@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T14:46:59.967Z",
+  "generated": "2026-12-02T14:57:50.244Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28933373340",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T13:39:40Z",
+      "kind": "ship",
+      "title": "Homegrove: panoramic lanai gallery and project photos",
+      "count": 1,
+      "sha": "b0ca4a6",
+      "url": "https://github.com/projectatomai/hosting-research/commit/b0ca4a6c9b36a23647ef37499bc81b5fbf37153a"
+    },
     {
       "id": "28930299500",
       "repo": "hosting-research",
@@ -109,6 +121,18 @@
       "count": 1,
       "sha": "3cc0d3e",
       "url": "https://github.com/projectatomai/atom-platform/commit/3cc0d3e8c9d444f06be8ccdc2d2c81fe3afb26f4"
+    },
+    {
+      "id": "28933099032",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:48:42Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] console keeps the whole boot log (4 MiB) for saving to the boot stick",
+      "count": 1,
+      "sha": "5d193d3",
+      "url": "https://github.com/projectatomai/atom-platform/commit/5d193d3b7eb6cb899439aa1ffa7b19b1f17c35b3"
     },
     {
       "id": "28932683314",
@@ -337,30 +361,6 @@
       "count": 1,
       "sha": "b46dec7",
       "url": "https://github.com/projectatomai/hosting-research/commit/b46dec764f69da7f7ea1190e4e5c91d26ff97d00"
-    },
-    {
-      "id": "28924790454",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-12-01T19:37:53Z",
-      "kind": "ship",
-      "title": "Make Bucksley independent: no Project ATOM, counter or feedback; footer is © Bucksley",
-      "count": 1,
-      "sha": "f1f4f1e",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/f1f4f1e1e355c7c3addf4a9d6e9527258c61c00d"
-    },
-    {
-      "id": "28887788328",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T19:25:42Z",
-      "kind": "ship",
-      "title": "Remove all links and mentions of other sites from domain sites",
-      "count": 1,
-      "sha": "e6de4f8",
-      "url": "https://github.com/projectatomai/hosting-research/commit/e6de4f88c4efc794cabb8f16b919af536db809f4"
     }
   ]
 }
