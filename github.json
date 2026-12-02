@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T15:57:06.554Z",
+  "generated": "2026-12-02T16:22:53.849Z",
   "user": "projectatomai",
   "items": [
     {
@@ -230,6 +230,18 @@
       "url": "https://github.com/projectatomai/atom-platform/commit/6262f8a936269aca9c7a4c5a92eae77aaf20e19b"
     },
     {
+      "id": "28938276056",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:25:05Z",
+      "kind": "ship",
+      "title": "[nvidia-glue] kms: every nvkms_* in Rust; display core loads (nvKmsModuleLoad true)",
+      "count": 1,
+      "sha": "51453db",
+      "url": "https://github.com/projectatomai/atom-platform/commit/51453dbb1ef50d8f725a23277f34593d7b22ec82"
+    },
+    {
       "id": "28923050916",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -252,6 +264,18 @@
       "count": 6,
       "sha": "343164e",
       "url": "https://github.com/projectatomai/atom-platform/commit/343164ec504fedd287746cc30d9deec655ec8b54"
+    },
+    {
+      "id": "28937968839",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:22:56Z",
+      "kind": "ship",
+      "title": "[glimmer-kernel] smp: start every MADT CPU (INIT/SIPI trampoline, per-CPU GDT/TSS, IDT, LAPIC), run_on() work slots; 8 of 8 CPUs online in V",
+      "count": 1,
+      "sha": "1fafe06",
+      "url": "https://github.com/projectatomai/atom-platform/commit/1fafe060e4146dbedc3b6d508f95b4e01eec30f4"
     },
     {
       "id": "28929774297",
@@ -336,30 +360,6 @@
       "count": 1,
       "sha": "c7f68a8",
       "url": "https://github.com/projectatomai/hosting-research/commit/c7f68a8901665f6df4bd03bb0ae9b5cfa960b49e"
-    },
-    {
-      "id": "28919659295",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T20:59:13Z",
-      "kind": "ship",
-      "title": "Clothworks: new site for clothworks.ai (tapered pants, gray/black shirts, slip-ons, own fabric research)",
-      "count": 1,
-      "sha": "bb7198f",
-      "url": "https://github.com/projectatomai/hosting-research/commit/bb7198f93e7b7468e2eda072b6263cefd886b403"
-    },
-    {
-      "id": "28912759525",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-01T20:58:35Z",
-      "kind": "ship",
-      "title": "Common Grocer: add food photos",
-      "count": 1,
-      "sha": "34a86ad",
-      "url": "https://github.com/projectatomai/hosting-research/commit/34a86ad9f49883162cc166696594065c9b34e289"
     }
   ]
 }
