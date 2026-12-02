@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T18:51:37.078Z",
+  "generated": "2026-12-02T19:01:11.429Z",
   "user": "projectatomai",
   "items": [
     {
@@ -218,6 +218,18 @@
       "url": "https://github.com/projectatomai/atom-platform/commit/e5e45eb82559235e84b0763b21bc6ab77db7d474"
     },
     {
+      "id": "28947155818",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T22:54:23Z",
+      "kind": "ship",
+      "title": "[glimmer-ui] Boot log view: F2 or Settings > Boot log, NVIDIA-only filter, opens itself when NVIDIA bring-up fails",
+      "count": 1,
+      "sha": "74ebde0",
+      "url": "https://github.com/projectatomai/atom-platform/commit/74ebde0c1b8c8f0e6165aff39d99d2139400f689"
+    },
+    {
       "id": "28933099032",
       "repo": "atom-platform",
       "repoUrl": "https://github.com/projectatomai/atom-platform",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "d25292d",
       "url": "https://github.com/projectatomai/atom-platform/commit/d25292dbf13baf6776ba42c3d70f29ec7f4c5571"
-    },
-    {
-      "id": "28938276056",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:25:05Z",
-      "kind": "ship",
-      "title": "[nvidia-glue] kms: every nvkms_* in Rust; display core loads (nvKmsModuleLoad true)",
-      "count": 1,
-      "sha": "51453db",
-      "url": "https://github.com/projectatomai/atom-platform/commit/51453dbb1ef50d8f725a23277f34593d7b22ec82"
     }
   ]
 }
