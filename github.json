@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T06:59:42.296Z",
+  "generated": "2026-12-02T07:50:28.775Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28905660399",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T20:05:16Z",
+      "kind": "ship",
+      "title": "KindPaw: pet products only, remove easy-clean fabrics",
+      "count": 1,
+      "sha": "b46dec7",
+      "url": "https://github.com/projectatomai/hosting-research/commit/b46dec764f69da7f7ea1190e4e5c91d26ff97d00"
+    },
     {
       "id": "28887788328",
       "repo": "hosting-research",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "63aad7b",
       "url": "https://github.com/projectatomai/mcp/commit/63aad7b9d93e4a3e3b437354ca1ab26406f3e061"
-    },
-    {
-      "id": "28801384995",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "a7a0377",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/a7a0377539c1d0f8a20a9b52301bd10a8341c4f1"
     }
   ]
 }
