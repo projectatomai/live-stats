@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T03:49:09.270Z",
+  "generated": "2026-12-02T05:21:37.009Z",
   "user": "projectatomai",
   "items": [
     {
@@ -25,6 +25,18 @@
       "count": 1,
       "sha": "2ca4dc7",
       "url": "https://github.com/projectatomai/groundroom-site/commit/2ca4dc74ace2d0582c4cbae8876c5ddf2d219f49"
+    },
+    {
+      "id": "28895410622",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T18:06:53Z",
+      "kind": "ship",
+      "title": "[glimmer] Document kiosk VM recovery and live update results",
+      "count": 5,
+      "sha": "70d6c4b",
+      "url": "https://github.com/projectatomai/atom-platform/commit/70d6c4b1d593dd22c88a48fe8aa7c4c3e3aa94cd"
     },
     {
       "id": "28857567518",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "f72b031",
       "url": "https://github.com/projectatomai/inkspring/commit/f72b031371560cf495626974373b8ec9c32e7783"
-    },
-    {
-      "id": "28779054063",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "0e5643f",
-      "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
     }
   ]
 }
