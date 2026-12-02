@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T01:12:08.557Z",
+  "generated": "2026-12-02T01:39:26.607Z",
   "user": "projectatomai",
   "items": [
     {
@@ -156,6 +156,18 @@
       "count": 1,
       "sha": "e5a1992",
       "url": "https://github.com/projectatomai/atom-platform/commit/e5a19923baa5c9e986dca2ffb47fef79575ee6ae"
+    },
+    {
+      "id": "28880560056",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-11-30T12:04:11Z",
+      "kind": "ship",
+      "title": "Require worldwide hardware shipping from day one",
+      "count": 1,
+      "sha": "d82c290",
+      "url": "https://github.com/projectatomai/atom-platform/commit/d82c29038921922d2f115745ec4ce41f112353a7"
     },
     {
       "id": "28731786681",
@@ -346,18 +358,6 @@
       "count": 1,
       "sha": "0e5643f",
       "url": "https://github.com/projectatomai/textley/commit/0e5643fd5637e0e316d46cf4d3a2d766f01f57ce"
-    },
-    {
-      "id": "28796621989",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-11-29T00:58:39Z",
-      "kind": "ship",
-      "title": "Use Project ATOM branding and canonical repository links",
-      "count": 1,
-      "sha": "b47e3d1",
-      "url": "https://github.com/projectatomai/jobley/commit/b47e3d1a246658439abde4ffe5a955304a9eddc4"
     }
   ]
 }
