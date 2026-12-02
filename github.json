@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T10:21:19.339Z",
+  "generated": "2026-12-02T10:56:59.021Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28918010093",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-02T00:51:38Z",
+      "kind": "ship",
+      "title": "[gpu-compute] wait for grids before the launch fence; fake GPU runs grids asynchronously",
+      "count": 1,
+      "sha": "3cc0d3e",
+      "url": "https://github.com/projectatomai/atom-platform/commit/3cc0d3e8c9d444f06be8ccdc2d2c81fe3afb26f4"
+    },
     {
       "id": "28909016576",
       "repo": "atom-platform",
@@ -241,18 +253,6 @@
       "count": 1,
       "sha": "7fd8837",
       "url": "https://github.com/projectatomai/atom-platform/commit/7fd88373a57e3f2d722aba9ecbbbbd1124e2e22a"
-    },
-    {
-      "id": "28751914995",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-11-30T17:30:01Z",
-      "kind": "ship",
-      "title": "Build and verify the first Glimmer Media slice",
-      "count": 1,
-      "sha": "088a5c6",
-      "url": "https://github.com/projectatomai/atom-platform/commit/088a5c640977da30fde33260be20fea8047a2f18"
     },
     {
       "id": "21730017282",
