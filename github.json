@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T11:46:31.441Z",
+  "generated": "2026-12-02T12:28:32.658Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28923750736",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T01:49:17Z",
+      "kind": "ship",
+      "title": "clearwake.ai: hide the Android card until the APK exists",
+      "count": 1,
+      "sha": "2dcd3cd",
+      "url": "https://github.com/projectatomai/hosting-research/commit/2dcd3cd99d3ed04ea14e7bfd4b5db6c53f047745"
+    },
     {
       "id": "28920153393",
       "repo": "hosting-research",
@@ -13,6 +25,30 @@
       "count": 1,
       "sha": "85c47ef",
       "url": "https://github.com/projectatomai/hosting-research/commit/85c47ef39df0e08e488ed5c9a371b22ed7495e0c"
+    },
+    {
+      "id": "28924278163",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T00:55:33Z",
+      "kind": "ship",
+      "title": "Add Careers page with request form to every domain site",
+      "count": 1,
+      "sha": "04c67c5",
+      "url": "https://github.com/projectatomai/hosting-research/commit/04c67c502263b449983178b3e1c95b492aa9944d"
+    },
+    {
+      "id": "28923939971",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T00:51:45Z",
+      "kind": "ship",
+      "title": "Add cypressinbloom.com: Cypress in Bloom, planned Seattle storefront",
+      "count": 1,
+      "sha": "b96565b",
+      "url": "https://github.com/projectatomai/hosting-research/commit/b96565b31e3c715b7e96b59a370302c48ff5711a"
     },
     {
       "id": "28918010093",
@@ -49,6 +85,18 @@
       "count": 1,
       "sha": "07319ef",
       "url": "https://github.com/projectatomai/atom-platform/commit/07319ef146feaac69df318ae7132a56d003f3e91"
+    },
+    {
+      "id": "28923050916",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-01T22:24:49Z",
+      "kind": "ship",
+      "title": "Cyclical: Mac download served by the library server",
+      "count": 1,
+      "sha": "99f2862",
+      "url": "https://github.com/projectatomai/hosting-research/commit/99f2862dcb694d46cfdb70255ab87a465ce6442d"
     },
     {
       "id": "28907853893",
@@ -255,6 +303,18 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/7330d6529074d3bc09f392875e24cf5b00c14636"
     },
     {
+      "id": "28922623947",
+      "repo": "atom-platform",
+      "repoUrl": "https://github.com/projectatomai/atom-platform",
+      "site": null,
+      "at": "2026-12-01T02:47:17Z",
+      "kind": "ship",
+      "title": "Glimmer hiring: everyone applies at projectatom.ai/jobs",
+      "count": 1,
+      "sha": "1870f40",
+      "url": "https://github.com/projectatomai/atom-platform/commit/1870f40c5ddb5165420558647817bf9962bffcbb"
+    },
+    {
       "id": "28835006619",
       "repo": "atom-platform",
       "repoUrl": "https://github.com/projectatomai/atom-platform",
@@ -301,65 +361,6 @@
       "count": 1,
       "sha": "1f6c569",
       "url": "https://github.com/projectatomai/atom-platform/commit/1f6c5690604de43d42e2865be6d597c28c07fdf0"
-    },
-    {
-      "id": "28798975200",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:40:04Z",
-      "kind": "ship",
-      "title": "[atom] ATOM Homes land strategy: buy cheap land and build its value",
-      "count": 1,
-      "sha": "26cfcdf",
-      "url": "https://github.com/projectatomai/atom-platform/commit/26cfcdfa878fc6ed4208c8d75720cc195365626c"
-    },
-    {
-      "id": "28809999444",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:39:42Z",
-      "kind": "ship",
-      "title": "[atom] ATOM Services strategy: undercut PE-owned home services, no acquisitions",
-      "count": 1,
-      "sha": "485fe08",
-      "url": "https://github.com/projectatomai/atom-platform/commit/485fe08a4811500137b632a5054267156fac1695"
-    },
-    {
-      "id": "28846410180",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T02:38:29Z",
-      "kind": "ship",
-      "title": "[atom] ATOM Homes with cleaning and maintenance add-ons; every company is for-profit",
-      "count": 1,
-      "sha": "7fd8837",
-      "url": "https://github.com/projectatomai/atom-platform/commit/7fd88373a57e3f2d722aba9ecbbbbd1124e2e22a"
-    },
-    {
-      "id": "21730017282",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-11-30T12:37:45Z",
-      "kind": "release",
-      "title": "Text Editor 1.1.13",
-      "tag": "v1.1.13",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.13"
-    },
-    {
-      "id": "28880560056",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-11-30T12:04:11Z",
-      "kind": "ship",
-      "title": "Require worldwide hardware shipping from day one",
-      "count": 1,
-      "sha": "d82c290",
-      "url": "https://github.com/projectatomai/atom-platform/commit/d82c29038921922d2f115745ec4ce41f112353a7"
     }
   ]
 }
