@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T16:47:33.772Z",
+  "generated": "2026-12-03T17:20:19.821Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "29035430782",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T14:13:03Z",
+      "kind": "ship",
+      "title": "Paywell organization model: free, open, no banks, $100 an hour taxes included, weekly self-reported hours; replace minimum-wage wording on e",
+      "count": 1,
+      "sha": "54d11c1",
+      "url": "https://github.com/projectatomai/hosting-research/commit/54d11c14c17dff1b56b2daf46e0bed54f5502efa"
+    },
     {
       "id": "29032106163",
       "repo": "hosting-research",
@@ -349,18 +361,6 @@
       "count": 1,
       "sha": "f8d6881",
       "url": "https://github.com/projectatomai/hosting-research/commit/f8d68814f5e5a0654d0aa49817b9a897bcec951d"
-    },
-    {
-      "id": "28973459621",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T18:59:05Z",
-      "kind": "ship",
-      "title": "Name the home technology brand Swapwell (swapwell.ai)",
-      "count": 2,
-      "sha": "6329d54",
-      "url": "https://github.com/projectatomai/hosting-research/commit/6329d54deecabd16a1b6907a25a6d63c8dec8a29"
     }
   ]
 }
