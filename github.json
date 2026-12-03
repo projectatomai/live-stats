@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T03:50:13.329Z",
+  "generated": "2026-12-03T04:24:01.648Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28983883169",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T20:34:05Z",
+      "kind": "ship",
+      "title": "[everbuilt] more smart-home requirements and research; fix dead DOE/NREL links",
+      "count": 1,
+      "sha": "5158212",
+      "url": "https://github.com/projectatomai/hosting-research/commit/515821269bc93e6aea0ae57c61234b043f143d0a"
+    },
     {
       "id": "28980669699",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "85c47ef",
       "url": "https://github.com/projectatomai/hosting-research/commit/85c47ef39df0e08e488ed5c9a371b22ed7495e0c"
-    },
-    {
-      "id": "28951206962",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:09:50Z",
-      "kind": "ship",
-      "title": "Tradenook: full site with app, local nooks and good-trades pages, careers request form",
-      "count": 1,
-      "sha": "119730f",
-      "url": "https://github.com/projectatomai/hosting-research/commit/119730f248d9ae69c333ebea9389174d8a20d327"
     }
   ]
 }
