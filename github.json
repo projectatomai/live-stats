@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:47:41.255Z",
+  "generated": "2026-12-03T10:22:30.932Z",
   "user": "projectatomai",
   "items": [
     {
@@ -61,6 +61,18 @@
       "count": 1,
       "sha": "4ff6388",
       "url": "https://github.com/projectatomai/hosting-research/commit/4ff63884c2bf6d34b61d8c127991a3155b2c95be"
+    },
+    {
+      "id": "29007930376",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T23:34:31Z",
+      "kind": "ship",
+      "title": "Every site page links to its own code on Branchwell",
+      "count": 1,
+      "sha": "e9f766a",
+      "url": "https://github.com/projectatomai/hosting-research/commit/e9f766a99abfbf6108bb2df682e12a09bae12240"
     },
     {
       "id": "29006213585",
@@ -349,18 +361,6 @@
       "count": 1,
       "sha": "8aab95b",
       "url": "https://github.com/projectatomai/hosting-research/commit/8aab95bcd6267a91ba7731df1ca67c530a7a4e75"
-    },
-    {
-      "id": "28961801580",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T17:16:03Z",
-      "kind": "ship",
-      "title": "Specify public daily coworker votes on Paywell",
-      "count": 1,
-      "sha": "cdd4051",
-      "url": "https://github.com/projectatomai/hosting-research/commit/cdd40512c8cdcc2b6a91b7edafbf59a9d9939f82"
     }
   ]
 }
