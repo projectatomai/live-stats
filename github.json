@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T11:46:56.422Z",
+  "generated": "2026-12-03T12:53:54.863Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "29017325667",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T12:00:36Z",
+      "kind": "ship",
+      "title": "Calendarley: status is live, not coming soon",
+      "count": 1,
+      "sha": "7d204e1",
+      "url": "https://github.com/projectatomai/hosting-research/commit/7d204e16c6c3e1f9c00beca45881985b88a07525"
+    },
     {
       "id": "29012480566",
       "repo": "hosting-research",
@@ -349,18 +361,6 @@
       "count": 1,
       "sha": "0c95bae",
       "url": "https://github.com/projectatomai/hosting-research/commit/0c95bae59ce662967bdd6ff8a9ad31bfddb19908"
-    },
-    {
-      "id": "28964973872",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-12-02T17:43:17Z",
-      "kind": "ship",
-      "title": "Research: how it works, how we're organized and how to start your own",
-      "count": 1,
-      "sha": "87c3064",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/87c306401fc40f65e2c0b9796f795f64ac8dc0d8"
     }
   ]
 }
