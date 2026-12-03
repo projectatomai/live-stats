@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T02:52:22.392Z",
+  "generated": "2026-12-03T03:25:05.583Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28979146052",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T19:49:59Z",
+      "kind": "ship",
+      "title": "Branch note: prominent 'We're open source' band on every site, incl. Platewell, Stridewell, Swapwell",
+      "count": 1,
+      "sha": "661f5cc",
+      "url": "https://github.com/projectatomai/hosting-research/commit/661f5cc8bb7fffbf394f30594e7b73f6fc9d8930"
+    },
     {
       "id": "28978142880",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 2,
       "sha": "1b425d0",
       "url": "https://github.com/projectatomai/hosting-research/commit/1b425d068c7e75194ec19cf146acd2b77f61d7c1"
-    },
-    {
-      "id": "28925378478",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:04:57Z",
-      "kind": "ship",
-      "title": "[fieldofwhy] add gouache illustrations and og image",
-      "count": 1,
-      "sha": "8b174f0",
-      "url": "https://github.com/projectatomai/hosting-research/commit/8b174f020610960d9a7ba39cfe96425cfdbe8073"
     }
   ]
 }
