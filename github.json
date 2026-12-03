@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T07:02:14.344Z",
+  "generated": "2026-12-03T07:27:33.251Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28995721313",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T22:22:47Z",
+      "kind": "ship",
+      "title": "Swapwell Passkey Lock: rename to Face Unlock; auto-unlock on approach, auto-lock when door closed and you walk away",
+      "count": 1,
+      "sha": "9e99bf4",
+      "url": "https://github.com/projectatomai/hosting-research/commit/9e99bf4f98d2b624a40b29b8837fbbff23d99001"
+    },
     {
       "id": "28995504347",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "657b9fd",
       "url": "https://github.com/projectatomai/inkspring/commit/657b9fd4bf5175e1ce2c9a189c81f15fad40befd"
-    },
-    {
-      "id": "28988124292",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T11:53:58Z",
-      "kind": "ship",
-      "title": "kindpaw.ai: cat inflate-assist collar and cat wrap detail",
-      "count": 1,
-      "sha": "b1ac5a5",
-      "url": "https://github.com/projectatomai/hosting-research/commit/b1ac5a501b725ad19182888020d5a0b84c66e452"
     }
   ]
 }
