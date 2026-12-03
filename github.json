@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T05:22:57.789Z",
+  "generated": "2026-12-03T05:48:29.080Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28989920240",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T21:07:44Z",
+      "kind": "ship",
+      "title": "[glimmer] fix brand lookup (titles, not copyright lines); Sunlaid plan: own shingles, roof system, battery array, no Tesla",
+      "count": 1,
+      "sha": "dc1a81d",
+      "url": "https://github.com/projectatomai/hosting-research/commit/dc1a81de7a16bbed928a08e0aab3b1555702a187"
+    },
     {
       "id": "28987434032",
       "repo": "hosting-research",
@@ -302,6 +314,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/103588b61ed3dc2fe71ef72df5e1e578922ab8b7"
     },
     {
+      "id": "28990335809",
+      "repo": "inkspring",
+      "repoUrl": "https://github.com/projectatomai/inkspring",
+      "site": "inkspring.ai",
+      "at": "2026-12-02T12:11:50Z",
+      "kind": "ship",
+      "title": "[inkspring] remove iPhone/iPad support tickets and Sign in with Apple (passkeys-only rule)",
+      "count": 1,
+      "sha": "657b9fd",
+      "url": "https://github.com/projectatomai/inkspring/commit/657b9fd4bf5175e1ce2c9a189c81f15fad40befd"
+    },
+    {
       "id": "28988124292",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -336,30 +360,6 @@
       "count": 1,
       "sha": "2dcd3cd",
       "url": "https://github.com/projectatomai/hosting-research/commit/2dcd3cd99d3ed04ea14e7bfd4b5db6c53f047745"
-    },
-    {
-      "id": "28929833178",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:47:39Z",
-      "kind": "ship",
-      "title": "clearwake.ai: Mac download and app screenshot",
-      "count": 1,
-      "sha": "c095ad3",
-      "url": "https://github.com/projectatomai/hosting-research/commit/c095ad3900fb4f1b2683fa5ab9ce6a303ccf42fa"
-    },
-    {
-      "id": "28928075249",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:31:09Z",
-      "kind": "ship",
-      "title": "Watch Encyclopedia: single-color bezel on the travel watch photo",
-      "count": 1,
-      "sha": "376e1c2",
-      "url": "https://github.com/projectatomai/hosting-research/commit/376e1c297a0d21c113b03acfba1a3a3bdeaab059"
     }
   ]
 }
