@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T01:42:11.268Z",
+  "generated": "2026-12-03T02:03:45.355Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28974793218",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T19:21:33Z",
+      "kind": "ship",
+      "title": "Stridewell: double amputee on Walk feet too",
+      "count": 1,
+      "sha": "f8d6881",
+      "url": "https://github.com/projectatomai/hosting-research/commit/f8d68814f5e5a0654d0aa49817b9a897bcec951d"
+    },
     {
       "id": "28973459621",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "3717398",
       "url": "https://github.com/projectatomai/atom-platform/commit/37173980634c81dd7aad2897981f1fa4f61f5548"
-    },
-    {
-      "id": "28940559205",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T23:43:02Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] run-vm: MEM and CPU overrides (12 GiB boot verified)",
-      "count": 1,
-      "sha": "bba6831",
-      "url": "https://github.com/projectatomai/atom-platform/commit/bba68315b847da7b7c57389b99cbf849b39c55b1"
     }
   ]
 }
