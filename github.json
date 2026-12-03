@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T16:23:46.497Z",
+  "generated": "2026-12-03T16:47:33.772Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "29032106163",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:50:07Z",
+      "kind": "ship",
+      "title": "Cards site moves to popwell.ai (foldwell.ai isn't ours): Popwell pop-up cards",
+      "count": 1,
+      "sha": "7cd9d4b",
+      "url": "https://github.com/projectatomai/hosting-research/commit/7cd9d4bde0771fde78d0f26c602ec4cafc10732e"
+    },
     {
       "id": "29030861637",
       "repo": "hosting-research",
@@ -349,18 +361,6 @@
       "count": 2,
       "sha": "6329d54",
       "url": "https://github.com/projectatomai/hosting-research/commit/6329d54deecabd16a1b6907a25a6d63c8dec8a29"
-    },
-    {
-      "id": "28968173696",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-12-02T18:14:28Z",
-      "kind": "ship",
-      "title": "Research: photos",
-      "count": 1,
-      "sha": "5e90bd3",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/5e90bd3830c5decfb07a637667e3b81feeef6c84"
     }
   ]
 }
