@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T04:24:01.648Z",
+  "generated": "2026-12-03T05:22:57.789Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28987434032",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T21:06:13Z",
+      "kind": "ship",
+      "title": "[sunlaid] research data: roof underlayment standards and long-lasting solar sources",
+      "count": 1,
+      "sha": "f47b755",
+      "url": "https://github.com/projectatomai/hosting-research/commit/f47b755e026c7e0a5f963ecee849970461752a21"
+    },
     {
       "id": "28983883169",
       "repo": "hosting-research",
@@ -290,6 +302,30 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/103588b61ed3dc2fe71ef72df5e1e578922ab8b7"
     },
     {
+      "id": "28988124292",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T11:53:58Z",
+      "kind": "ship",
+      "title": "kindpaw.ai: cat inflate-assist collar and cat wrap detail",
+      "count": 1,
+      "sha": "b1ac5a5",
+      "url": "https://github.com/projectatomai/hosting-research/commit/b1ac5a501b725ad19182888020d5a0b84c66e452"
+    },
+    {
+      "id": "28987497713",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T11:48:28Z",
+      "kind": "ship",
+      "title": "clothworks.ai: Everyday stretch line, tagless standard, custom printing, fair pay; fabric stretch + makers; inside print replaces tag; remov",
+      "count": 1,
+      "sha": "c0e4ded",
+      "url": "https://github.com/projectatomai/hosting-research/commit/c0e4ded06e198be0e4626c56752193e6fa9b4780"
+    },
+    {
       "id": "28923750736",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -324,42 +360,6 @@
       "count": 1,
       "sha": "376e1c2",
       "url": "https://github.com/projectatomai/hosting-research/commit/376e1c297a0d21c113b03acfba1a3a3bdeaab059"
-    },
-    {
-      "id": "28946280610",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:23:12Z",
-      "kind": "ship",
-      "title": "clearwake.ai: Rust browser site with downloads, web app and /fetch loader",
-      "count": 1,
-      "sha": "8337191",
-      "url": "https://github.com/projectatomai/hosting-research/commit/8337191eb8f8d4a3cdea71c85080db26bd182878"
-    },
-    {
-      "id": "28952507633",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:21:09Z",
-      "kind": "ship",
-      "title": "Tradenook + Commonwake: full-width gallery tiles; no repeated photo on nooks page",
-      "count": 1,
-      "sha": "4dbd2d2",
-      "url": "https://github.com/projectatomai/hosting-research/commit/4dbd2d2b55c5d8e6d3e93e5726a20748b4f684be"
-    },
-    {
-      "id": "28920153393",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:12:16Z",
-      "kind": "ship",
-      "title": "fieldofwhy-interest: built-in defaults (deployed via dashboard)",
-      "count": 1,
-      "sha": "85c47ef",
-      "url": "https://github.com/projectatomai/hosting-research/commit/85c47ef39df0e08e488ed5c9a371b22ed7495e0c"
     }
   ]
 }
