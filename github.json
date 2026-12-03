@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T07:27:33.251Z",
+  "generated": "2026-12-03T08:00:18.811Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28999040325",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T22:54:05Z",
+      "kind": "ship",
+      "title": "[rollwell] photos",
+      "count": 1,
+      "sha": "006fd6c",
+      "url": "https://github.com/projectatomai/hosting-research/commit/006fd6c85d3a14795a52751f8177943eb27018cf"
+    },
     {
       "id": "28995721313",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "103588b",
       "url": "https://github.com/projectatomai/hosting-research/commit/103588b61ed3dc2fe71ef72df5e1e578922ab8b7"
-    },
-    {
-      "id": "28990335809",
-      "repo": "inkspring",
-      "repoUrl": "https://github.com/projectatomai/inkspring",
-      "site": "inkspring.ai",
-      "at": "2026-12-02T12:11:50Z",
-      "kind": "ship",
-      "title": "[inkspring] remove iPhone/iPad support tickets and Sign in with Apple (passkeys-only rule)",
-      "count": 1,
-      "sha": "657b9fd",
-      "url": "https://github.com/projectatomai/inkspring/commit/657b9fd4bf5175e1ce2c9a189c81f15fad40befd"
     }
   ]
 }
