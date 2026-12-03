@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-03T02:03:45.355Z",
+  "generated": "2026-12-03T02:30:35.945Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28976630310",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T19:33:43Z",
+      "kind": "ship",
+      "title": "Side Street Makers: 316 stainless hardware section, stainless research sources, redo workshop image prompt",
+      "count": 1,
+      "sha": "376c63b",
+      "url": "https://github.com/projectatomai/hosting-research/commit/376c63b00f8845f662c0d8b2685c4b968296e7e6"
+    },
+    {
+      "id": "28975375968",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T19:25:38Z",
+      "kind": "ship",
+      "title": "Daily Bitcoin bonuses paid automatically on every site; bonus diagram on every careers page and Paygrove",
+      "count": 1,
+      "sha": "8e1a7f4",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8e1a7f45aa59c414dffb7aed1f51f664f1249799"
+    },
     {
       "id": "28974793218",
       "repo": "hosting-research",
@@ -336,30 +360,6 @@
       "count": 1,
       "sha": "b96565b",
       "url": "https://github.com/projectatomai/hosting-research/commit/b96565b31e3c715b7e96b59a370302c48ff5711a"
-    },
-    {
-      "id": "28918010093",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-02T00:51:38Z",
-      "kind": "ship",
-      "title": "[gpu-compute] wait for grids before the launch fence; fake GPU runs grids asynchronously",
-      "count": 1,
-      "sha": "3cc0d3e",
-      "url": "https://github.com/projectatomai/atom-platform/commit/3cc0d3e8c9d444f06be8ccdc2d2c81fe3afb26f4"
-    },
-    {
-      "id": "28941052854",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T23:45:59Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] boot log falls back to the internal boot ESP and saves again on restart; other CPUs keep time if CPU 0 stalls",
-      "count": 1,
-      "sha": "3717398",
-      "url": "https://github.com/projectatomai/atom-platform/commit/37173980634c81dd7aad2897981f1fa4f61f5548"
     }
   ]
 }
