@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-03T09:23:46.171Z",
+  "generated": "2026-12-03T09:47:41.255Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "29006071851",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T00:11:31Z",
+      "kind": "ship",
+      "title": "Branchwell: Lightwell's handle is lightwell (old hellolightwell addresses redirect)",
+      "count": 1,
+      "sha": "0ea910e",
+      "url": "https://github.com/projectatomai/hosting-research/commit/0ea910ee68509ed8fc7b7d4364d7f0c98b88292e"
+    },
+    {
+      "id": "29005993051",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T00:10:41Z",
+      "kind": "ship",
+      "title": "Branchwell: reserve the handles of removed programs so nobody can re-create them",
+      "count": 1,
+      "sha": "c62ab1e",
+      "url": "https://github.com/projectatomai/hosting-research/commit/c62ab1e15302d4a3ab437d66eee427acab73c606"
+    },
     {
       "id": "29004701354",
       "repo": "hosting-research",
@@ -37,6 +61,18 @@
       "count": 1,
       "sha": "4ff6388",
       "url": "https://github.com/projectatomai/hosting-research/commit/4ff63884c2bf6d34b61d8c127991a3155b2c95be"
+    },
+    {
+      "id": "29006213585",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T23:18:39Z",
+      "kind": "ship",
+      "title": "Rootward Gardens: site images",
+      "count": 1,
+      "sha": "e9498e4",
+      "url": "https://github.com/projectatomai/hosting-research/commit/e9498e446b1a0ac48b8c3e15b799b171ccf8fc8a"
     },
     {
       "id": "28999040325",
@@ -325,42 +361,6 @@
       "count": 1,
       "sha": "cdd4051",
       "url": "https://github.com/projectatomai/hosting-research/commit/cdd40512c8cdcc2b6a91b7edafbf59a9d9939f82"
-    },
-    {
-      "id": "28948816852",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T16:11:50Z",
-      "kind": "ship",
-      "title": "branch-gen: copy for Mac-hosted sites",
-      "count": 1,
-      "sha": "62f3101",
-      "url": "https://github.com/projectatomai/hosting-research/commit/62f3101adf0f0c8b50fe39104214000e7c035d23"
-    },
-    {
-      "id": "28943336721",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T15:40:39Z",
-      "kind": "ship",
-      "title": "Describe Evenharbor’s planned nationwide rollout",
-      "count": 1,
-      "sha": "8baf2d9",
-      "url": "https://github.com/projectatomai/hosting-research/commit/8baf2d9e51c7723eabf6ab8ff2b4b45541d800da"
-    },
-    {
-      "id": "28941131805",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T15:26:21Z",
-      "kind": "ship",
-      "title": "Bright Iris: desk setup page (monitor + small computer or all-in-one instead of a laptop)",
-      "count": 1,
-      "sha": "67ce9a7",
-      "url": "https://github.com/projectatomai/hosting-research/commit/67ce9a712c10df3cbead83d81d9a8d1cbb2f08bf"
     }
   ]
 }
