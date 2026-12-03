@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T11:20:30.915Z",
+  "generated": "2026-12-03T11:46:56.422Z",
   "user": "projectatomai",
   "items": [
     {
@@ -13,6 +13,18 @@
       "count": 1,
       "sha": "544f4d2",
       "url": "https://github.com/projectatomai/hosting-research/commit/544f4d24dbbaab282926ee8c919a6849266f521f"
+    },
+    {
+      "id": "29013672572",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T00:31:26Z",
+      "kind": "ship",
+      "title": "Rebuild after merge",
+      "count": 3,
+      "sha": "6a5e41e",
+      "url": "https://github.com/projectatomai/hosting-research/commit/6a5e41e882c94d3c9beb3cdf4019527119693ac4"
     },
     {
       "id": "29006071851",
@@ -349,18 +361,6 @@
       "count": 1,
       "sha": "87c3064",
       "url": "https://github.com/projectatomai/bucksley-site/commit/87c306401fc40f65e2c0b9796f795f64ac8dc0d8"
-    },
-    {
-      "id": "28964763228",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T17:40:52Z",
-      "kind": "ship",
-      "title": "Add Lowline material sourcing and testing references",
-      "count": 1,
-      "sha": "3686ace",
-      "url": "https://github.com/projectatomai/hosting-research/commit/3686aceb36baf613d840d2a8e3b9aa6569c51a3d"
     }
   ]
 }
