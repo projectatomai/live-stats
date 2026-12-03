@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T00:48:54.151Z",
+  "generated": "2026-12-03T01:42:11.268Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28973459621",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T18:59:05Z",
+      "kind": "ship",
+      "title": "Name the home technology brand Swapwell (swapwell.ai)",
+      "count": 2,
+      "sha": "6329d54",
+      "url": "https://github.com/projectatomai/hosting-research/commit/6329d54deecabd16a1b6907a25a6d63c8dec8a29"
+    },
     {
       "id": "28968173696",
       "repo": "bucksley-site",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "bba6831",
       "url": "https://github.com/projectatomai/atom-platform/commit/bba68315b847da7b7c57389b99cbf849b39c55b1"
-    },
-    {
-      "id": "28969026703",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T23:01:45Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] /dev/nvidia-uvm: one system-wide UVM behind a sleeping lock, handle per process (nvidia_core builds)",
-      "count": 1,
-      "sha": "ff4c960",
-      "url": "https://github.com/projectatomai/atom-platform/commit/ff4c960b836c2c0764d0b7a69b6aa4e16682fadf"
     }
   ]
 }
