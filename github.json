@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-03T08:51:09.159Z",
+  "generated": "2026-12-03T09:23:46.171Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "29004701354",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T23:56:19Z",
+      "kind": "ship",
+      "title": "Paywell open source copy: generator without SEO",
+      "count": 2,
+      "sha": "0b2f9c3",
+      "url": "https://github.com/projectatomai/hosting-research/commit/0b2f9c319e4f4394c77cbe8da7abf69fd93163fe"
+    },
+    {
+      "id": "29004431131",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T23:52:39Z",
+      "kind": "ship",
+      "title": "[rollwell] Self-driving: full sensors on every car (steering wheel kept), self-driving page, open-source library (106 sources, original lice",
+      "count": 1,
+      "sha": "04810c6",
+      "url": "https://github.com/projectatomai/hosting-research/commit/04810c6875997590b1b5bf785f629aeed9d0684d"
+    },
+    {
+      "id": "29003411138",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T23:40:11Z",
+      "kind": "ship",
+      "title": "Evenharbor: no 'Build the team' step",
+      "count": 1,
+      "sha": "4ff6388",
+      "url": "https://github.com/projectatomai/hosting-research/commit/4ff63884c2bf6d34b61d8c127991a3155b2c95be"
+    },
     {
       "id": "28999040325",
       "repo": "hosting-research",
@@ -325,41 +361,6 @@
       "count": 1,
       "sha": "67ce9a7",
       "url": "https://github.com/projectatomai/hosting-research/commit/67ce9a712c10df3cbead83d81d9a8d1cbb2f08bf"
-    },
-    {
-      "id": "22015729720",
-      "repo": "textley",
-      "repoUrl": "https://github.com/projectatomai/textley",
-      "site": "textley.ai",
-      "at": "2026-12-02T15:01:06Z",
-      "kind": "release",
-      "title": "Text Editor 1.1.14",
-      "tag": "v1.1.14",
-      "url": "https://github.com/projectatomai/textley/releases/tag/v1.1.14"
-    },
-    {
-      "id": "28936717632",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-12-02T14:55:33Z",
-      "kind": "ship",
-      "title": "[jobley] Remove all automatic prompts and support/feedback buttons",
-      "count": 1,
-      "sha": "7565f82",
-      "url": "https://github.com/projectatomai/jobley/commit/7565f829b40d00dee9222db57ac260dae02314ac"
-    },
-    {
-      "id": "29001476557",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T13:41:30Z",
-      "kind": "ship",
-      "title": "Evenharbor: our plan to open page; re-apply design links after Homegrove regen",
-      "count": 1,
-      "sha": "03ee258",
-      "url": "https://github.com/projectatomai/hosting-research/commit/03ee258abfc89b6229ea356ee1f2745f178741f1"
     }
   ]
 }
