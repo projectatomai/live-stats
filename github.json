@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-03T02:30:35.945Z",
+  "generated": "2026-12-03T02:52:22.392Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28978142880",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T19:43:52Z",
+      "kind": "ship",
+      "title": "Platewell: gpt-image-2.6 concept images, locally sourced copy",
+      "count": 1,
+      "sha": "69e6b59",
+      "url": "https://github.com/projectatomai/hosting-research/commit/69e6b59889c6b1b2869b92e22283bf450f135814"
+    },
+    {
+      "id": "28977932702",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T19:38:59Z",
+      "kind": "ship",
+      "title": "Side Street Makers: redo workshop image with correct joinery",
+      "count": 1,
+      "sha": "89277f5",
+      "url": "https://github.com/projectatomai/hosting-research/commit/89277f5e554c89f7674d312ac6f411c931f6b850"
+    },
+    {
+      "id": "28977185139",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T19:38:01Z",
+      "kind": "ship",
+      "title": "Visitor welcome: canonical odometer with platewell site ID",
+      "count": 1,
+      "sha": "3b8431a",
+      "url": "https://github.com/projectatomai/hosting-research/commit/3b8431abd84b6760f1951a8c026e7af88c2ed0a4"
+    },
     {
       "id": "28976630310",
       "repo": "hosting-research",
@@ -324,42 +360,6 @@
       "count": 1,
       "sha": "8b174f0",
       "url": "https://github.com/projectatomai/hosting-research/commit/8b174f020610960d9a7ba39cfe96425cfdbe8073"
-    },
-    {
-      "id": "28950499833",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-12-02T01:02:45Z",
-      "kind": "ship",
-      "title": "Add Careers page with one-field request form",
-      "count": 1,
-      "sha": "8378e32",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/8378e32d9a3d21851acbb8c41b30950570843e3d"
-    },
-    {
-      "id": "28924278163",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T00:55:33Z",
-      "kind": "ship",
-      "title": "Add Careers page with request form to every domain site",
-      "count": 1,
-      "sha": "04c67c5",
-      "url": "https://github.com/projectatomai/hosting-research/commit/04c67c502263b449983178b3e1c95b492aa9944d"
-    },
-    {
-      "id": "28923939971",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T00:51:45Z",
-      "kind": "ship",
-      "title": "Add cypressinbloom.com: Cypress in Bloom, planned Seattle storefront",
-      "count": 1,
-      "sha": "b96565b",
-      "url": "https://github.com/projectatomai/hosting-research/commit/b96565b31e3c715b7e96b59a370302c48ff5711a"
     }
   ]
 }
