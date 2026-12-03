@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T03:25:05.583Z",
+  "generated": "2026-12-03T03:50:13.329Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28980669699",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T20:04:45Z",
+      "kind": "ship",
+      "title": "branch-gen: app-site copy, css_href and inline-style variants",
+      "count": 1,
+      "sha": "d2fc91a",
+      "url": "https://github.com/projectatomai/hosting-research/commit/d2fc91ab1aac0983c4a2daf6f7bf74c742fa06a2"
+    },
     {
       "id": "28979146052",
       "repo": "hosting-research",
@@ -348,18 +360,6 @@
       "count": 1,
       "sha": "119730f",
       "url": "https://github.com/projectatomai/hosting-research/commit/119730f248d9ae69c333ebea9389174d8a20d327"
-    },
-    {
-      "id": "28956476377",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:07:50Z",
-      "kind": "ship",
-      "title": "Field of Why AI: Turnstile site key",
-      "count": 2,
-      "sha": "1b425d0",
-      "url": "https://github.com/projectatomai/hosting-research/commit/1b425d068c7e75194ec19cf146acd2b77f61d7c1"
     }
   ]
 }
