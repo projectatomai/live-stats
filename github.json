@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-03T05:48:29.080Z",
+  "generated": "2026-12-03T07:02:14.344Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28995504347",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T22:20:10Z",
+      "kind": "ship",
+      "title": "Swapwell: based in Taylor, Texas (not Austin)",
+      "count": 1,
+      "sha": "9cb05d2",
+      "url": "https://github.com/projectatomai/hosting-research/commit/9cb05d28c065fd09bfc35c5d0a8e9eaa27fc1b66"
+    },
+    {
+      "id": "28995186824",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T22:17:19Z",
+      "kind": "ship",
+      "title": "[swapwell] add Passkey Lock images (hero, tap, share, exploded, inside, guest)",
+      "count": 1,
+      "sha": "6c57a18",
+      "url": "https://github.com/projectatomai/hosting-research/commit/6c57a18aa2a0739bce7146a19bcd333c474c3b80"
+    },
     {
       "id": "28989920240",
       "repo": "hosting-research",
@@ -336,30 +360,6 @@
       "count": 1,
       "sha": "b1ac5a5",
       "url": "https://github.com/projectatomai/hosting-research/commit/b1ac5a501b725ad19182888020d5a0b84c66e452"
-    },
-    {
-      "id": "28987497713",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T11:48:28Z",
-      "kind": "ship",
-      "title": "clothworks.ai: Everyday stretch line, tagless standard, custom printing, fair pay; fabric stretch + makers; inside print replaces tag; remov",
-      "count": 1,
-      "sha": "c0e4ded",
-      "url": "https://github.com/projectatomai/hosting-research/commit/c0e4ded06e198be0e4626c56752193e6fa9b4780"
-    },
-    {
-      "id": "28923750736",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T01:49:17Z",
-      "kind": "ship",
-      "title": "clearwake.ai: hide the Android card until the APK exists",
-      "count": 1,
-      "sha": "2dcd3cd",
-      "url": "https://github.com/projectatomai/hosting-research/commit/2dcd3cd99d3ed04ea14e7bfd4b5db6c53f047745"
     }
   ]
 }
