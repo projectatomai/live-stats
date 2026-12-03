@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T08:00:18.811Z",
+  "generated": "2026-12-03T08:51:09.159Z",
   "user": "projectatomai",
   "items": [
     {
@@ -13,6 +13,18 @@
       "count": 1,
       "sha": "006fd6c",
       "url": "https://github.com/projectatomai/hosting-research/commit/006fd6c85d3a14795a52751f8177943eb27018cf"
+    },
+    {
+      "id": "29002530084",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T22:47:19Z",
+      "kind": "ship",
+      "title": "Swapwell Passkey Lock: open standards only, no Apple tech dependency",
+      "count": 1,
+      "sha": "d8a86fc",
+      "url": "https://github.com/projectatomai/hosting-research/commit/d8a86fc088a7d06177f259d65f906e83d30c0c94"
     },
     {
       "id": "28995721313",
@@ -338,28 +350,16 @@
       "url": "https://github.com/projectatomai/jobley/commit/7565f829b40d00dee9222db57ac260dae02314ac"
     },
     {
-      "id": "28933373340",
+      "id": "29001476557",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-02T13:39:40Z",
+      "at": "2026-12-02T13:41:30Z",
       "kind": "ship",
-      "title": "Homegrove: panoramic lanai gallery and project photos",
+      "title": "Evenharbor: our plan to open page; re-apply design links after Homegrove regen",
       "count": 1,
-      "sha": "b0ca4a6",
-      "url": "https://github.com/projectatomai/hosting-research/commit/b0ca4a6c9b36a23647ef37499bc81b5fbf37153a"
-    },
-    {
-      "id": "28930299500",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-02T13:16:08Z",
-      "kind": "ship",
-      "title": "Publish Chew & Rinse oral-care research landing page",
-      "count": 1,
-      "sha": "103588b",
-      "url": "https://github.com/projectatomai/hosting-research/commit/103588b61ed3dc2fe71ef72df5e1e578922ab8b7"
+      "sha": "03ee258",
+      "url": "https://github.com/projectatomai/hosting-research/commit/03ee258abfc89b6229ea356ee1f2745f178741f1"
     }
   ]
 }
