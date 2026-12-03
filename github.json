@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-02T23:44:40.360Z",
+  "generated": "2026-12-03T00:48:54.151Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "28968173696",
+      "repo": "bucksley-site",
+      "repoUrl": "https://github.com/projectatomai/bucksley-site",
+      "site": null,
+      "at": "2026-12-02T18:14:28Z",
+      "kind": "ship",
+      "title": "Research: photos",
+      "count": 1,
+      "sha": "5e90bd3",
+      "url": "https://github.com/projectatomai/bucksley-site/commit/5e90bd3830c5decfb07a637667e3b81feeef6c84"
+    },
+    {
+      "id": "28966885788",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-02T18:03:03Z",
+      "kind": "ship",
+      "title": "Tradenook market: readable buttons in dark mode",
+      "count": 1,
+      "sha": "0c95bae",
+      "url": "https://github.com/projectatomai/hosting-research/commit/0c95bae59ce662967bdd6ff8a9ad31bfddb19908"
+    },
     {
       "id": "28964973872",
       "repo": "bucksley-site",
@@ -326,40 +350,16 @@
       "url": "https://github.com/projectatomai/atom-platform/commit/bba68315b847da7b7c57389b99cbf849b39c55b1"
     },
     {
-      "id": "28934481080",
+      "id": "28969026703",
       "repo": "atom-platform",
       "repoUrl": "https://github.com/projectatomai/atom-platform",
       "site": null,
-      "at": "2026-12-01T23:00:03Z",
+      "at": "2026-12-01T23:01:45Z",
       "kind": "ship",
-      "title": "docs/cuda: describe UVM's RM flow, what is verified and what is not",
-      "count": 3,
-      "sha": "e5e45eb",
-      "url": "https://github.com/projectatomai/atom-platform/commit/e5e45eb82559235e84b0763b21bc6ab77db7d474"
-    },
-    {
-      "id": "28947155818",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:54:23Z",
-      "kind": "ship",
-      "title": "[glimmer-ui] Boot log view: F2 or Settings > Boot log, NVIDIA-only filter, opens itself when NVIDIA bring-up fails",
+      "title": "[glimmer-kernel] /dev/nvidia-uvm: one system-wide UVM behind a sleeping lock, handle per process (nvidia_core builds)",
       "count": 1,
-      "sha": "74ebde0",
-      "url": "https://github.com/projectatomai/atom-platform/commit/74ebde0c1b8c8f0e6165aff39d99d2139400f689"
-    },
-    {
-      "id": "28933099032",
-      "repo": "atom-platform",
-      "repoUrl": "https://github.com/projectatomai/atom-platform",
-      "site": null,
-      "at": "2026-12-01T22:48:42Z",
-      "kind": "ship",
-      "title": "[glimmer-kernel] console keeps the whole boot log (4 MiB) for saving to the boot stick",
-      "count": 1,
-      "sha": "5d193d3",
-      "url": "https://github.com/projectatomai/atom-platform/commit/5d193d3b7eb6cb899439aa1ffa7b19b1f17c35b3"
+      "sha": "ff4c960",
+      "url": "https://github.com/projectatomai/atom-platform/commit/ff4c960b836c2c0764d0b7a69b6aa4e16682fadf"
     }
   ]
 }
