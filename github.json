@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T11:42:47.714Z",
+  "generated": "2026-12-04T19:56:43.234Z",
   "user": "projectatomai",
   "items": [
     {
@@ -15,52 +15,100 @@
       "url": "https://github.com/projectatomai/bucksley-site/commit/6ce1f7ee6e3c8de23018028ee6a84b8a24af2aea"
     },
     {
-      "id": "29064896880",
+      "id": "29125153961",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T17:47:34Z",
+      "at": "2026-12-03T17:39:20Z",
       "kind": "ship",
-      "title": "Remove staff ratings and cross-promotions from public sites",
+      "title": "Remove Clearmeadow cash and compensation descriptions from public pages",
       "count": 1,
-      "sha": "f8fcc14",
-      "url": "https://github.com/projectatomai/hosting-research/commit/f8fcc14b0f20dd9ce2c27bf687a4b99dbd72ac55"
+      "sha": "68f748b",
+      "url": "https://github.com/projectatomai/hosting-research/commit/68f748bd62741c8be4bcfddf00303a187b10f73b"
     },
     {
-      "id": "29064093219",
+      "id": "29123968090",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T17:40:55Z",
+      "at": "2026-12-03T17:34:49Z",
       "kind": "ship",
-      "title": "Remove public Cypress staff benefit copy",
+      "title": "Remove the requested sentence from Cypress research",
       "count": 1,
-      "sha": "49f03a1",
-      "url": "https://github.com/projectatomai/hosting-research/commit/49f03a1def6bb72b083e1da265967f5a2e98dd6f"
+      "sha": "61b5335",
+      "url": "https://github.com/projectatomai/hosting-research/commit/61b533575be286ef7a198b32c0906c6821c1ae90"
     },
     {
-      "id": "29062910873",
+      "id": "29124361774",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T17:31:13Z",
+      "at": "2026-12-03T17:33:45Z",
       "kind": "ship",
-      "title": "Feature only Cypress in Bloom on Clearmeadow’s cannabis page",
+      "title": "Remove named outside recommendations from public editorial copy",
       "count": 1,
-      "sha": "fe6c92c",
-      "url": "https://github.com/projectatomai/hosting-research/commit/fe6c92c03a68930de8ebcc4e27fc4502e10e1f91"
+      "sha": "d4f9d79",
+      "url": "https://github.com/projectatomai/hosting-research/commit/d4f9d79cfe3024320c4abd50c6ff452cdaede9a8"
     },
     {
-      "id": "29061980312",
+      "id": "29124219117",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T17:23:48Z",
+      "at": "2026-12-03T17:32:31Z",
       "kind": "ship",
-      "title": "Remove emergency numbers from Faithwell support guidance",
+      "title": "Remove outside agency names and hotline copy from Clearmeadow editorial pages",
       "count": 1,
-      "sha": "4b25d8f",
-      "url": "https://github.com/projectatomai/hosting-research/commit/4b25d8f37c22a1ad6e5bf288d04518541452fe69"
+      "sha": "8f8f4a7",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8f8f4a750d26e72767d3477aaa47cb25922264e9"
+    },
+    {
+      "id": "29122999184",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:26:41Z",
+      "kind": "ship",
+      "title": "Apply monochrome treatment to shared public websites",
+      "count": 1,
+      "sha": "7c4330e",
+      "url": "https://github.com/projectatomai/hosting-research/commit/7c4330e97961c3b379657da72501bcebdee1cf34"
+    },
+    {
+      "id": "29122436070",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:22:13Z",
+      "kind": "ship",
+      "title": "List emergency contacts as reference information",
+      "count": 1,
+      "sha": "9e6bb91",
+      "url": "https://github.com/projectatomai/hosting-research/commit/9e6bb919225c38492098acd925809f64ba036698"
+    },
+    {
+      "id": "29121283576",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:08:58Z",
+      "kind": "ship",
+      "title": "Remove public project funding and operating-cost copy",
+      "count": 1,
+      "sha": "047ea0f",
+      "url": "https://github.com/projectatomai/hosting-research/commit/047ea0f38369535db8a2acbbbf886db40c3fc342"
+    },
+    {
+      "id": "29120601066",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:03:33Z",
+      "kind": "ship",
+      "title": "Common Grocer: food-name-only front labels and pack photography",
+      "count": 1,
+      "sha": "6b26ffe",
+      "url": "https://github.com/projectatomai/hosting-research/commit/6b26ffec7ffb08aafb9ec56d75dee0b80be3a4bf"
     },
     {
       "id": "29095826793",
@@ -279,88 +327,40 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/3f3e34b2fe07f5ae1e955926c2ed5993f4919f71"
     },
     {
-      "id": "29074580121",
+      "id": "29134636899",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T11:26:28Z",
+      "at": "2026-12-03T03:42:54Z",
       "kind": "ship",
-      "title": "Faithwell: What we stand for (peace and ending nuclear weapons, animals, earth, food, health, fair pay, the poor, shared land, open knowledg",
+      "title": "[research-gen] Moontrace: remove AI wording and AI-only sources",
       "count": 1,
-      "sha": "f6cab42",
-      "url": "https://github.com/projectatomai/hosting-research/commit/f6cab42eb6be23cb81d2c5ab86c64a500a3b464f"
+      "sha": "543e70c",
+      "url": "https://github.com/projectatomai/hosting-research/commit/543e70c5efff1ec4adeb6f37a37a4db71dbcb788"
     },
     {
-      "id": "29075676499",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T11:17:50Z",
+      "id": "29127085887",
+      "repo": "pulsecanvas",
+      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
+      "site": "pulsecanvas.ai",
+      "at": "2026-12-03T02:21:47Z",
       "kind": "ship",
-      "title": "[research-gen] tasks.json per company from each plan's next steps, for OpenTalon",
+      "title": "[pulsecanvas] README: Branchwell source and clone links",
       "count": 1,
-      "sha": "0e80703",
-      "url": "https://github.com/projectatomai/hosting-research/commit/0e807033021b213d8a65bdc41bc124d19507f511"
+      "sha": "af2aa87",
+      "url": "https://github.com/projectatomai/pulsecanvas/commit/af2aa873d254a8bded22a2eef09fa8f104082934"
     },
     {
-      "id": "29071559483",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T11:01:19Z",
+      "id": "29138801120",
+      "repo": "glimmer",
+      "repoUrl": "https://github.com/projectatomai/glimmer",
+      "site": "glimmertoday.ai",
+      "at": "2026-12-03T02:21:39Z",
       "kind": "ship",
-      "title": "Roofwell: rebuild home and Start your own guide for solar-roof-only installer",
-      "count": 2,
-      "sha": "2b482bb",
-      "url": "https://github.com/projectatomai/hosting-research/commit/2b482bb1fb33ea4e92684dfa3d272c68bf92ab48"
-    },
-    {
-      "id": "29067700456",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T10:29:55Z",
-      "kind": "ship",
-      "title": "Platewell farms: our own trucks, no outside food hub",
+      "title": "[glimmer] README: Branchwell source and clone links",
       "count": 1,
-      "sha": "9336d47",
-      "url": "https://github.com/projectatomai/hosting-research/commit/9336d47168acad1918840b613cb7b56e6ddce729"
-    },
-    {
-      "id": "29100879976",
-      "repo": "jotley",
-      "repoUrl": "https://github.com/projectatomai/jotley",
-      "site": "jotley.ai",
-      "at": "2026-12-03T02:21:28Z",
-      "kind": "ship",
-      "title": "[jotley] README: Branchwell source and clone links",
-      "count": 1,
-      "sha": "4367526",
-      "url": "https://github.com/projectatomai/jotley/commit/4367526c78631151cc93aab4185dfa58956b2311"
-    },
-    {
-      "id": "29098440954",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T01:53:12Z",
-      "kind": "ship",
-      "title": "[paywell] replace Bitcoin basics photo that had a blank phone",
-      "count": 1,
-      "sha": "6c25245",
-      "url": "https://github.com/projectatomai/hosting-research/commit/6c25245fb42d23682caf2f36789f19c953d416bf"
-    },
-    {
-      "id": "29109820709",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T01:45:58Z",
-      "kind": "ship",
-      "title": "Every shared site's footer is just Research · Source; visitor counter on Cypress in Bloom",
-      "count": 1,
-      "sha": "f3bf0bc",
-      "url": "https://github.com/projectatomai/hosting-research/commit/f3bf0bc8415f2d30066c0323e7a022cf6688d990"
+      "sha": "385b594",
+      "url": "https://github.com/projectatomai/glimmer/commit/385b5942b2b799044b20ab278cd55906e68dbaf7"
     }
   ]
 }
