@@ -1,7 +1,43 @@
 {
-  "generated": "2026-12-05T11:08:12.885Z",
+  "generated": "2026-12-05T19:15:00.647Z",
   "user": "projectatomai",
   "items": [
+    {
+      "id": "29224633747",
+      "repo": "jotley",
+      "repoUrl": "https://github.com/projectatomai/jotley",
+      "site": "jotley.ai",
+      "at": "2026-12-05T07:24:24Z",
+      "kind": "ship",
+      "title": "Use the monochrome Jotley mark in About and empty states",
+      "count": 1,
+      "sha": "29b493f",
+      "url": "https://github.com/projectatomai/jotley/commit/29b493f16cc612da8c2efbffa80111e47bafb288"
+    },
+    {
+      "id": "29225434429",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:43:53Z",
+      "kind": "ship",
+      "title": "Place the Project ATOM team-model note in a research-only appendix",
+      "count": 1,
+      "sha": "f6f5d8c",
+      "url": "https://github.com/projectatomai/hosting-research/commit/f6f5d8c8ba7934c6443f582a7f0430f66822f765"
+    },
+    {
+      "id": "29230165553",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:39:31Z",
+      "kind": "ship",
+      "title": "Remove Cypress public cash and compensation wording",
+      "count": 1,
+      "sha": "2104ea1",
+      "url": "https://github.com/projectatomai/hosting-research/commit/2104ea1364db94d88e77fc2d7718d2b362d24df8"
+    },
     {
       "id": "29125153961",
       "repo": "hosting-research",
@@ -123,6 +159,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/9e6bb919225c38492098acd925809f64ba036698"
     },
     {
+      "id": "29227665218",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:21:57Z",
+      "kind": "ship",
+      "title": "State the community-based mental health position plainly",
+      "count": 1,
+      "sha": "8dac8d7",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8dac8d70d2f2e566440b1056c527550bb3209cc3"
+    },
+    {
       "id": "29203063467",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -133,6 +181,18 @@
       "count": 1,
       "sha": "6a0b43f",
       "url": "https://github.com/projectatomai/hosting-research/commit/6a0b43f4dbc1d10517dab7e2092f6404acc47d24"
+    },
+    {
+      "id": "29227588865",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:21:17Z",
+      "kind": "ship",
+      "title": "Publish research findings without public source lists",
+      "count": 1,
+      "sha": "40326b2",
+      "url": "https://github.com/projectatomai/hosting-research/commit/40326b23737e35a633e4ef1f50544a83ecae0a8f"
     },
     {
       "id": "29121283576",
@@ -157,6 +217,18 @@
       "count": 1,
       "sha": "2e7720c",
       "url": "https://github.com/projectatomai/hosting-research/commit/2e7720c8e97b18cd228b94ece4ad98df3e06e77a"
+    },
+    {
+      "id": "29220033093",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:03:45Z",
+      "kind": "ship",
+      "title": "Add photographed Sipwell drink concepts and beverage research",
+      "count": 1,
+      "sha": "f789ad3",
+      "url": "https://github.com/projectatomai/hosting-research/commit/f789ad32ddfedc92c7719c53d88f2b30929d9bbb"
     },
     {
       "id": "29120601066",
@@ -207,40 +279,40 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/8d80588d5f767a10a29d1f8d262d659ac749dab7"
     },
     {
-      "id": "29094509799",
+      "id": "29209942561",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T13:51:35Z",
+      "at": "2026-12-03T13:57:28Z",
       "kind": "ship",
-      "title": "Faithwell lessons exporter: clean titles and buttons",
+      "title": "Faithwell parks: please, please visit and bring your dollars",
       "count": 1,
-      "sha": "2fd19fc",
-      "url": "https://github.com/projectatomai/hosting-research/commit/2fd19fcd34f20554de953fd62e4a5a780be9dca0"
+      "sha": "5a4e3d1",
+      "url": "https://github.com/projectatomai/hosting-research/commit/5a4e3d1714421f0c57fca450e7ea6842024a534f"
     },
     {
-      "id": "29094200378",
+      "id": "29214443863",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T13:48:40Z",
+      "at": "2026-12-03T13:57:15Z",
       "kind": "ship",
-      "title": "Vinewell, Foldwell, Teawell, Crumbwell, Sipwell: five new brand sites",
+      "title": "Faithwell: parks and public land teaching (visit, give, free for everyone)",
       "count": 1,
-      "sha": "266849f",
-      "url": "https://github.com/projectatomai/hosting-research/commit/266849f73ac80eb5da7fe571f3cd65349bc66227"
+      "sha": "67f93ca",
+      "url": "https://github.com/projectatomai/hosting-research/commit/67f93ca51a797e3c5321ac354e9858013454d5f7"
     },
     {
-      "id": "29094086210",
+      "id": "29213525445",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T13:48:13Z",
+      "at": "2026-12-03T13:49:52Z",
       "kind": "ship",
-      "title": "Faithwell money: do something about it today",
+      "title": "Faithwell money: walk away from a dead-end job; Glimmer lessons exporter",
       "count": 1,
-      "sha": "e20944d",
-      "url": "https://github.com/projectatomai/hosting-research/commit/e20944daacbfc1291ab3db68368805ba82c8b416"
+      "sha": "410e127",
+      "url": "https://github.com/projectatomai/hosting-research/commit/410e127768ecdbdf3e5d04602fbca73ce19832a1"
     },
     {
       "id": "29171546564",
@@ -253,6 +325,18 @@
       "count": 1,
       "sha": "f936275",
       "url": "https://github.com/projectatomai/hosting-research/commit/f936275341d1b73f7a0896c6ba492e414fb3c7c0"
+    },
+    {
+      "id": "29213096834",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:46:13Z",
+      "kind": "ship",
+      "title": "Faithwell money: cheap land in the country for your home and organization",
+      "count": 1,
+      "sha": "a311b02",
+      "url": "https://github.com/projectatomai/hosting-research/commit/a311b0275bd5bf0de3fd7212cf8647f611d9355c"
     },
     {
       "id": "29171279157",
@@ -277,90 +361,6 @@
       "count": 1,
       "sha": "8bd7c54",
       "url": "https://github.com/projectatomai/hosting-research/commit/8bd7c54ac6e8858ab5f29b93509a81eb3b7c87a6"
-    },
-    {
-      "id": "29092878298",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T13:38:16Z",
-      "kind": "ship",
-      "title": "Faithwell: man's laws section is a call to think, not to break laws",
-      "count": 1,
-      "sha": "c43f58f",
-      "url": "https://github.com/projectatomai/hosting-research/commit/c43f58f6b1a99e2fcfc395381b1085e1a0677f02"
-    },
-    {
-      "id": "29170081420",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T13:37:59Z",
-      "kind": "ship",
-      "title": "Faithwell: man's laws do not own your body; don't revere the institutions of man",
-      "count": 1,
-      "sha": "8c6c98a",
-      "url": "https://github.com/projectatomai/hosting-research/commit/8c6c98a93a0f27d3d71caed49fab74ba5a7d5cdc"
-    },
-    {
-      "id": "29188086969",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T13:26:25Z",
-      "kind": "ship",
-      "title": "[rootwardgardens] add signed universal Mac build of Home and Garden Designer",
-      "count": 1,
-      "sha": "5b16ebf",
-      "url": "https://github.com/projectatomai/hosting-research/commit/5b16ebf0c3b9eb29ad909f51f1f53b4e72a60853"
-    },
-    {
-      "id": "29205213998",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T13:23:04Z",
-      "kind": "ship",
-      "title": "Brewwell (brewwell.ai): Seattle-area coffee shops run by baristas, everything made in the shop",
-      "count": 1,
-      "sha": "b2fe1f7",
-      "url": "https://github.com/projectatomai/hosting-research/commit/b2fe1f77a2b18dd93be8e2b8cb263537267ced64"
-    },
-    {
-      "id": "29186236250",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T13:13:34Z",
-      "kind": "ship",
-      "title": "Merge remote-tracking branch 'origin/main'",
-      "count": 2,
-      "sha": "3f00122",
-      "url": "https://github.com/projectatomai/hosting-research/commit/3f00122be078901a487625fd671f1410d8c4684e"
-    },
-    {
-      "id": "29165461770",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T13:03:14Z",
-      "kind": "ship",
-      "title": "source-watch: monitor runs as the atom-source-watch Cloudflare Worker (weekly cron, state and changes.json in R2); weekly.sh is now the refr",
-      "count": 1,
-      "sha": "61b910e",
-      "url": "https://github.com/projectatomai/hosting-research/commit/61b910ee74493c0344aff241ee26e5bc2203a813"
-    },
-    {
-      "id": "29205819950",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:48:26Z",
-      "kind": "ship",
-      "title": "Faithwell creed: Possessions are a lie",
-      "count": 1,
-      "sha": "d49a3b7",
-      "url": "https://github.com/projectatomai/hosting-research/commit/d49a3b73152afce93f0a71629b5a94a88241cde6"
     }
   ]
 }
