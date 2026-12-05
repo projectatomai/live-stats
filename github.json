@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T19:56:43.234Z",
+  "generated": "2026-12-05T02:24:46.568Z",
   "user": "projectatomai",
   "items": [
     {
@@ -183,6 +183,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/20da3b1de4fc73a056d13913b56499dc11002727"
     },
     {
+      "id": "29165461770",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:03:14Z",
+      "kind": "ship",
+      "title": "source-watch: monitor runs as the atom-source-watch Cloudflare Worker (weekly cron, state and changes.json in R2); weekly.sh is now the refr",
+      "count": 1,
+      "sha": "61b910e",
+      "url": "https://github.com/projectatomai/hosting-research/commit/61b910ee74493c0344aff241ee26e5bc2203a813"
+    },
+    {
       "id": "29086029165",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -217,6 +229,18 @@
       "count": 1,
       "sha": "86d1050",
       "url": "https://github.com/projectatomai/jobley/commit/86d105075d3c57e7e50ecab72b792661a571d75f"
+    },
+    {
+      "id": "29163313780",
+      "repo": "jotley",
+      "repoUrl": "https://github.com/projectatomai/jotley",
+      "site": "jotley.ai",
+      "at": "2026-12-03T12:44:49Z",
+      "kind": "ship",
+      "title": "Rust first: note Rust as our language of choice in requirements",
+      "count": 1,
+      "sha": "f40a2eb",
+      "url": "https://github.com/projectatomai/jotley/commit/f40a2eb62e51e3f53e62f4faaabee7c53c0d2635"
     },
     {
       "id": "29085438508",
@@ -303,6 +327,30 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/3662af83317ba0a6ccbd20bc4718acf8c94c5e41"
     },
     {
+      "id": "29160866402",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T12:13:49Z",
+      "kind": "ship",
+      "title": "Glintwell (glintwell.ai): open language model site with research library",
+      "count": 1,
+      "sha": "ce84f63",
+      "url": "https://github.com/projectatomai/hosting-research/commit/ce84f638a3f9376a1e1c5dba40817421c57cb3de"
+    },
+    {
+      "id": "29160800757",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T12:13:19Z",
+      "kind": "ship",
+      "title": "Faithwell: BioLock unlock (face/fingerprint) only for voting, one vote per person per group; privacy page says so",
+      "count": 1,
+      "sha": "3ab3bcb",
+      "url": "https://github.com/projectatomai/hosting-research/commit/3ab3bcb52029d1a7670def07235c6b2ef7ed5997"
+    },
+    {
       "id": "29080991509",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -313,54 +361,6 @@
       "count": 1,
       "sha": "efcf983",
       "url": "https://github.com/projectatomai/hosting-research/commit/efcf98330d5b84c3c2e487c9e306b915bc2ec4f3"
-    },
-    {
-      "id": "29079820657",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T11:53:59Z",
-      "kind": "ship",
-      "title": "Keep Paywell /start page as it was",
-      "count": 1,
-      "sha": "3f3e34b",
-      "url": "https://github.com/projectatomai/hosting-research/commit/3f3e34b2fe07f5ae1e955926c2ed5993f4919f71"
-    },
-    {
-      "id": "29134636899",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T03:42:54Z",
-      "kind": "ship",
-      "title": "[research-gen] Moontrace: remove AI wording and AI-only sources",
-      "count": 1,
-      "sha": "543e70c",
-      "url": "https://github.com/projectatomai/hosting-research/commit/543e70c5efff1ec4adeb6f37a37a4db71dbcb788"
-    },
-    {
-      "id": "29127085887",
-      "repo": "pulsecanvas",
-      "repoUrl": "https://github.com/projectatomai/pulsecanvas",
-      "site": "pulsecanvas.ai",
-      "at": "2026-12-03T02:21:47Z",
-      "kind": "ship",
-      "title": "[pulsecanvas] README: Branchwell source and clone links",
-      "count": 1,
-      "sha": "af2aa87",
-      "url": "https://github.com/projectatomai/pulsecanvas/commit/af2aa873d254a8bded22a2eef09fa8f104082934"
-    },
-    {
-      "id": "29138801120",
-      "repo": "glimmer",
-      "repoUrl": "https://github.com/projectatomai/glimmer",
-      "site": "glimmertoday.ai",
-      "at": "2026-12-03T02:21:39Z",
-      "kind": "ship",
-      "title": "[glimmer] README: Branchwell source and clone links",
-      "count": 1,
-      "sha": "385b594",
-      "url": "https://github.com/projectatomai/glimmer/commit/385b5942b2b799044b20ab278cd55906e68dbaf7"
     }
   ]
 }
