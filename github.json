@@ -1,19 +1,7 @@
 {
-  "generated": "2026-12-05T02:24:46.568Z",
+  "generated": "2026-12-05T11:08:12.885Z",
   "user": "projectatomai",
   "items": [
-    {
-      "id": "29081602874",
-      "repo": "bucksley-site",
-      "repoUrl": "https://github.com/projectatomai/bucksley-site",
-      "site": null,
-      "at": "2026-12-03T20:01:17Z",
-      "kind": "ship",
-      "title": "Remove public MCP setup and promotion",
-      "count": 1,
-      "sha": "6ce1f7e",
-      "url": "https://github.com/projectatomai/bucksley-site/commit/6ce1f7ee6e3c8de23018028ee6a84b8a24af2aea"
-    },
     {
       "id": "29125153961",
       "repo": "hosting-research",
@@ -63,6 +51,42 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/8f8f4a750d26e72767d3477aaa47cb25922264e9"
     },
     {
+      "id": "29203915489",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:30:19Z",
+      "kind": "ship",
+      "title": "Remove the full accidental-ingestion bullet from Clearmeadow’s cannabis page",
+      "count": 1,
+      "sha": "0de84b6",
+      "url": "https://github.com/projectatomai/hosting-research/commit/0de84b638edee43296f7b594aa89d1515abef150"
+    },
+    {
+      "id": "29203960009",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:29:28Z",
+      "kind": "ship",
+      "title": "Remove the veterinary directive from Clearmeadow’s cannabis page",
+      "count": 1,
+      "sha": "a6d55ce",
+      "url": "https://github.com/projectatomai/hosting-research/commit/a6d55cecd80d1c7c5226b678a833cb1c81ee7401"
+    },
+    {
+      "id": "29203499732",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:26:55Z",
+      "kind": "ship",
+      "title": "Keep Clearmeadow’s page canvas neutral in both themes",
+      "count": 1,
+      "sha": "44f7d5b",
+      "url": "https://github.com/projectatomai/hosting-research/commit/44f7d5bd7994210a353c35742ed8fa5dbd346d8b"
+    },
+    {
       "id": "29122999184",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -73,6 +97,18 @@
       "count": 1,
       "sha": "7c4330e",
       "url": "https://github.com/projectatomai/hosting-research/commit/7c4330e97961c3b379657da72501bcebdee1cf34"
+    },
+    {
+      "id": "29203269635",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:25:06Z",
+      "kind": "ship",
+      "title": "Retire individual Clearmeadow mental-health articles and point eye care to Bright Iris",
+      "count": 1,
+      "sha": "c62e4c4",
+      "url": "https://github.com/projectatomai/hosting-research/commit/c62e4c42f00c44e1ac9d21927de46013e0eba893"
     },
     {
       "id": "29122436070",
@@ -87,6 +123,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/9e6bb919225c38492098acd925809f64ba036698"
     },
     {
+      "id": "29203063467",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:21:40Z",
+      "kind": "ship",
+      "title": "Simplify Clearmeadow mental health pages and remove public reference lists",
+      "count": 1,
+      "sha": "6a0b43f",
+      "url": "https://github.com/projectatomai/hosting-research/commit/6a0b43f4dbc1d10517dab7e2092f6404acc47d24"
+    },
+    {
       "id": "29121283576",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -97,6 +145,18 @@
       "count": 1,
       "sha": "047ea0f",
       "url": "https://github.com/projectatomai/hosting-research/commit/047ea0f38369535db8a2acbbbf886db40c3fc342"
+    },
+    {
+      "id": "29201241536",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T17:08:19Z",
+      "kind": "ship",
+      "title": "Faithwell: state our Bitcoin belief on the faith page",
+      "count": 1,
+      "sha": "2e7720c",
+      "url": "https://github.com/projectatomai/hosting-research/commit/2e7720c8e97b18cd228b94ece4ad98df3e06e77a"
     },
     {
       "id": "29120601066",
@@ -111,6 +171,18 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/6b26ffec7ffb08aafb9ec56d75dee0b80be3a4bf"
     },
     {
+      "id": "29173890719",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T14:03:21Z",
+      "kind": "ship",
+      "title": "Faithwell: never say church or religion; one-to-one relationship with God teaching",
+      "count": 1,
+      "sha": "f2d1a40",
+      "url": "https://github.com/projectatomai/hosting-research/commit/f2d1a40cf856e0dc050b652fbc4be17cc9c25c20"
+    },
+    {
       "id": "29095826793",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -121,6 +193,18 @@
       "count": 1,
       "sha": "5e4599b",
       "url": "https://github.com/projectatomai/hosting-research/commit/5e4599b494191f459850cda089355dba8379548c"
+    },
+    {
+      "id": "29202264054",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:59:59Z",
+      "kind": "ship",
+      "title": "Launch seven new sites: Tillwell tools website, Stockley, Storewell, Crewwell, Mailley, Bookley library; Rosterley stays shifts",
+      "count": 1,
+      "sha": "8d80588",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8d80588d5f767a10a29d1f8d262d659ac749dab7"
     },
     {
       "id": "29094509799",
@@ -159,6 +243,42 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/e20944daacbfc1291ab3db68368805ba82c8b416"
     },
     {
+      "id": "29171546564",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:47:45Z",
+      "kind": "ship",
+      "title": "Faithwell money: Don't wait. Start today.",
+      "count": 1,
+      "sha": "f936275",
+      "url": "https://github.com/projectatomai/hosting-research/commit/f936275341d1b73f7a0896c6ba492e414fb3c7c0"
+    },
+    {
+      "id": "29171279157",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:46:00Z",
+      "kind": "ship",
+      "title": "Faithwell money: a home of your own (longest mortgage, lowest payment, honest trade-off)",
+      "count": 1,
+      "sha": "0310c89",
+      "url": "https://github.com/projectatomai/hosting-research/commit/0310c890e3a9f6acc302d1b92164a824f567e629"
+    },
+    {
+      "id": "29190389570",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:45:46Z",
+      "kind": "ship",
+      "title": "Faithwell money: hold your own Bitcoin outside banks, pay less tax legally",
+      "count": 1,
+      "sha": "8bd7c54",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8bd7c54ac6e8858ab5f29b93509a81eb3b7c87a6"
+    },
+    {
       "id": "29092878298",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -171,16 +291,52 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/c43f58f6b1a99e2fcfc395381b1085e1a0677f02"
     },
     {
-      "id": "29088954250",
+      "id": "29170081420",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T13:08:18Z",
+      "at": "2026-12-03T13:37:59Z",
       "kind": "ship",
-      "title": "Reformwell (reformwell.ai): prison organization model built around release, with research library",
+      "title": "Faithwell: man's laws do not own your body; don't revere the institutions of man",
       "count": 1,
-      "sha": "20da3b1",
-      "url": "https://github.com/projectatomai/hosting-research/commit/20da3b1de4fc73a056d13913b56499dc11002727"
+      "sha": "8c6c98a",
+      "url": "https://github.com/projectatomai/hosting-research/commit/8c6c98a93a0f27d3d71caed49fab74ba5a7d5cdc"
+    },
+    {
+      "id": "29188086969",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:26:25Z",
+      "kind": "ship",
+      "title": "[rootwardgardens] add signed universal Mac build of Home and Garden Designer",
+      "count": 1,
+      "sha": "5b16ebf",
+      "url": "https://github.com/projectatomai/hosting-research/commit/5b16ebf0c3b9eb29ad909f51f1f53b4e72a60853"
+    },
+    {
+      "id": "29205213998",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:23:04Z",
+      "kind": "ship",
+      "title": "Brewwell (brewwell.ai): Seattle-area coffee shops run by baristas, everything made in the shop",
+      "count": 1,
+      "sha": "b2fe1f7",
+      "url": "https://github.com/projectatomai/hosting-research/commit/b2fe1f77a2b18dd93be8e2b8cb263537267ced64"
+    },
+    {
+      "id": "29186236250",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:13:34Z",
+      "kind": "ship",
+      "title": "Merge remote-tracking branch 'origin/main'",
+      "count": 2,
+      "sha": "3f00122",
+      "url": "https://github.com/projectatomai/hosting-research/commit/3f00122be078901a487625fd671f1410d8c4684e"
     },
     {
       "id": "29165461770",
@@ -195,172 +351,16 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/61b910ee74493c0344aff241ee26e5bc2203a813"
     },
     {
-      "id": "29086029165",
+      "id": "29205819950",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
       "site": null,
-      "at": "2026-12-03T12:56:25Z",
+      "at": "2026-12-03T12:48:26Z",
       "kind": "ship",
-      "title": "money-live: big numbers never wrap (size to the card)",
+      "title": "Faithwell creed: Possessions are a lie",
       "count": 1,
-      "sha": "66996c7",
-      "url": "https://github.com/projectatomai/hosting-research/commit/66996c7cf6d32efa8d3a4f397959c68ade838b8b"
-    },
-    {
-      "id": "29085600700",
-      "repo": "groundroom",
-      "repoUrl": "https://github.com/projectatomai/groundroom",
-      "site": null,
-      "at": "2026-12-03T12:45:06Z",
-      "kind": "ship",
-      "title": "Rust first: note Rust as our language of choice in requirements",
-      "count": 1,
-      "sha": "0cf1245",
-      "url": "https://github.com/projectatomai/groundroom/commit/0cf124548875eb54961421d051662e5cd255b8f0"
-    },
-    {
-      "id": "29085586903",
-      "repo": "jobley",
-      "repoUrl": "https://github.com/projectatomai/jobley",
-      "site": null,
-      "at": "2026-12-03T12:45:01Z",
-      "kind": "ship",
-      "title": "Rust first: note Rust as our language of choice in requirements",
-      "count": 1,
-      "sha": "86d1050",
-      "url": "https://github.com/projectatomai/jobley/commit/86d105075d3c57e7e50ecab72b792661a571d75f"
-    },
-    {
-      "id": "29163313780",
-      "repo": "jotley",
-      "repoUrl": "https://github.com/projectatomai/jotley",
-      "site": "jotley.ai",
-      "at": "2026-12-03T12:44:49Z",
-      "kind": "ship",
-      "title": "Rust first: note Rust as our language of choice in requirements",
-      "count": 1,
-      "sha": "f40a2eb",
-      "url": "https://github.com/projectatomai/jotley/commit/f40a2eb62e51e3f53e62f4faaabee7c53c0d2635"
-    },
-    {
-      "id": "29085438508",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:44:00Z",
-      "kind": "ship",
-      "title": "Faithwell: money teaching page (/money/) with dollar and Bitcoin diagrams",
-      "count": 1,
-      "sha": "28abe71",
-      "url": "https://github.com/projectatomai/hosting-research/commit/28abe717d55272198dfa27429d8c0c9adf312240"
-    },
-    {
-      "id": "29082525273",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:32:08Z",
-      "kind": "ship",
-      "title": "Paywell: three-strike Builder standard (written reasons, second-teammate confirm, auto separation with on-time final pay, one-year bar acros",
-      "count": 1,
-      "sha": "f5737c8",
-      "url": "https://github.com/projectatomai/hosting-research/commit/f5737c84a19ef841a38dce1fa944249f0e9d0139"
-    },
-    {
-      "id": "29082086885",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:29:25Z",
-      "kind": "ship",
-      "title": "Careers: each organization explains what a builder means in its work (landscape: a designer)",
-      "count": 1,
-      "sha": "cd0eea8",
-      "url": "https://github.com/projectatomai/hosting-research/commit/cd0eea85154ad205c731d75f05ef9a1a909c6c38"
-    },
-    {
-      "id": "29082076391",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:29:20Z",
-      "kind": "ship",
-      "title": "Calendarley inbox: rename send/list endpoints (avoid shared /api/request route)",
-      "count": 1,
-      "sha": "2d84186",
-      "url": "https://github.com/projectatomai/hosting-research/commit/2d8418609f742ce557830576474f08f7afce7e12"
-    },
-    {
-      "id": "29080518674",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:16:24Z",
-      "kind": "ship",
-      "title": "Faithwell: seven deadly sins teaching + creed line",
-      "count": 1,
-      "sha": "6055c13",
-      "url": "https://github.com/projectatomai/hosting-research/commit/6055c130e2ca0ae03c9bbbad5450db450a5aa921"
-    },
-    {
-      "id": "29080410381",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:15:21Z",
-      "kind": "ship",
-      "title": "Faithwell home: the meaning of life first, then everything we believe (full creed); fix phone overflow",
-      "count": 1,
-      "sha": "868c166",
-      "url": "https://github.com/projectatomai/hosting-research/commit/868c1664934c92e50db0c4575dee3338b24d04ae"
-    },
-    {
-      "id": "29080301774",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:14:17Z",
-      "kind": "ship",
-      "title": "Glintwell: branch preview until the domain is attached",
-      "count": 1,
-      "sha": "3662af8",
-      "url": "https://github.com/projectatomai/hosting-research/commit/3662af83317ba0a6ccbd20bc4718acf8c94c5e41"
-    },
-    {
-      "id": "29160866402",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:13:49Z",
-      "kind": "ship",
-      "title": "Glintwell (glintwell.ai): open language model site with research library",
-      "count": 1,
-      "sha": "ce84f63",
-      "url": "https://github.com/projectatomai/hosting-research/commit/ce84f638a3f9376a1e1c5dba40817421c57cb3de"
-    },
-    {
-      "id": "29160800757",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:13:19Z",
-      "kind": "ship",
-      "title": "Faithwell: BioLock unlock (face/fingerprint) only for voting, one vote per person per group; privacy page says so",
-      "count": 1,
-      "sha": "3ab3bcb",
-      "url": "https://github.com/projectatomai/hosting-research/commit/3ab3bcb52029d1a7670def07235c6b2ef7ed5997"
-    },
-    {
-      "id": "29080991509",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T12:03:13Z",
-      "kind": "ship",
-      "title": "Faithwell has no staff: pay-note skips it and removes the cash pay block",
-      "count": 1,
-      "sha": "efcf983",
-      "url": "https://github.com/projectatomai/hosting-research/commit/efcf98330d5b84c3c2e487c9e306b915bc2ec4f3"
+      "sha": "d49a3b7",
+      "url": "https://github.com/projectatomai/hosting-research/commit/d49a3b73152afce93f0a71629b5a94a88241cde6"
     }
   ]
 }
