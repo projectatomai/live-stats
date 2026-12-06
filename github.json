@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T19:15:00.647Z",
+  "generated": "2026-12-06T08:46:22.032Z",
   "user": "projectatomai",
   "items": [
     {
@@ -255,18 +255,6 @@
       "url": "https://github.com/projectatomai/hosting-research/commit/f2d1a40cf856e0dc050b652fbc4be17cc9c25c20"
     },
     {
-      "id": "29095826793",
-      "repo": "hosting-research",
-      "repoUrl": "https://github.com/projectatomai/hosting-research",
-      "site": null,
-      "at": "2026-12-03T14:00:51Z",
-      "kind": "ship",
-      "title": "Faithwell parks: fix Pray outside line",
-      "count": 1,
-      "sha": "5e4599b",
-      "url": "https://github.com/projectatomai/hosting-research/commit/5e4599b494191f459850cda089355dba8379548c"
-    },
-    {
       "id": "29202264054",
       "repo": "hosting-research",
       "repoUrl": "https://github.com/projectatomai/hosting-research",
@@ -361,6 +349,18 @@
       "count": 1,
       "sha": "8bd7c54",
       "url": "https://github.com/projectatomai/hosting-research/commit/8bd7c54ac6e8858ab5f29b93509a81eb3b7c87a6"
+    },
+    {
+      "id": "29212102663",
+      "repo": "hosting-research",
+      "repoUrl": "https://github.com/projectatomai/hosting-research",
+      "site": null,
+      "at": "2026-12-03T13:38:47Z",
+      "kind": "ship",
+      "title": "Faithwell: not every law should exist; free country, live by conscience, change bad laws",
+      "count": 1,
+      "sha": "6eabb23",
+      "url": "https://github.com/projectatomai/hosting-research/commit/6eabb23f64fddaf49783db65beecb8dddb78dfbf"
     }
   ]
 }
